@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>成片 Agent 资源面板 · 3050</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <link rel="stylesheet" href="/static/adcast.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">▦</div>
+        <div>
+          <b>成片 Agent</b>
+          <span>资源面板 · 3050</span>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#/overview" data-nav="overview"><span class="ico">◈</span>概览</a>
+        <a href="#/cases" data-nav="cases"><span class="ico">◫</span>案例库</a>
+        <a href="#/products" data-nav="products"><span class="ico">▣</span>产品资料</a>
+        <a href="#/tasks" data-nav="tasks"><span class="ico">▤</span>任务单</a>
+        <a href="#/env" data-nav="env"><span class="ico">⚙</span>装配表</a>
+        <a href="#/knowledge" data-nav="knowledge"><span class="ico">◫</span>知识库</a>
+        <a href="#/adcast" data-nav="adcast"><span class="ico">✦</span>adcast 生图</a>
+        <a href="#/runs" data-nav="runs"><span class="ico">▷</span>运行记录</a>
+        <a href="http://127.0.0.1:3040" target="_blank" rel="noreferrer"><span class="ico">▶</span>任务台<span class="ext-mark">3040 ↗</span></a>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div>本地资源视图，替代原 3050 的只读部分。</div>
+        <div style="margin-top:6px">不是 case-driven-studio：不提供配音、生成、合成与渲染。</div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="crumb" id="crumb">概览</div>
+        <div class="right">
+          <span class="pill" id="statusPill">本地资源面板</span>
+          <a class="btn small ghost" href="http://127.0.0.1:3040" target="_blank" rel="noreferrer">任务台 ↗</a>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="view" id="view-overview">
+          <div class="hero">
+            <div>
+              <h1>资源概览</h1>
+              <p class="sub">案例库、产品资料、任务单和装配表都在这里。完整成片需要真实的 3050（case-driven-studio）与 full-cases 数据，本面板只做本地查看。</p>
+            </div>
+            <div class="hero-actions"><button class="ghost small" id="refreshOverviewBtn">刷新</button></div>
+          </div>
+
+          <div class="stats" id="ovCards">
+            <div class="stat"><div class="num">—</div><div class="label">加载中</div></div>
+          </div>
+
+          <div class="notice warn" id="ovNotice"></div>
+
+          <div class="grid-2">
+            <section class="panel">
+              <div class="panel-head"><h2>装配表摘要</h2><span class="hint">environment.windows.json</span></div>
+              <div class="env-cards" id="ovEnvCards"></div>
+              <div class="panel-body" style="padding-top:0" id="ovPlaybooks"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>包外依赖</h2><span class="hint" id="ovMissingCount"></span></div>
+              <div class="missing-list" id="ovMissing"><div class="empty">加载中…</div></div>
+            </section>
+          </div>
+
+          <section class="panel">
+            <div class="panel-head"><h2>最近运行</h2><a class="small" href="http://127.0.0.1:3040/#/runs" target="_blank" rel="noreferrer">在任务台查看全部 ↗</a></div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>运行目录</th><th>状态</th><th>任务单</th><th>开始</th><th>耗时</th><th>结果</th></tr></thead>
+                <tbody id="ovRuns"><tr><td colspan="6"><div class="empty">加载中…</div></td></tr></tbody>
+              </table>
+            </div>
+          </section>
+        </section>
+
+        <section class="view hidden" id="view-cases">
+          <div class="hero">
+            <div>
+              <h1>案例库</h1>
+              <p class="sub">每个案例包含拆解 JSON 与 <code>composition-work/strips/</code> 分镜图。点开查看结构化数据和图库。</p>
+            </div>
+            <div class="hero-actions"><button class="ghost small" id="refreshCasesBtn">刷新</button></div>
+          </div>
+          <div class="case-grid" id="caseGrid"><div class="empty">加载中…</div></div>
+          <div id="caseDetail"></div>
+        </section>
+
+        <section class="view hidden" id="view-products">
+          <div class="hero">
+            <div>
+              <h1>产品资料</h1>
+              <p class="sub">任务单里的 product 字段对应这里的 id；事实、规则和客户素材约束都从这里读。</p>
+            </div>
+          </div>
+          <div class="product-grid" id="productGrid"><div class="empty">加载中…</div></div>
+          <div id="productDetail"></div>
+        </section>
+
+        <section class="view hidden" id="view-tasks">
+          <div class="hero">
+            <div>
+              <h1>任务单</h1>
+              <p class="sub">任务单决定打法、步骤范围、是否花钱、是否审片。完整打法从 <code>environment.json</code> 读，降级打法从 <code>environment.windows.json</code> 读。</p>
+            </div>
+            <div class="hero-actions"><a class="btn small" href="http://127.0.0.1:3040/#/launch" target="_blank" rel="noreferrer">去任务台运行 ↗</a></div>
+          </div>
+          <section class="panel">
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>任务单</th><th>打法</th><th>步骤</th><th>产品</th><th>paid</th><th>审片</th><th>3050</th><th></th></tr></thead>
+                <tbody id="taskBody"><tr><td colspan="8"><div class="empty">加载中…</div></td></tr></tbody>
+              </table>
+            </div>
+          </section>
+          <div id="taskDetail"></div>
+        </section>
+
+        <section class="view hidden" id="view-env">
+          <div class="hero">
+            <div>
+              <h1>装配表</h1>
+              <p class="sub">大脑、工具、打法、案例和包外路径都在装配表里。Windows 降级用 <code>environment.windows.json</code>。</p>
+            </div>
+          </div>
+          <div class="panel">
+            <div class="tabs" id="envTabs"></div>
+            <div class="tab-body" id="envView"><div class="empty">加载中…</div></div>
+          </div>
+        </section>
+
+        <section class="view hidden" id="view-knowledge">
+          <div class="hero">
+            <div>
+              <h1>知识库</h1>
+              <p class="sub">步骤 skill、角色说明和 Agent 的经验记忆。点击左侧文件在右侧查看原文。</p>
+            </div>
+          </div>
+          <div class="knowledge-grid">
+            <section class="panel">
+              <div class="panel-head"><h2>文件</h2></div>
+              <div class="k-list" id="kList"><div class="empty">加载中…</div></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2 id="kTitle">原文</h2><span class="hint" id="kPath"></span></div>
+              <div class="tab-body" id="kView"><div class="empty">从左侧选一个文件。</div></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view hidden" id="view-adcast">
+          <div class="hero">
+            <div>
+              <h1>adcast 资源</h1>
+              <p class="sub">全局素材库、角色库、选角偏好与生图配置（只读）。新的 7 步工作流在任务台 3040。</p>
+            </div>
+            <div class="hero-actions">
+              <button class="ghost small" id="sAdcastRefreshBtn">刷新</button>
+              <a class="btn small" href="http://127.0.0.1:3040/#/adcast" target="_blank" rel="noreferrer">去任务台工作流 ↗</a>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <section class="panel">
+              <div class="panel-head"><h2>配置与能力</h2><span class="hint">与任务台共用</span></div>
+              <div class="panel-body" id="sAdcastConfig"><div class="empty">加载中…</div></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>插件 skill</h2><span class="hint">plugins/adcast</span></div>
+              <div class="panel-body" id="sAdcastSkills"><div class="empty">加载中…</div></div>
+            </section>
+          </div>
+
+          <section class="panel">
+            <div class="panel-head"><h2>素材库</h2><span class="hint" id="sAdcastMaterialsHint">—</span></div>
+            <div class="panel-body">
+              <div class="ad-toolbar">
+                <input id="sAdmQuery" placeholder="搜索名称/标签">
+                <button class="ghost small" id="sAdmFilter">搜索</button>
+              </div>
+              <div class="ad-lib-grid" id="sAdcastMaterials"><div class="empty">加载中…</div></div>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head"><h2>角色库</h2><span class="hint" id="sAdcastCharactersHint">—</span></div>
+            <div class="panel-body"><div class="ad-lib-grid" id="sAdcastCharacters"><div class="empty">加载中…</div></div></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head"><h2>选角偏好</h2><span class="hint" id="sAdcastPrefsHint">—</span></div>
+            <div class="panel-body"><pre class="text" id="sAdcastPrefs">加载中…</pre></div>
+          </section>
+        </section>
+
+        <section class="view hidden" id="view-runs">
+          <div class="hero">
+            <div>
+              <h1>运行记录</h1>
+              <p class="sub">与任务台共用同一份 <code>runs/</code>。点运行目录跳转到任务台查看交付与文件。</p>
+            </div>
+            <div class="hero-actions"><button class="ghost small" id="refreshRunsBtn">刷新</button></div>
+          </div>
+          <section class="panel">
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>运行目录</th><th>状态</th><th>任务单</th><th>开始</th><th>耗时</th><th>Token</th><th>结果</th></tr></thead>
+                <tbody id="runBody"><tr><td colspan="7"><div class="empty">加载中…</div></td></tr></tbody>
+              </table>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <span id="lightboxTitle"></span>
+        <button class="ghost small close" id="lightboxClose">关闭</button>
+      </div>
+      <img id="lightboxImg" alt="">
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="/static/studio.js"></script>
+</body>
+</html>

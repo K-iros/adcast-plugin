@@ -1,0 +1,28 @@
+{
+ "playbook": "case-0to1",
+ "name": "v2.9冒烟_Neon导演第0步",
+ "product": "xes-math-01",
+ "caseId": "40247430291",
+ "targetSeconds": 120,
+ "steps": [
+  0,
+  0
+ ],
+ "review": false,
+ "paid": false,
+ "voice": {
+  "provider": "cosyvoice",
+  "model": "cosyvoice-v2",
+  "voice": "longshuo_v2",
+  "speed": 1.15
+ },
+ "limits": {
+  "generationsPerShot": 3,
+  "filmRedos": 10
+ },
+ "budget": {
+  "seedanceYuan": null
+ },
+ "note": "v2.9 冒烟：Neon High 当导演只跑第 0 步，验截图、结构化交付、事件、停止和续跑（2026-11-19）",
+ "createdBy": "film-agent 会话"
+}

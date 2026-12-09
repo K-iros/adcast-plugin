@@ -1,0 +1,11 @@
+{
+ "playbook": "case-0to1",
+ "name": "学而思数学_成片Agent_v2",
+ "product": "xes-math-01",
+ "caseId": "40247430291",
+ "targetSeconds": 120,
+ "steps": [0, 2],
+ "review": false,
+ "paid": false,
+ "note": "测试一 v2：按重整后的结构只跑第 0–2 步（总纲、脚本、分镜策略），不配音、不出画面、不审片，只调本机 Codex。"
+}

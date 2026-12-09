@@ -1,0 +1,764 @@
+{
+ "name": "案例驱动成片 Agent 环境（Windows 降级启动，DeepSeek）",
+ "note": "总装配表：大脑、案例、产品资料、工具（MCP 服务）、子 Agent、打法、预算都在这里登记。加一样、换一样、关一样，只改这张表或放一个文件。系统说明在 roles/，做法在 skills/（打法 skill 开工即装上，步骤 skill 按需读）。",
+ "defaultBrain": "deepseek",
+ "brain": {
+  "adapter": "brains/codex.mjs",
+  "binary": "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex",
+  "model": "gpt-6.2-sol",
+  "effort": "high",
+  "timeoutMinutes": 480,
+  "note": "本机 Codex。v2.9 起不当大脑（默认大脑见 defaultBrain，要切回来把 defaultBrain 改成 codex）；工具内部的生图、逐条小判断（judgeModel）、版权补救改写（rewriteModel）仍用它。",
+  "reasoningSummary": "detailed"
+ },
+ "brains": {
+  "note": "大脑登记表。defaultBrain 定导演和所有子 Agent 用哪个；子 Agent 在 subagents.<名字> 写 brain（可再写 model）可以单独换；任务单写 brain 会把这一条的导演和子 Agent 一起换。codex 就是上面的 brain。",
+  "codex": {
+   "use": "brain",
+   "note": "就是上面的 brain（本机 Codex），不另配"
+  },
+  "antigravity": {
+   "adapter": "brains/antigravity.mjs",
+   "binary": "/Users/fengbailing/.local/bin/agy",
+   "model": "gemini-4-neon-high",
+   "timeoutMinutes": 480,
+   "note": "Antigravity（agy acp，Gemini 4 Neon High，用户 11/19 定，不自动换档）。工具只对这个会话生效，自带工具由关口拦下；导演用时：工具返回的图由 agy 转存后读，交付按 schema 回 JSON（解析不了会再要一次），见 brains/antigravity.mjs 开头。"
+  },
+  "deepseek": {
+   "adapter": "brains/deepseek.mjs",
+   "baseUrl": "https://api.deepseek.com",
+   "model": "deepseek-flash",
+   "apiKeyFile": "~/.deepseek_key",
+   "apiKeyEnv": "DEEPSEEK_API_KEY",
+   "temperature": 0.2,
+   "maxTokens": 4096,
+   "maxSteps": 80,
+   "effort": "high",
+   "timeoutMinutes": 480,
+   "supportsImages": false,
+   "note": "Windows 降级启动：DeepSeek OpenAI 兼容 + MCP 工具；不依赖 Codex/agy/3050，不读图。"
+  }
+ },
+ "studio": {
+  "root": "../case-driven-studio",
+  "api": "http://127.0.0.1:3050",
+  "note": "3050（离线案例驱动 Studio）：建项目、配音、对齐、素材库、Seedance、第四层规则、合并、渲染都直接调它的代码或接口。"
+ },
+ "chrome": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+ "adcast": {
+  "repo": "D:/Work/bilibili/ad-casting-agent",
+  "python": "D:/Work/bilibili/ad-casting-agent/.venv/Scripts/python.exe",
+  "note": "ad-cast 插件仓库；每部片的 workspace 在 runs/<run>/adcast-workspace，图片写 runs/<run>/state/adcast-artifacts。Windows 用 .venv/Scripts/python.exe；WSL 改成 .venv/bin/python。"
+ },
+ "plugins": {
+  "adcast": {
+   "enabled": true,
+   "root": "plugins/adcast",
+   "skills": ".",
+   "source": "D:/Work/bilibili/ad-casting-agent",
+   "note": "ad-cast 插件 skill 的本地副本；用 node scripts/sync-adcast-plugin.mjs 从 source 同步。探索版只读 plugins/adcast/*/SKILL.md，实际执行仍走 tools/adcast.mjs 的 MCP 工具"
+  }
+ },
+ "budget": {
+  "seedanceYuan": 200,
+  "yuanPerMillionTokens": 39,
+  "note": "Seedance 每条测试片上限，代码强制（tools/lib/ledger.mjs）：提交前预估 + 已花超过上限，生成工具直接拒绝。单价按以往账单折算，以实际账单为准。"
+ },
+ "cases": {
+  "40247430291": {
+   "dir": "../case-driven-studio/pipeline-studio/data/full-cases/40247430291",
+   "blueprint": "../case-spine-validation-20261116/library/40247430291/case-blueprint.json",
+   "source": "../shot-style-library-20261112/full-case-fewshot/40247430291/source/source.mp4",
+   "frames10fps": "../case-driven-studio/.runtime/case-frames/40247430291",
+   "note": "主案例：高中数学提分，反讽钩子 + 名师背书 + 讲题演示（213 秒，119 镜，16 段）。整片案例拆解 + 案例蓝图 + 原片、原分镜、原片识别口播（没校对，有错字）+ 代码量的画面切点。",
+   "asr": "../shot-style-library-20261112/full-case-fewshot/40247430291/source/asr.json",
+   "visualCuts": "case-library/40247430291/visual-cuts.json",
+   "packagingRefs": "../case-driven-studio/demo/packaging-taxonomy-20261114"
+  },
+  "38687475689": {
+   "dir": "../case-driven-studio/pipeline-studio/data/full-cases/38687475689",
+   "blueprint": "../case-spine-validation-20261116/library/38687475689/case-blueprint.json",
+   "source": "../shot-style-library-20261112/full-case-fewshot/38687475689/source/source.mp4",
+   "frames10fps": "../case-driven-studio/.runtime/case-frames/38687475689",
+   "note": "高中全科提分：毒舌逆袭钩子 + 精准提分方法 + 泄密引流免费课（246 秒，97 镜，10 段，每分钟大字 0.7，每分钟贴纸 2.9）。拆法：gemini-4-neon-high（agy acp），同一会话看一次整条原片（480 宽带声音），第一轮全片、之后按镜头号分批；时间、框、切点用代码锚点。",
+   "asr": "../shot-style-library-20261112/full-case-fewshot/38687475689/source/asr.json",
+   "visualCuts": "case-library/38687475689/visual-cuts.json",
+   "packagingRefs": "../case-driven-studio/demo/packaging-taxonomy-20261114/cases/38687475689"
+  },
+  "35098068220": {
+   "dir": "../case-driven-studio/pipeline-studio/data/full-cases/35098068220",
+   "blueprint": "../case-spine-validation-20261116/library/35098068220/case-blueprint.json",
+   "source": "../shot-style-library-20261112/full-case-fewshot/35098068220/source/source.mp4",
+   "frames10fps": "../case-driven-studio/.runtime/case-frames/35098068220",
+   "note": "AI副业变现：收入反差钩子 + 时代风口归因 + 接单变现拆解（236 秒，105 镜，11 段，每分钟大字 25.4，每分钟贴纸 0.25）。拆法：gemini-4-neon-high（agy acp），同一会话看一次整条原片（480 宽带声音），第一轮全片、之后按镜头号分批；时间、框、切点用代码锚点。",
+   "asr": "../shot-style-library-20261112/full-case-fewshot/35098068220/source/asr.json",
+   "visualCuts": "case-library/35098068220/visual-cuts.json",
+   "packagingRefs": "../case-driven-studio/demo/packaging-taxonomy-20261114/cases/35098068220"
+  },
+  "38326502356": {
+   "dir": "../case-driven-studio/pipeline-studio/data/full-cases/38326502356",
+   "blueprint": "../case-spine-validation-20261116/library/38326502356/case-blueprint.json",
+   "source": "../shot-style-library-20261112/full-case-fewshot/38326502356/source/source.mp4",
+   "frames10fps": "../case-driven-studio/.runtime/case-frames/38326502356",
+   "note": "功效护肤科普：反常识颜值钩子 + 三大成分权威背书 + 习惯兜底软种草（160 秒，94 镜，10 段）。拆法：gemini-4-neon-high（agy acp），同一会话看一次整条原片（480 宽带声音），第一轮全片、之后按镜头号分批；时间、框、切点用代码锚点。",
+   "asr": "../shot-style-library-20261112/full-case-fewshot/38326502356/source/asr.json",
+   "visualCuts": "case-library/38326502356/visual-cuts.json",
+   "packagingRefs": "../case-driven-studio/demo/packaging-taxonomy-20261114/cases/38326502356"
+  }
+ },
+ "products": {
+  "xes-math-01": {
+   "file": "data/products/xes-math-01.json",
+   "note": "学而思网校高中数学课（王子悦老师）的事实"
+  },
+  "xhj-aloe-01": {
+   "file": "data/products/xhj-aloe-01.json",
+   "note": "寻荟记速修芦荟胶 3.0 的事实（用户 11/25 给的资料表；产品图是测试用的 AI 图，只挂了这一张的小素材库）"
+  }
+ },
+ "knowledge": {
+  "note": "经验库这一轮不启用（11/16 用户定）：不挂 knowledge 工具、资源地图不提；memory/经验库/ 原样封存。以后跑出问题先判断改系统说明还是改 skill，直接改那里。",
+  "libraries": [
+   {
+    "id": "lessons",
+    "name": "经验库",
+    "backend": "folder",
+    "path": "memory/经验库",
+    "summary": "用户和运营的真实反馈、11/16 学而思四条成片的返工问题里整理的经验：哪些做法被否过、为什么、以后怎么做",
+    "when": "开工先读适用的生效条目"
+   }
+  ],
+  "enabled": false
+ },
+ "tools": {
+  "note": "一个 MCP 服务一行。expose 决定开放哪些工具（子 Agent 可以在自己那一行再收窄或放开），enabled 一键关。都免批：花钱的生成由代码按预算拦。",
+  "skills": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/skills.mjs"
+   ],
+   "expose": [
+    "list_skills",
+    "read_skill"
+   ],
+   "approval": "approve",
+   "timeoutSec": 60,
+   "summary": "skill：列出、读这次任务适用的步骤 skill，每次读都记一笔"
+  },
+  "compare": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/compare.mjs"
+   ],
+   "expose": [
+    "compare"
+   ],
+   "approval": "approve",
+   "timeoutSec": 300,
+   "summary": "对照：本片和案例对应段并排（总纲方向 ↔ 案例手法、脚本、分镜 ↔ 案例截图、单镜画面、包装 ↔ 样张、全片），文字出并排表，画面出并排拼图，附统计，偏离明显的标出来"
+  },
+  "means": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/means.mjs"
+   ],
+   "expose": [
+    "list_means"
+   ],
+   "approval": "approve",
+   "timeoutSec": 60,
+   "summary": "手段清单：一镜画面能用的三种来源（Seedance 生成视频、图片生成、素材库）、叠层画面、合成手段、包装元素各能做什么不能做什么、多长多少钱、接没接上；预算和硬约束"
+  },
+  "case": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/case.mjs"
+   ],
+   "expose": [
+    "read"
+   ],
+   "approval": "approve",
+   "timeoutSec": 120,
+   "summary": "案例库：全片策略、段落（带题材组成、贴纸数、有代表性的镜头）、镜头库、包装、样张、原子数据（每段贴纸、大字频率和字号、题材组成和顺序、换画面快慢、亮度色调、配乐等，原片测量和拆解由代码算好存着，别的工具的案例参照数都取这一份）、按意思搜镜头；原片口播和逐字时间、原分镜、任意时刻截图、截一小段连续帧"
+  },
+  "product": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/product.mjs"
+   ],
+   "expose": [
+    "get_brief",
+    "check_text"
+   ],
+   "approval": "approve",
+   "timeoutSec": 60,
+   "summary": "产品资料和事实核对"
+  },
+  "planner": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/planner.mjs"
+   ],
+   "expose": [
+    "case_numbers",
+    "plan_numbers"
+   ],
+   "approval": "approve",
+   "timeoutSec": 120,
+   "summary": "算数：案例每段量出的数（和案例原子数据同一份）和各段参照范围，本片每段秒数、字数、镜头数这些参照"
+  },
+  "voice": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/voice.mjs"
+   ],
+   "expose": [
+    "synthesize"
+   ],
+   "approval": "approve",
+   "timeoutSec": 1800,
+   "summary": "整条配音（百炼 CosyVoice 预置音色，按模型和音色自己选；MiniMax 代码保留，providers 里有才开）和逐字对齐；统一到 -16 LUFS；语速按当前案例自动建议",
+   "providers": [
+    "cosyvoice"
+   ]
+  },
+  "shots": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/shots.mjs"
+   ],
+   "expose": [
+    "set_script",
+    "cut_shots"
+   ],
+   "approval": "approve",
+   "timeoutSec": 300,
+   "summary": "切镜：按意思给每镜文字，代码按逐字时间算帧"
+  },
+  "footage": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/footage.mjs"
+   ],
+   "expose": [
+    "find",
+    "place"
+   ],
+   "approval": "approve",
+   "timeoutSec": 300,
+   "summary": "客户素材库：按内容找、看截图、用到镜头上（比例对不上的用模糊底铺满）；纯色底 use_color；叠层画面 set_layers（按合成方案叠在底上或在镜头中间换底，内容来自素材库、生成图片、生成视频）；人名不在产品资料里的只提示"
+  },
+  "generate": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/generate.mjs"
+   ],
+   "expose": [
+    "generate"
+   ],
+   "approval": "approve",
+   "timeoutSec": 3000,
+   "summary": "Seedance 生成镜头画面：提交后马上返回，出来一镜收一镜（collect_videos）；画风参考图按本镜题材选案例镜头（映射引的那一镜题材不同就在对应段里换同题材的），去字、人脸重度模糊；被拒自动补救（含真人去参考图、版权重交和改写、限流排队），不算重做次数"
+  },
+  "images": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/images.mjs"
+   ],
+   "expose": [
+    "generate_images",
+    "collect_images"
+   ],
+   "approval": "approve",
+   "timeoutSec": 2400,
+   "summary": "图片生成（v2.8；v2.9.24 起交了先走、collect_images 回头收）：本机 Codex 自带生图，约 1 分钟一张，同时画几张见 limits.imageConcurrency；画风参考和生成视频同一规则（按本镜题材选案例镜头）；画面上要准确的字生成后便宜档读字、代码比对，对不上自动重生一次；出图存成这一镜画面（合成时缓推）或存成图片给叠层用；花 Codex 额度，不另算钱"
+  },
+  "adcast": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/adcast.mjs"
+   ],
+   "expose": [
+    "adcast_material_library",
+    "adcast_character_library",
+    "adcast_character_production",
+    "adcast_casting",
+    "adcast_image_generation"
+   ],
+   "approval": "approve",
+   "timeoutSec": 600,
+   "summary": "口播角色资产：素材库/角色库管理、角色生产、选角+prompt、参考图生图（Wan 2.5 i2i / mock）；每部片独立 workspace，图片落 artifacts"
+  },
+  "card": {
+   "enabled": false,
+   "command": "node",
+   "args": [
+    "tools/card.mjs"
+   ],
+   "expose": [
+    "render_card"
+   ],
+   "approval": "approve",
+   "timeoutSec": 600,
+   "summary": "【v2.7 下线】代码渲染、HTML 制卡、透明叠加层不再用；准确内容靠包装大字或客户素材里的截图"
+  },
+  "look": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/look.mjs"
+   ],
+   "expose": [
+    "look"
+   ],
+   "approval": "approve",
+   "timeoutSec": 600,
+   "summary": "看画面：镜头画面（可叠包装预览）、只看画面能不能看懂（遮字幕、不标口播）、成片截图；一镜实际搭了什么、和合成方案比没落实的（assembly_of）"
+  },
+  "packaging": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/packaging.mjs"
+   ],
+   "expose": [
+    "save",
+    "stickers"
+   ],
+   "approval": "approve",
+   "timeoutSec": 300,
+   "summary": "包装落地：标签和框进，代码按规则表选字体、入场、音效，算字号和时间；贴纸先看候选再按编号指定（只给情绪时代码兜底挑）"
+  },
+  "compose": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/compose.mjs"
+   ],
+   "expose": [
+    "build"
+   ],
+   "approval": "approve",
+   "timeoutSec": 3600,
+   "summary": "合成导出和预览：沿用一个 3050 工作项目、只重渲改过的镜头、配乐最后混；写入前后用 3050 编译时同一套检查；preview_shots 看几镜实际渲染的样子"
+  },
+  "ledger": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/ledger.mjs"
+   ],
+   "expose": [
+    "budget_status"
+   ],
+   "approval": "approve",
+   "timeoutSec": 60,
+   "summary": "预算账本"
+  },
+  "workspace": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/workspace.mjs"
+   ],
+   "expose": [
+    "read",
+    "record",
+    "save_outline",
+    "save_storyboard",
+    "save_doc"
+   ],
+   "approval": "approve",
+   "timeoutSec": 60,
+   "summary": "工作区：总纲（带版本和过期清单）、分镜（结构化映射、画面设计、真实来源要求）、对照自评的差距清单、自拆记录、关键决定、交付前自查、每一轮、文档"
+  },
+  "knowledge": {
+   "enabled": false,
+   "command": "node",
+   "args": [
+    "tools/knowledge.mjs"
+   ],
+   "expose": [
+    "list_libraries",
+    "describe_library",
+    "search",
+    "read"
+   ],
+   "approval": "approve",
+   "timeoutSec": 60,
+   "summary": "经验库"
+  },
+  "subagents": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/subagents.mjs"
+   ],
+   "expose": [
+    "start",
+    "wait"
+   ],
+   "approval": "approve",
+   "timeoutSec": 3600,
+   "summary": "把一件事交给子 Agent（可并行）"
+  },
+  "repack": {
+   "enabled": true,
+   "command": "node",
+   "args": [
+    "tools/repack.mjs"
+   ],
+   "expose": [
+    "film_info",
+    "render"
+   ],
+   "approval": "approve",
+   "timeoutSec": 3600,
+   "summary": "已有项目：片子本身的信息（段落、镜头、时长），按新包装本地渲染导出"
+  }
+ },
+ "subagents": {
+  "note": "有哪些子 Agent 由我们登记（角色、什么时候适合用、给它什么、交回什么、开工自动带什么）；这次开放哪几个由任务单定（跑到哪几步、review 开没开），什么时候用、用几个由导演决定，每次调用要写理由。子 Agent 不能再调子 Agent。“独立审片”指调审片子 Agent；导演自己用对照工具做的叫“对照自评”，不受独立审片开关影响。wait：写 false 的（写手）调用都不会超过两分半，不挂等待、调用等做完原样交回；不写或 true 的和导演一样用统一等待（挂 subagents 只开 wait，各服务不再各加 wait_job）。webSearch：写 true 的（写手，v3.2）放开 agy 自带的网页搜索查公开知识，关口每次记下搜的词（本片 state/web-searches.jsonl），不判断搜的内容；不写的都不开。",
+  "script-writer": {
+   "wait": false,
+   "webSearch": true,
+   "role": "roles/subagents/script-writer.md",
+   "taskSwitch": "scriptWriter",
+   "tools": [
+    "shots",
+    "workspace"
+   ],
+   "expose": {
+    "shots": [
+     "set_script"
+    ],
+    "workspace": [
+     "record",
+     "record_knowledge"
+    ]
+   },
+   "timeoutMinutes": 40,
+   "summary": "整条片子的口播一个人写完：先拆解案例好在哪（尤其开头），再照总纲定的分段一边对照一边写，最后逐段自查（事实、口吻、结构对总纲）；用 shots.set_script 存正文和每段用到的事实，存稿时代码当场查，过了代码同步总纲、后台配音；能用网页搜索查原理、成分这类公开知识（不搜品牌），用到的和出处用 workspace.record_knowledge 记成本片文档「公开知识」",
+   "output": "用 shots.set_script 存正文（每段一项，段数和总纲一致）和每段用到的事实编号；只回一句存好了第几版（分段非改不可时写明哪几段、为什么），后面代码附上摘要",
+   "autoContext": {
+    "step": 1,
+    "outlineParagraphs": true,
+    "caseTranscript": true,
+    "productFacts": true,
+    "targetChars": true,
+    "outlineBlocks": [
+     "creativeStrategy",
+     "script"
+    ]
+   }
+  },
+  "packaging-artist": {
+   "wait": true,
+   "role": "roles/subagents/packaging-artist.md",
+   "tools": [
+    "case",
+    "packaging",
+    "look",
+    "compare",
+    "workspace"
+   ],
+   "expose": {
+    "case": [
+     "read"
+    ],
+    "packaging": [
+     "save",
+     "stickers"
+    ],
+    "look": [
+     "look"
+    ],
+    "compare": [
+     "compare"
+    ],
+    "workspace": [
+     "read",
+     "record"
+    ]
+   },
+   "effort": "high",
+   "timeoutMinutes": 40,
+   "summary": "每段一个（可并行）：照包装 skill 定这段每一镜的大字、贴纸、音效（用 packaging.save 交这段），这段的额度由代码按案例频率分好带上；不渲染",
+   "output": "用 packaging.save 存这段每一镜；回复一段话：这段放了几处大字、几张贴纸、几处音效（对照额度）、skipped 了哪些、哪里拿不准",
+   "autoContext": {
+    "skills": [
+     "packaging"
+    ],
+    "step": 4,
+    "outlineBlocks": [
+     "packaging"
+    ],
+    "ownParagraph": true,
+    "packagingQuota": true,
+    "packagingKickoff": true
+   }
+  },
+  "storyboard-artist": {
+   "wait": true,
+   "role": "roles/subagents/storyboard-artist.md",
+   "tools": [
+    "case",
+    "footage",
+    "workspace",
+    "compare"
+   ],
+   "expose": {
+    "case": [
+     "read"
+    ],
+    "footage": [
+     "find"
+    ],
+    "workspace": [
+     "read",
+     "save_storyboard",
+     "record",
+     "save_doc"
+    ],
+    "compare": [
+     "compare"
+    ]
+   },
+   "effort": "high",
+   "timeoutMinutes": 40,
+   "summary": "每段一个（可并行）：照分镜 skill 写这段每一镜的合成方案（从案例那一镜的骨架起稿、链、真实来源要求），对照自评、局部优化；不出画面、不定具体的字",
+   "output": "用 workspace.save_storyboard 存这段每一镜；回复一段话：这段整体画面怎么设计、差距清单里还剩什么、哪里拿不准",
+   "autoContext": {
+    "generationBrief": true,
+    "caseVisuals": true,
+    "skills": [
+     "storyboard"
+    ],
+    "step": 2,
+    "outlineBlocks": [
+     "creativeStrategy",
+     "pictureAndStoryboard"
+    ],
+    "ownParagraph": true,
+    "adjacent": true
+   }
+  },
+  "film-reviewer": {
+   "wait": true,
+   "role": "roles/subagents/film-reviewer.md",
+   "tools": [
+    "look",
+    "case",
+    "workspace",
+    "compare"
+   ],
+   "expose": {
+    "look": [
+     "look"
+    ],
+    "case": [
+     "read"
+    ],
+    "workspace": [
+     "read"
+    ],
+    "compare": [
+     "compare"
+    ]
+   },
+   "effort": "high",
+   "timeoutMinutes": 40,
+   "summary": "独立审片：审成片、脚本和分镜、或包装，对照分镜意图和案例对应段，按段指出哪里没学到、学歪了、不对；只给意见不改",
+   "output": "按段、按严重程度排的意见：哪一镜、看到什么、问题、对照案例哪里、建议怎么改；不打分"
+  }
+ },
+ "limits": {
+  "note": "代码卡的上限（底层原则：契约、花钱、资源由编排器和工具管，Agent 改不了）。generationsPerShot 每镜最多生成几次（第一次 + 重做），filmRedos 全片重做合计最多几次；任务单 limits 可以覆盖这两个数。seedanceConcurrency 同时生成几镜（火山方舟文档 Seedance 2.0 fast 企业账号最多并发 10；v2.4 跑 6 路没遇到限流，限流时代码排队重交）；rewriteModel 版权补救改写提示词用的本机 Codex 档位；filmSecondsTolerance 全片时长允许偏离目标多少（v2.7 起 ±5%，v2.6 的 137 秒超了 14%）；judgeModel 存包装时判大字意思和关键性、生图后读字核对用的本机 Codex 档位；imageConcurrency 同时生成几张图（v2.8 起，先 3 张，实测稳定再往上调）。keyTextMinSeconds 关键大字至少停几秒（v2.9.39，用户 11/23 定：任何成片只有一个底线，不分案例、不分字数；不够由代码补，补不了去掉这处字）。",
+  "generationsPerShot": 3,
+  "keyTextMinSeconds": 0.5,
+  "filmSecondsTolerance": 0.05,
+  "reviewRounds": 2,
+  "filmRedos": 10,
+  "seedanceConcurrency": 10,
+  "imageConcurrency": 6,
+  "subagentConcurrency": 10,
+  "rewriteModel": "gpt-6.1-terra",
+  "judgeModel": "gpt-6.1-terra"
+ },
+ "playbooks": {
+  "note": "按打法登记：打法 skill（一个文件夹：入口 SKILL.md 开工即装进系统说明，同文件夹的步骤文件按需读）、系统说明、交付格式、每一步挂哪些工具。任务单写 steps [起, 止] 决定这次跑哪几步，编排器按步骤范围挂工具；paid=false 不挂花钱的工具；existingProject 给了就先复制那个项目（原项目不动）。 交付前代码查：任务范围内每一步最后一版之后，至少有一轮调用过本步对照工具的对照自评（tools/lib/delivery.mjs）。",
+  "case-0to1": {
+   "name": "案例驱动 0→1",
+   "skill": "skills/case-0to1",
+   "roles": [
+    "roles/base.md",
+    "roles/director.md"
+   ],
+   "schema": "runtime/film-schema.mjs",
+   "alwaysTools": [
+    "case",
+    "workspace",
+    "compare"
+   ],
+   "steps": {
+    "0": {
+     "name": "全片策略（写总纲）",
+     "tools": [
+      "adcast"
+     ]
+    },
+    "1": {
+     "name": "脚本",
+     "tools": [
+      "shots"
+     ],
+     "paidTools": [
+      "voice"
+     ],
+     "subagents": [
+      "script-writer"
+     ]
+    },
+    "2": {
+     "name": "分镜策略",
+     "tools": [
+      "shots",
+      "footage",
+      "adcast"
+     ],
+     "subagents": [
+      "storyboard-artist"
+     ]
+    },
+    "3": {
+     "name": "分镜画面",
+     "tools": [
+      "footage",
+      "look",
+      "adcast"
+     ],
+     "paidTools": [
+      "generate"
+     ]
+    },
+    "4": {
+     "name": "包装",
+     "tools": [
+      "packaging",
+      "look"
+     ],
+     "subagents": [
+      "packaging-artist"
+     ],
+     "existingProjectTools": [
+      "repack"
+     ],
+     "newProjectTools": [
+      "compose"
+     ]
+    },
+    "5": {
+     "name": "合成、全片自查、交付",
+     "tools": [
+      "compose",
+      "look"
+     ]
+    }
+   },
+   "narrow": {
+    "footage": {
+     "fullFromSteps": [
+      3
+     ],
+     "otherwise": [
+      "find"
+     ],
+     "note": "没跑到第 3 步只能搜和看，不能用到镜头上"
+    },
+    "shots": {
+     "fullFromSteps": [
+      1,
+      2
+     ],
+     "otherwise": [],
+     "note": "没跑脚本、分镜时不挂（切镜改由 workspace.read 读）"
+    },
+    "adcast": {
+     "fullFromSteps": [
+      3
+     ],
+     "otherwise": [
+      "adcast_material_library",
+      "adcast_character_library",
+      "adcast_character_production",
+      "adcast_casting"
+     ],
+     "note": "第 0/2 步不给生图；第 3 步全开"
+    }
+   },
+   "prepare": {
+    "existingProject": "runtime/repack-prepare.mjs"
+   },
+   "reviewer": "film-reviewer",
+   "originalityLead": "原创的新画面：人物、动物、角色、物件和场景都是这条片子原创的样子，不照任何现成作品里的角色或形象来画，也不画赛事、影视、游戏或品牌。卡通角色的配色、花纹和身形都有自己的细节，身上只带这一镜剧情要用的道具；画风按笔触、线条、色彩和质感来画，是一段新拍、新画的画面。",
+   "generationRules": [
+    "画面里的人物不开口说话、不对口型",
+    "画面里不出现可读的文字和数字",
+    "人物是泛化的形象，不对应任何具体真人",
+    "人物的脸照提示词拍：提示词写明要看清脸上的哪一处，就把那一处拍清楚，信息只在局部就只拍那一局部；没写的，人物不露正脸：只拍侧面、侧脸、背面、肩后、下巴或脖子以下、手部或远景，正脸不入镜",
+    "不拍同一个人使用前后的对比来表现效果",
+    "提示词没写到的商品包装（带标签或品牌感的瓶、管、罐、盒、袋）不要自己加进画面；要表现产品，只用给到的产品参考图"
+   ],
+   "imageRules": [
+    "人物是泛化的形象，不对应任何具体真人",
+    "人物的脸照画面描述画：描述写明要看清脸上的哪一处，就把那一处画清楚，信息只在局部就只画那一局部；没写的，人物不露正脸：只画侧面、侧脸、背面、肩后、下巴或脖子以下、手部或远景，正脸不入画",
+    "不画同一个人使用前后的对比来表现效果",
+    "提示词没写到的商品包装（带标签或品牌感的瓶、管、罐、盒、袋）不要自己加进画面；要表现产品，只用给到的产品参考图"
+   ]
+  },
+  "adcast-win": {
+   "name": "Windows 降级：口播角色资产",
+   "skill": "skills/adcast-win",
+   "roles": [
+    "roles/base-win.md",
+    "roles/director-win.md"
+   ],
+   "schema": "runtime/adcast-win-schema.mjs",
+   "alwaysTools": [
+    "workspace",
+    "adcast"
+   ],
+   "steps": {
+    "0": {
+     "name": "口播角色资产",
+     "tools": [
+      "adcast"
+     ]
+    }
+   },
+   "narrow": {},
+   "skipDeliveryGate": true,
+   "reviewer": null,
+   "originalityLead": "只做口播角色资产烟测；不生成成片。",
+   "generationRules": [],
+   "imageRules": []
+  }
+ },
+ "windows": {
+  "mode": "degraded",
+  "note": "Windows 降级启动：没有 case-driven-studio/3050、full-cases、Codex/agy；只启动导演 + adcast 工具。完整成片需要 3050 和案例数据。",
+  "generatedAt": "2026-12-02T08:27:53.949Z"
+ }
+}

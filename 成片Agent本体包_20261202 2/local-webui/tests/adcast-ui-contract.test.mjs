@@ -1,0 +1,48 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const source = fs.readFileSync(path.join(here, '..', 'public', 'adcast-wizard.js'), 'utf8');
+
+test('adcast wizard exposes the slider, optional speech switch and real-life scene UI', () => {
+  assert.match(source, /id="aduVideo"/u);
+  assert.match(source, /id="aduRange"/u);
+  assert.match(source, /id="aduSelectedFrameWrap"/u);
+  assert.match(source, /id="adVideoSpeechRef"/u);
+  assert.match(source, /id="adsVideoSpeechRef"/u);
+  assert.match(source, /id="adVideoModel"/u);
+  assert.match(source, /id="adhVideoModel"/u);
+  assert.match(source, /id="adsVideoModel"/u);
+  assert.match(source, /id="adsVideoModelList"/u);
+  assert.match(source, /happywan/u);
+  assert.match(source, /id="adVideoSceneMode"/u);
+  assert.match(source, /id="adVideoShootStyle"/u);
+  assert.match(source, /id="adVideoShootStyleCustom"/u);
+  assert.match(source, /自动（按参考图与内容决定）/u);
+  assert.match(source, /Vlog 日常自拍/u);
+  assert.match(source, /手持摄影机跟拍/u);
+  assert.match(source, /自定义…/u);
+  assert.match(source, /缺少【拍摄风格】/u);
+  assert.match(source, /六段式/u);
+  assert.match(source, /id="adUseCharacterBackgroundVlm"/u);
+  assert.match(source, /用 VLM 提取角色卡背景/u);
+  assert.match(source, /id="adImageMode"/u);
+  assert.match(source, /id="adCompositeFraming"/u);
+  assert.match(source, /单张合成图（人物已在场景中）/u);
+  assert.match(source, /半身构图/u);
+  assert.match(source, /全身构图/u);
+  assert.match(source, /视频场景模式/u);
+  assert.match(source, /静态（背景稳定、环境音克制）/u);
+  assert.match(source, /动态（环境有运动、环境音更丰富）/u);
+  assert.match(source, /场景地点\/室内外由图片2决定/u);
+  assert.match(source, /场景模式已切换/u);
+  assert.match(source, /唯一参考图/u);
+  assert.match(source, /单图模式/u);
+  assert.match(source, /真实生活场景/u);
+  assert.doesNotMatch(source, /不会重做场景图/u);
+  assert.doesNotMatch(source, /视频会抽 8 帧/u);
+  assert.doesNotMatch(source, /data-act="pick-frame"/u);
+});

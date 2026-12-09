@@ -1,0 +1,20 @@
+{
+ "playbook": "case-0to1",
+ "name": "学而思数学_包装_v3b_v2",
+ "product": "xes-math-01",
+ "caseId": "40247430291",
+ "targetSeconds": 120,
+ "steps": [
+  4,
+  4
+ ],
+ "existingProject": {
+  "project": "video-xes-0to1-spine",
+  "label": "学而思数学 0→1 正式 spine-v3b",
+  "file": "../case-driven-studio/demo/spine-0to1-20261116/spine-v3b/学而思数学_0到1_正式_spine-v3b.mp4",
+  "blueprint": "../case-spine-validation-20261116/handoff-0to1/blueprint.json"
+ },
+ "review": false,
+ "paid": false,
+ "note": "包装测试：v3b 新复制一个项目，只跑第 4 步，按 packaging skill 做、自评循环开着；原项目和原成片不动，只调本机 Codex，本地渲染。"
+}

@@ -1,0 +1,29 @@
+{
+ "playbook": "case-0to1",
+ "name": "学而思数学_v28_Gemini第0到2步",
+ "product": "xes-math-01",
+ "caseId": "40247430291",
+ "targetSeconds": 120,
+ "steps": [
+  0,
+  2
+ ],
+ "review": false,
+ "paid": true,
+ "voice": {
+  "provider": "cosyvoice",
+  "model": "cosyvoice-v2",
+  "voice": "longshuo_v2",
+  "speed": 1.15
+ },
+ "limits": {
+  "generationsPerShot": 3,
+  "filmRedos": 10
+ },
+ "budget": {
+  "seedanceYuan": null
+ },
+ "note": "大脑换 Antigravity CLI（gemini-4-carbon-high）试跑第 0–2 步，任务和 v2.8 全流程一样（2026-11-19）",
+ "createdBy": "film-agent 会话",
+ "brain": "antigravity"
+}

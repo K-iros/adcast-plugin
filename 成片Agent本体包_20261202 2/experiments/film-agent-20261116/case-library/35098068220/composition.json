@@ -1,0 +1,7923 @@
+{
+ "schemaVersion": "film-agent.case-composition.v1",
+ "caseId": "35098068220",
+ "version": 4,
+ "at": "2026-11-24T05:16:14.215Z",
+ "model": "gpt-6.2-sol",
+ "shots": {
+  "s001": {
+   "shotId": "s001",
+   "paragraph": "p01",
+   "start": 0,
+   "end": 5.6,
+   "asr": "从月薪五k到副业稳定过万，我靠的不是拼命，而是选对了。做AI变现这件事情，几乎所",
+   "effect": "黑底上逐行亮出收入落差和AI变现的答案，随后切到双手打字的近景，把话题带到打工人的日常。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "主屏为纯黑底，去掉大字画面完全无信息。",
+   "cuts": [
+    {
+     "second": 5.3,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "纯色底",
+     "layer": "底",
+     "genre": "黑底金句大字屏",
+     "content": "全屏纯黑底。",
+     "position": "黑色铺满画幅，中央留给三行居中文字，四周留黑。",
+     "at": "",
+     "from": 0,
+     "to": 5.3,
+     "role": "把注意力集中到逐行出现的文字上。",
+     "color": "#000000",
+     "motion": {
+      "edgeMotion": 0.215,
+      "edgeChanged": 0.0049,
+      "solidShare": 0.914
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "从月薪5K到副业稳定过万",
+     "position": "位置区上中",
+     "box": {
+      "x": 193,
+      "y": 266,
+      "w": 617,
+      "h": 96
+     },
+     "at": "从月薪五",
+     "from": 0,
+     "to": 5.3,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用红色突出月薪5K、黄色突出副业稳定过万，让收入落差一眼可见。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "我靠的不是拼命",
+     "position": "位置区中中",
+     "box": {
+      "x": 308,
+      "y": 462,
+      "w": 383,
+      "h": 100
+     },
+     "at": "我靠的不",
+     "from": 2.1,
+     "to": 5.3,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "把结果的解释从拼命上移开，让观众等下一行揭晓原因。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "而是选对了做AI变现这件事情",
+     "position": "位置区下中",
+     "box": {
+      "x": 114,
+      "y": 651,
+      "w": 771,
+      "h": 104
+     },
+     "at": "而是选对",
+     "from": 3.2,
+     "to": 5.3,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "揭晓选对的方向是做AI变现，并用黄色突出这个关键词。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "双手在白色键盘上打字。",
+     "position": "斜俯拍近景，白色键盘从左下斜向右上，两只手分别从下方和右上进入画面。",
+     "at": "",
+     "from": 5.3,
+     "to": 5.6,
+     "role": "用打字动作接住口播里的打工人话题。",
+     "motion": {
+      "edgeMotion": 17.306,
+      "edgeChanged": 0.3002,
+      "solidShare": 0.06
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t4",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "几乎所有打工人都会这样觉得",
+     "position": "位置区中中",
+     "box": {
+      "x": 103,
+      "y": 429,
+      "w": 793,
+      "h": 137
+     },
+     "at": "乎所有打",
+     "from": 5.3,
+     "to": 5.6,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "把叙述从个人经历转向打工人的共同感受。"
+    }
+   ]
+  },
+  "s002": {
+   "shotId": "s002",
+   "paragraph": "p02",
+   "start": 5.6,
+   "end": 8.4,
+   "asr": "有打工人都会这样，觉得自己明明付出了百分之",
+   "effect": "持续敲键盘的双手配合两句白字，让打工人代入「自己明明付出了」的感受。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "敲键盘给出打工劳作语境，文字点明付出心理，缺一不可。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "双手持续敲击白色键盘。",
+     "position": "斜俯拍近景，键盘从左下斜向右上，左手靠下，右手从右侧入画，左上留有浅色桌面。",
+     "at": "",
+     "from": 5.6,
+     "to": 8.4,
+     "role": "用反复敲键盘的动作建立打工劳作的情境。",
+     "motion": {
+      "edgeMotion": 20.721,
+      "edgeChanged": 0.3506,
+      "solidShare": 0.091
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "几乎所有打工人都会这样觉得",
+     "position": "位置区中中",
+     "box": {
+      "x": 103,
+      "y": 429,
+      "w": 793,
+      "h": 137
+     },
+     "at": "所有打工",
+     "from": 5.6,
+     "to": 7.2,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "把眼前的工作动作连到打工人共有的感受。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "自己明明付出了",
+     "position": "位置区中中",
+     "box": {
+      "x": 306,
+      "y": 440,
+      "w": 393,
+      "h": 141
+     },
+     "at": "己明明付",
+     "from": 7.3,
+     "to": 8.1,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "把注意力收回到个人的付出，为下一镜的百分比做铺垫。"
+    }
+   ]
+  },
+  "s003": {
+   "shotId": "s003",
+   "paragraph": "p02",
+   "start": 8.4,
+   "end": 8.8,
+   "asr": "一百的努",
+   "effect": "黄色「100%」在敲键盘的画面中央迅速定住，把全力投入变成一眼可见的数字。",
+   "device": "夸张",
+   "weight": "packaging",
+   "weightReason": "此镜核心信息完全由超大100%数字承担。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "双手继续在白色键盘上敲击。",
+     "position": "斜俯拍近景，白键横跨画面中部，左手在左下前景，右手在右侧。",
+     "at": "",
+     "from": 8.4,
+     "to": 8.8,
+     "role": "让醒目的百分比继续对应正在进行的劳作。",
+     "motion": {
+      "edgeMotion": 28.962,
+      "edgeChanged": 0.4484,
+      "solidShare": 0.026
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s004": {
+   "shotId": "s004",
+   "paragraph": "p02",
+   "start": 8.8,
+   "end": 10.6,
+   "asr": "力，却每次都只能得到百分之",
+   "effect": "醒目的黄色「100%」退到白字后方，画面焦点从付出多少转向能得到多少。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "敲键盘画面未变，情绪转折由文字叠层完成。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "双手持续敲击白色键盘。",
+     "position": "斜俯拍近景，键盘占据中部至右上，左手横在下方，右手沿右侧按键。",
+     "at": "",
+     "from": 8.8,
+     "to": 10.6,
+     "role": "持续呈现劳作动作，托住付出与回报之间的文字转折。",
+     "motion": {
+      "edgeMotion": 17.707,
+      "edgeChanged": 0.3045,
+      "solidShare": 0.071
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "100%",
+     "position": "位置区上中",
+     "box": {
+      "x": 145,
+      "y": 14,
+      "w": 725,
+      "h": 474
+     },
+     "at": "努力，却",
+     "from": 8.8,
+     "to": 9.3,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "延续满额付出的数字印象，建立衡量回报的参照。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "御每家都只鲜得到0",
+     "position": "位置区中中",
+     "box": {
+      "x": 232,
+      "y": 338,
+      "w": 631,
+      "h": 372
+     },
+     "at": "每次都只",
+     "from": 9.4,
+     "to": 10.5,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用前景白字提出回报有限，将注意力引向接下来的百分比。"
+    }
+   ]
+  },
+  "s005": {
+   "shotId": "s005",
+   "paragraph": "p02",
+   "start": 10.6,
+   "end": 11.6,
+   "asr": "三十甚至零回",
+   "effect": "键盘上的红色大字从「30%」降到「0%」，让回报缩水的落差一下显现。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "核心冲击力来自红色超大数字的阶梯式骤降。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "双手继续敲击白色键盘。",
+     "position": "斜俯拍近景，白键横贯中部，双手分居左下和右侧，左上露出浅色桌面。",
+     "at": "",
+     "from": 10.6,
+     "to": 11.6,
+     "role": "用仍在进行的劳作衬托回报数字的下跌。",
+     "motion": {
+      "edgeMotion": 18.273,
+      "edgeChanged": 0.3314,
+      "solidShare": 0.071
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "3096",
+     "position": "位置区中中",
+     "box": {
+      "x": 219,
+      "y": 345,
+      "w": 566,
+      "h": 398
+     },
+     "at": "十甚至零",
+     "from": 10.8,
+     "to": 11.1,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "用红色「30%」先量化低回报，为随后出现的「0%」形成对照。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "却每次都只能得到",
+     "position": "位置区中中",
+     "box": {
+      "x": 218,
+      "y": 414,
+      "w": 567,
+      "h": 167
+     },
+     "at": "甚至零回",
+     "from": 11.1,
+     "to": 11.5,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "提示观众把中央的百分比读作实际得到的回报。"
+    }
+   ]
+  },
+  "s006": {
+   "shotId": "s006",
+   "paragraph": "p02",
+   "start": 11.6,
+   "end": 13.8,
+   "asr": "报。请相信这不是你的错觉，",
+   "effect": "红色「0%」在敲键盘的画面上淡下去，两行文字接着回应观众的自我怀疑，末格可见黑屏。",
+   "device": "代入",
+   "weight": "packaging",
+   "weightReason": "画面延续劳作空镜，情绪安抚与脱责逻辑全靠大字传达。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "双手仍在敲击白色键盘。",
+     "position": "斜俯拍近景，键盘斜跨画心，双手从左下和右侧伸入，中部承接两行文字。",
+     "at": "",
+     "from": 11.6,
+     "to": 13.8,
+     "role": "延续刚刚呈现零回报的劳作情境，让安抚落在同一个体验上。",
+     "motion": {
+      "edgeMotion": 12.272,
+      "edgeChanged": 0.2414,
+      "solidShare": 0.068
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "请相信X",
+     "position": "位置区中中",
+     "box": {
+      "x": 404,
+      "y": 362,
+      "w": 237,
+      "h": 134
+     },
+     "at": "请相信这",
+     "from": 12.1,
+     "to": 13.7,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用「请相信」直接对观众说话，把语气从展示落差转向安抚。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "这不是你的错觉",
+     "position": "位置区中中",
+     "box": {
+      "x": 301,
+      "y": 529,
+      "w": 399,
+      "h": 126
+     },
+     "at": "这不是你",
+     "from": 12.7,
+     "to": 13.7,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用第二行确认观众的感受，并以红字强调「不是」。"
+    }
+   ]
+  },
+  "s007": {
+   "shotId": "s007",
+   "paragraph": "p02",
+   "start": 13.8,
+   "end": 17.2,
+   "asr": "更不是你的能力问题。问题的根源在于你被困在了一个单",
+   "effect": "「能力问题」先被黑底单独托出，随后金融数据墙渐显，视线从个人能力移向外部体系。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "黑底转滚动金融数据墙给出宏大外部体系隐喻，大字讲清具体归因。",
+   "cuts": [
+    {
+     "second": 15.4,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "纯色底",
+     "layer": "底",
+     "genre": "黑底金句大字屏",
+     "content": "整屏纯黑。",
+     "position": "黑色铺满画幅，中央承接关键词，四周留出大面积黑色空间。",
+     "at": "",
+     "from": 13.8,
+     "to": 15.4,
+     "role": "把观众的视线集中到「能力问题」四字上。",
+     "color": "#000000",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.946
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "能力问题",
+     "position": "位置区中中",
+     "box": {
+      "x": 301,
+      "y": 419,
+      "w": 406,
+      "h": 202
+     },
+     "at": "更不是你",
+     "from": 13.8,
+     "to": 16.9,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "将观众可能归咎于自己的「能力问题」放在中央，作为随后重新归因的焦点。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "问题的根源在于",
+     "position": "位置区上中",
+     "box": {
+      "x": 297,
+      "y": 195,
+      "w": 405,
+      "h": 154
+     },
+     "at": "问题的根",
+     "from": 15.1,
+     "to": 16.2,
+     "entrance": "滑入",
+     "sound": false,
+     "source": "code",
+     "role": "在画面上方点出「根源」，引导观众等候新的解释。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "深蓝色透视数据墙渐显，屏面布满红绿数字与行情图形。",
+     "position": "数据墙铺满画幅，右侧数字较密，墙面向左侧暗处纵深延伸。",
+     "at": "",
+     "from": 15.4,
+     "to": 17.2,
+     "role": "把接下来的归因放进可见的经济体系语境。",
+     "motion": {
+      "edgeMotion": 8.323,
+      "edgeChanged": 0.2045,
+      "solidShare": 0.522
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "你被困在可可面",
+     "position": "位置区下中",
+     "box": {
+      "x": 261,
+      "y": 687,
+      "w": 429,
+      "h": 171
+     },
+     "at": "你被困在",
+     "from": 16.3,
+     "to": 16.9,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用下方「你被困在了一个」把观众带入受限处境，并将句意递给随后出现的薪酬体系。"
+    }
+   ]
+  },
+  "s008": {
+   "shotId": "s008",
+   "paragraph": "p02",
+   "start": 17.2,
+   "end": 18.4,
+   "asr": "一的薪酬体系里。",
+   "effect": "数据墙中央的红橙色大字把受限处境落到「单一的薪酬体系」上，末尾接出「赚钱方式」。",
+   "device": "比喻",
+   "weight": "packaging",
+   "weightReason": "核心概念定义由居中红字直接传递，数据墙提供资本语境。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "深蓝金融数据墙延续，红绿行情数字与图形在画面上变化。",
+     "position": "墙面充满画幅，右侧数字较近且密，左侧偏暗并向远处收束。",
+     "at": "",
+     "from": 17.2,
+     "to": 18.4,
+     "role": "用成排的金融数据为薪酬体系提供经济语境。",
+     "motion": {
+      "edgeMotion": 7.962,
+      "edgeChanged": 0.2064,
+      "solidShare": 0.484
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "单一的薪酬体系",
+     "position": "位置区中中",
+     "box": {
+      "x": 189,
+      "y": 396,
+      "w": 619,
+      "h": 208
+     },
+     "at": "一的薪酬",
+     "from": 17.2,
+     "to": 18.2,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "用居中高对比大字给前一句的受限处境落下具体名称。"
+    }
+   ]
+  },
+  "s009": {
+   "shotId": "s009",
+   "paragraph": "p02",
+   "start": 18.4,
+   "end": 19,
+   "asr": "而这个世界上",
+   "effect": "金融数据墙继续铺在底下，白字中的黄色「赚钱方式」把话题从单一薪酬拉到更大的范围。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "观点推进主要靠居中大字完成，数据墙作为经济背景托底。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "深蓝金融数据墙上密布彩色行情数字和图形。",
+     "position": "墙面以斜向透视铺满画幅，彩色数据集中在中右侧，左侧偏暗。",
+     "at": "",
+     "from": 18.4,
+     "to": 19,
+     "role": "延续金融语境，承接从薪酬体系向赚钱方式的转题。",
+     "motion": {
+      "edgeMotion": 7.299,
+      "edgeChanged": 0.1773,
+      "solidShare": 0.512
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "而这个世界上的赚钱方式",
+     "position": "位置区中中",
+     "box": {
+      "x": 162,
+      "y": 438,
+      "w": 673,
+      "h": 125
+     },
+     "at": "而这个世",
+     "from": 18.4,
+     "to": 19,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用白字铺陈话题，再用黄色突出下一步要讲的「赚钱方式」。"
+    }
+   ]
+  },
+  "s010": {
+   "shotId": "s010",
+   "paragraph": "p02",
+   "start": 19,
+   "end": 20.4,
+   "asr": "的赚钱方式早已发",
+   "effect": "白黄句子之后，红字以一度撑出画框的体量闯入，再收成居中的「翻天覆地的变化」。",
+   "device": "夸张",
+   "weight": "packaging",
+   "weightReason": "背景延续同一数据墙，核心语义切换全靠居中文字完成。",
+   "cuts": [
+    {
+     "second": 19.87,
+     "kind": "渐变",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "整屏延续深蓝金融数据墙，可见密集的红绿数字和行情图形。",
+     "position": "数据墙斜向铺满画面，右侧较亮且密，左侧沿透视向暗处延伸。",
+     "at": "",
+     "from": 19,
+     "to": 20.4,
+     "role": "以连续的金融背景衬托前景红字的尺度变化。",
+     "motion": {
+      "edgeMotion": 8.65,
+      "edgeChanged": 0.214,
+      "solidShare": 0.514
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "而这个世界上的赚钱方式",
+     "position": "位置区中中",
+     "box": {
+      "x": 162,
+      "y": 438,
+      "w": 673,
+      "h": 125
+     },
+     "at": "上的赚钱",
+     "from": 19,
+     "to": 20.1,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "维持「赚钱方式」这一话题，让随后出现的红字有明确的指向。"
+    }
+   ]
+  },
+  "s011": {
+   "shotId": "s011",
+   "paragraph": "p02",
+   "start": 20.4,
+   "end": 21.8,
+   "asr": "生了翻天覆地的变化。",
+   "effect": "红色「翻天覆地的变化」在数据墙上停留并收束判断，末格可见蓝调滨水城市天际线。",
+   "device": "夸张",
+   "weight": "packaging",
+   "weightReason": "核心收束判断全靠红色大字定格传达。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "深蓝金融数据墙上可见红绿行情数字与彩色图形。",
+     "position": "数据墙斜向铺满画面，右侧信息更密，左侧较暗，中心托住横向展开的红字。",
+     "at": "",
+     "from": 20.4,
+     "to": 21.8,
+     "role": "以金融行情视觉承托对赚钱方式变化的收束判断。",
+     "motion": {
+      "edgeMotion": 8.174,
+      "edgeChanged": 0.2038,
+      "solidShare": 0.496
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "翻天覆地的变化",
+     "position": "位置区中中",
+     "box": {
+      "x": 141,
+      "y": 411,
+      "w": 821,
+      "h": 188
+     },
+     "at": "发生了翻",
+     "from": 20.4,
+     "to": 21.6,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "用持续居中的红色大字强化变化的幅度，并给观众留出读完的时间。"
+    }
+   ]
+  },
+  "s012": {
+   "shotId": "s012",
+   "paragraph": "p03",
+   "start": 21.8,
+   "end": 29,
+   "asr": "我要告诉你一个真相，达到远超当下的收入，本质上与你的经验和学历无关，只与你能否抓住风口，打破信息差有关。",
+   "effect": "蓝调天际线和数据光环托住居中大字，观众的注意力随白、黄、红字从收入转向抓住风口和打破信息差。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "城市夜景只提供宏大财富格局，破焦虑的核心逻辑全由大字承载。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "黄昏时的上海陆家嘴天际线和江面，画面上有淡蓝色环形光纹与点线网格。",
+     "position": "航拍远景，楼群横贯画面中部，高楼集中在中左，天空与江面分占上下。",
+     "at": "",
+     "from": 21.8,
+     "to": 29,
+     "role": "用开阔的城市尺度和数据光纹给口播中的机会话题铺底。",
+     "motion": {
+      "edgeMotion": 2.761,
+      "edgeChanged": 0.0474,
+      "solidShare": 0.093
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "我要告诉你一个真相",
+     "position": "位置区中中",
+     "box": {
+      "x": 206,
+      "y": 440,
+      "w": 548,
+      "h": 126
+     },
+     "at": "我要告诉",
+     "from": 21.9,
+     "to": 24.4,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用红色的「真相」吊起好奇心。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "拿到远超当下的收入",
+     "position": "位置区中中",
+     "box": {
+      "x": 231,
+      "y": 529,
+      "w": 541,
+      "h": 115
+     },
+     "at": "达到远超",
+     "from": 23.1,
+     "to": 24.4,
+     "entrance": "滑入",
+     "sound": false,
+     "source": "code",
+     "role": "把抽象的「真相」落到观众在意的收入结果上。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "本质上与你的经验和学历无关",
+     "position": "位置区中右",
+     "box": {
+      "x": 98,
+      "y": 420,
+      "w": 799,
+      "h": 189
+     },
+     "at": "本质上与",
+     "from": 24.5,
+     "to": 26.3,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "突出经验和学历，把观众熟悉的两个衡量标准拉到台前。"
+    },
+    {
+     "id": "t4",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "只与你能否打破信息差",
+     "position": "位置区中中（原片只读出位置区，没有量框）",
+     "at": "关，只与",
+     "from": 26.3,
+     "to": 29,
+     "entrance": "闪烁故障",
+     "sound": false,
+     "source": "code",
+     "role": "保留「只与你能否」作句干，先突出抓住风口，再用红字落到打破信息差。"
+    }
+   ]
+  },
+  "s013": {
+   "shotId": "s013",
+   "paragraph": "p03",
+   "start": 29,
+   "end": 30.2,
+   "asr": "过去是电商公众",
+   "effect": "俯拍街景上先后浮出快递箱仓库和文章页面，让电商与公众号变成一眼能认出的旧机会样本。",
+   "device": "证据",
+   "weight": "shared",
+   "weightReason": "仓库和文章滚屏具象化旧行业，黄字点名时代标签，互相补全。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "垂直俯拍街面，行人在斑马线和道路上穿行，街边聚着人。",
+     "position": "全幅俯拍远景，斑马线横在下部，右侧仍可看到街面和行人。",
+     "at": "",
+     "from": 29,
+     "to": 30.2,
+     "role": "为逐栏出现的旧行业画面提供连续背景。",
+     "motion": {
+      "edgeMotion": 17.853,
+      "edgeChanged": 0.302,
+      "solidShare": 0.498
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "实拍空镜叠字画面",
+     "content": "从高处看进仓库，成排纸箱堆满地面。",
+     "position": "左侧第一栏，仓库纵深和纸箱在窄画幅中可见。",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 310,
+      "h": 1000
+     },
+     "at": "",
+     "from": 29.38,
+     "to": 30.2,
+     "role": "用密集的纸箱给电商配上直观的场景。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "电商",
+     "position": "位置区中左",
+     "box": {
+      "x": 114,
+      "y": 451,
+      "w": 119,
+      "h": 104
+     },
+     "at": "商公众号",
+     "from": 29.7,
+     "to": 30.2,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "给仓库画面点名，让观众立即读出第一个旧赛道。"
+    },
+    {
+     "id": "o2",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "实拍空镜叠字画面",
+     "content": "白底文章页面，能看见多行黑字和编号。",
+     "position": "中间竖栏，由下方浮现，白页占据栏内主要位置。",
+     "box": {
+      "x": 310,
+      "y": 0,
+      "w": 375,
+      "h": 1000
+     },
+     "at": "",
+     "from": 29.88,
+     "to": 30.2,
+     "role": "用图文页面把列表从电商推进到公众号。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s014": {
+   "shotId": "s014",
+   "paragraph": "p03",
+   "start": 30.2,
+   "end": 31.6,
+   "asr": "号短视频时代，现在",
+   "effect": "短视频画面补齐旧赛道三栏，随后红色「AI时代」压过三个黄字，形成鲜明的时代对照。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "三栏实景演旧赛道，巨幅红字与红叉完成淘汰宣告。",
+   "cuts": [
+    {
+     "second": 31.37,
+     "kind": "硬切",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "承接上一镜的俯拍街景，行人与斑马线主要在右侧空位露出。",
+     "position": "全幅俯拍底图，左中已被竖栏覆盖，右侧随后也被竖栏填满。",
+     "at": "",
+     "from": 30.2,
+     "to": 31.6,
+     "role": "延续旧赛道逐栏展开的过程，给右栏留下入场位置。",
+     "motion": {
+      "edgeMotion": 13.239,
+      "edgeChanged": 0.2831,
+      "solidShare": 0.085
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "实拍空镜叠字画面",
+     "content": "仓库里铺开成排的纸箱，后方可见仓库内部。",
+     "position": "左侧全高窄栏，箱堆集中在中下部。",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 310,
+      "h": 1000
+     },
+     "at": "",
+     "from": 30.2,
+     "to": 31.6,
+     "role": "保留电商的实景参照，让三项旧机会可以同屏比较。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o2",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "实拍空镜叠字画面",
+     "content": "白底文章页面滚动，多行文字和编号依次经过。",
+     "position": "居中全高竖栏，白页占满栏宽。",
+     "box": {
+      "x": 310,
+      "y": 0,
+      "w": 375,
+      "h": 1000
+     },
+     "at": "",
+     "from": 30.2,
+     "to": 31.6,
+     "role": "用文章滚屏给公众号提供持续可见的画面参照。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "电商",
+     "position": "位置区中左",
+     "box": {
+      "x": 114,
+      "y": 451,
+      "w": 119,
+      "h": 104
+     },
+     "at": "众号短视",
+     "from": 30.2,
+     "to": 31.4,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "延续左栏的电商标签，维持并列关系。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "公众号",
+     "position": "位置区中中",
+     "box": {
+      "x": 406,
+      "y": 442,
+      "w": 187,
+      "h": 121
+     },
+     "at": "众号短视",
+     "from": 30.2,
+     "to": 31.4,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "为中间滚动的文章页面点出公众号身份。"
+    },
+    {
+     "id": "o3",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "实操与直播场景演示",
+     "content": "室内桌边可见一人背向镜头，旁边有人和桌面物件。",
+     "position": "右侧第三栏，先从下部入画，再填满右侧，背影位于栏内偏右。",
+     "box": {
+      "x": 685,
+      "y": 0,
+      "w": 315,
+      "h": 1000
+     },
+     "at": "",
+     "from": 30.57,
+     "to": 31.6,
+     "role": "用室内人物场景补齐短视频一栏，完成三个旧赛道的并列。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "短视频",
+     "position": "位置区中右",
+     "box": {
+      "x": 735,
+      "y": 442,
+      "w": 188,
+      "h": 117
+     },
+     "at": "视频时代",
+     "from": 30.7,
+     "to": 31.5,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "给新入场的右栏点名，补齐三个旧赛道。"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "三个红色大叉号",
+     "position": "按框",
+     "box": {
+      "x": 110,
+      "y": 430,
+      "w": 820,
+      "h": 140
+     },
+     "at": "现在是A",
+     "from": 31.4,
+     "to": 31.6,
+     "sound": true,
+     "source": "code",
+     "role": "用红叉同时划过三个旧标签，把视线让给中央的「AI时代」。",
+     "sfx": "重击"
+    }
+   ]
+  },
+  "s015": {
+   "shotId": "s015",
+   "paragraph": "p03",
+   "start": 31.6,
+   "end": 34,
+   "asr": "是AI时代，别再被能力焦虑，绑架",
+   "effect": "中央红色「AI时代」持续压在旧赛道三栏上，下方逐步补齐反焦虑短句，把时代对照转成直接劝说。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "背景退为陪衬，新时代定调和反焦虑呼吁全由巨幅红字与底句承担。",
+   "cuts": [
+    {
+     "second": 31.73,
+     "kind": "渐变",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "满幅三栏并排，左侧是堆满纸箱的仓库，中间是滚动的白底文章，右侧是室内桌边人物。",
+     "position": "三条全高竖栏铺满画布，中间白页最亮，右侧人物以背影入画。",
+     "at": "",
+     "from": 31.6,
+     "to": 34,
+     "role": "让三个旧赛道继续留在红色标题后方，作为时代对照的背景。",
+     "motion": {
+      "edgeMotion": 7.674,
+      "edgeChanged": 0.1813,
+      "solidShare": 0.064
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "三个红色大叉号",
+     "position": "按框",
+     "box": {
+      "x": 110,
+      "y": 430,
+      "w": 820,
+      "h": 140
+     },
+     "at": "在是AI",
+     "from": 31.6,
+     "to": 34,
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "延续对三个旧标签的划除，维持新旧对照。"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "别再被“能力焦虑”绑架",
+     "position": "位置区下左（原片只读出位置区，没有量框）",
+     "at": "别再被能",
+     "from": 32.6,
+     "to": 34,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "把时代判断落到「别再被能力焦虑绑架」这句直接劝说上。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "短视频",
+     "position": "位置区中右",
+     "box": {
+      "x": 735,
+      "y": 442,
+      "w": 188,
+      "h": 117
+     },
+     "at": "再被能力",
+     "from": 32.7,
+     "to": 33.9,
+     "entrance": "直接出现",
+     "识别核对": {
+      "口播对不上": true,
+      "看截图": "画面上就是这几个字"
+     },
+     "sound": false,
+     "source": "code",
+     "role": "保留右栏的旧赛道标签，让观众仍能辨认红叉指向的内容。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "绑架",
+     "position": "位置区下右",
+     "box": {
+      "x": 656,
+      "y": 651,
+      "w": 81,
+      "h": 74
+     },
+     "at": "被能力焦",
+     "from": 32.9,
+     "to": 34,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "补齐句尾的动作词，让反焦虑短句完整落下。"
+    },
+    {
+     "id": "t4",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI时代",
+     "position": "位置区中中",
+     "box": {
+      "x": 111,
+      "y": 317,
+      "w": 634,
+      "h": 277
+     },
+     "at": "被能力焦",
+     "from": 32.9,
+     "to": 33.9,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "用中央超大红字确立新时代的主题，压过背景中的旧标签。"
+    }
+   ]
+  },
+  "s016": {
+   "shotId": "s016",
+   "paragraph": "p03",
+   "start": 34,
+   "end": 39,
+   "asr": "普通人逆袭的捷径，就已坐上那场最早出发的列车，就像现在爆火的AI绘画",
+   "effect": "夜间立交的车流带出赶早出发的动感，左侧再滑入动漫插画，把「赶上机会」落到 AI 绘画实例。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "立交车流隐喻飞驰列车，左栏动漫直给成品视觉，文字明确概念。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "夜间城市航拍，灯火中的楼群与多层立交可见，车流沿金色道路穿行。",
+     "position": "俯拍远景，深色楼群在上方，发亮的立交从中部斜向下方展开。",
+     "at": "",
+     "from": 34,
+     "to": 39,
+     "role": "用连续向前的车流承接「最早出发的列车」这一比喻。",
+     "motion": {
+      "edgeMotion": 2.237,
+      "edgeChanged": 0.0366,
+      "solidShare": 0.504
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "普通人逆袭的捷径",
+     "position": "位置区中中",
+     "box": {
+      "x": 270,
+      "y": 451,
+      "w": 459,
+      "h": 111
+     },
+     "at": "普通人逆",
+     "from": 34.1,
+     "to": 37.3,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "先亮出「普通人逆袭」的诉求，用黄字把注意力落到「捷径」。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "就是坐上那趟最早出发的列车",
+     "position": "位置区中中",
+     "box": {
+      "x": 14,
+      "y": 514,
+      "w": 969,
+      "h": 145
+     },
+     "at": "已坐上那",
+     "from": 35.5,
+     "to": 37.3,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "把抽象的捷径写成赶上最早一趟车，赋予先行动的紧迫感。"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "AI视觉成品展示",
+     "content": "浅绿色底的动漫风人物插画，可见多个女性人物形象。",
+     "position": "紧贴左边入画，稳定后占画布约四分之一宽，主体集中在栏中。",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 245,
+      "h": 1000
+     },
+     "at": "",
+     "from": 38.22,
+     "to": 39,
+     "role": "提供第一个可见的 AI 技能成品，为后续逐栏展示开头。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AIT绘画",
+     "position": "位置区中左",
+     "box": {
+      "x": 56,
+      "y": 466,
+      "w": 121,
+      "h": 71
+     },
+     "at": "AI绘画",
+     "from": 38.3,
+     "to": 39,
+     "entrance": "跟画面一起切进来",
+     "sound": true,
+     "source": "code",
+     "role": "给左栏插画标出 AI 绘画这一技能，承接从比喻到实例的转折。",
+     "sfx": "其他"
+    }
+   ]
+  },
+  "s017": {
+   "shotId": "s017",
+   "paragraph": "p03",
+   "start": 39,
+   "end": 40.4,
+   "asr": "AI视频剪辑AI",
+   "effect": "夜景上从一栏扩展到三栏，插画、人物短片和键盘操作随列举逐项出现。",
+   "device": "证据",
+   "weight": "shared",
+   "weightReason": "各栏画面展示实际产出形态，黄字精准标注技能名称。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "延续夜间楼群与亮着金色灯光的立交桥航拍。",
+     "position": "全幅高位远景，左侧逐步被竖栏遮住，右侧仍露出道路和楼群。",
+     "at": "",
+     "from": 39,
+     "to": 40.4,
+     "role": "让新增竖栏沿同一画布连续铺开，保持与上一镜的连接。",
+     "motion": {
+      "edgeMotion": 8.65,
+      "edgeChanged": 0.1635,
+      "solidShare": 0.389
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "AI视觉成品展示",
+     "content": "浅绿底动漫人物插画，女性人物形象保持在左栏。",
+     "position": "最左侧全高窄栏，人物集中在栏中部。",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 245,
+      "h": 1000
+     },
+     "at": "",
+     "from": 39,
+     "to": 40.4,
+     "role": "保留已展示的绘画实例，作为技能列表的第一项。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AIT绘画",
+     "position": "位置区中左",
+     "box": {
+      "x": 56,
+      "y": 466,
+      "w": 121,
+      "h": 71
+     },
+     "at": "AI视频",
+     "from": 39,
+     "to": 40.4,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "继续标注左栏的绘画示例，方便观众对应画面和技能。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI视频剪辑",
+     "position": "位置区中中",
+     "box": {
+      "x": 258,
+      "y": 456,
+      "w": 227,
+      "h": 91
+     },
+     "at": "AI视频",
+     "from": 39.1,
+     "to": 40.4,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "给第二栏的人物短片标出「AI视频剪辑」，让新入场的画面有明确指向。"
+    },
+    {
+     "id": "o2",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "AI视觉成品展示",
+     "content": "深色环境里的人物短片，先露出长靴和腿部，后露出女性上身。",
+     "position": "左起第二条全高竖栏，人物近景占据栏内大半。",
+     "box": {
+      "x": 245,
+      "y": 0,
+      "w": 250,
+      "h": 1000
+     },
+     "at": "",
+     "from": 39.13,
+     "to": 40.4,
+     "role": "用变化的动作画面展示视频剪辑栏的成品形态。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o3",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "实操与直播场景演示",
+     "content": "笔记本电脑屏幕与键盘特写，手在键盘上操作。",
+     "position": "左起第三条全高竖栏，屏幕在上，手和键盘在下。",
+     "box": {
+      "x": 495,
+      "y": 0,
+      "w": 245,
+      "h": 1000
+     },
+     "at": "",
+     "from": 40.13,
+     "to": 40.4,
+     "role": "用敲键盘的动作引出下一项 AI 写作。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s018": {
+   "shotId": "s018",
+   "paragraph": "p03",
+   "start": 40.4,
+   "end": 41,
+   "asr": "写作和A",
+   "effect": "绘画、剪辑和写作在三条竖栏中同时可见，最右侧的一格夜景让观众看到列表还在展开。",
+   "device": "证据",
+   "weight": "shared",
+   "weightReason": "三栏动态与三个技能名共同构成清晰的产品矩阵感。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "同一城市夜景，最右边露出暗色楼群和灯光。",
+     "position": "全幅航拍底图，左侧三格被竖栏覆盖，仅右侧约四分之一可见。",
+     "at": "",
+     "from": 40.4,
+     "to": 41,
+     "role": "维持前三栏的连续性，在右侧留出下一项的入场空间。",
+     "motion": {
+      "edgeMotion": 8.623,
+      "edgeChanged": 0.1574,
+      "solidShare": 0.082
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "AI视觉成品展示",
+     "content": "浅绿底的女性动漫人物插画。",
+     "position": "最左侧全高窄栏，人物集中在栏内中段。",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 245,
+      "h": 1000
+     },
+     "at": "",
+     "from": 40.4,
+     "to": 41,
+     "role": "保持绘画示例在场，便于和其他技能并列看。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o2",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "AI视觉成品展示",
+     "content": "穿白色上衣、深色下装的女性出现在较暗的场景中。",
+     "position": "左起第二条全高窄栏，人物在栏中，以中近景为主。",
+     "box": {
+      "x": 245,
+      "y": 0,
+      "w": 250,
+      "h": 1000
+     },
+     "at": "",
+     "from": 40.4,
+     "to": 41,
+     "role": "延续人物短片，让观众辨认剪辑一栏。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o3",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "实操与直播场景演示",
+     "content": "笔记本屏幕在上，手在下方键盘上敲字。",
+     "position": "左起第三条全高窄栏，近景突出键盘与手。",
+     "box": {
+      "x": 495,
+      "y": 0,
+      "w": 245,
+      "h": 1000
+     },
+     "at": "",
+     "from": 40.4,
+     "to": 41,
+     "role": "对应本镜口播里的写作，用熟悉的打字动作说明使用场景。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AIT绘画",
+     "position": "位置区中左",
+     "box": {
+      "x": 56,
+      "y": 466,
+      "w": 121,
+      "h": 71
+     },
+     "at": "I写作和",
+     "from": 40.4,
+     "to": 41,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "固定第一栏的绘画身份，帮助观众继续对照。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI视频剪辑",
+     "position": "位置区中中",
+     "box": {
+      "x": 258,
+      "y": 456,
+      "w": 227,
+      "h": 91
+     },
+     "at": "I写作和",
+     "from": 40.4,
+     "to": 41,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "明确第二栏对应 AI 视频剪辑。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI写作",
+     "position": "位置区中中",
+     "box": {
+      "x": 537,
+      "y": 455,
+      "w": 137,
+      "h": 85
+     },
+     "at": "I写作和",
+     "from": 40.4,
+     "to": 41,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "让第三栏的键盘动作与口播中的 AI 写作直接对应。"
+    }
+   ]
+  },
+  "s019": {
+   "shotId": "s019",
+   "paragraph": "p03",
+   "start": 41,
+   "end": 47,
+   "asr": "I数字人直播，他们共同构成了普通人赚钱的新基建。而这些技能的门槛远比你想象的要低。",
+   "effect": "最右一栏补齐四栏，轮换的示例托住跨栏的「新基建」和门槛总结，观众先看到技能种类，再读到这些技能容易入门的主张。",
+   "device": "证据",
+   "weight": "shared",
+   "weightReason": "满屏四分屏具象化新基建丰度，跨屏大字完成低门槛总结定调。",
+   "cuts": [
+    {
+     "second": 42.63,
+     "kind": "渐变",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "满幅四栏并排，依次可见蓝色画面和动漫人像、深色环境中的女性短片、笔记本电脑与敲键盘的手、不同造型的正面女主播。约 42.63 秒前后左侧栏内素材变化，键盘栏和右侧人物画面仍延续。",
+     "position": "四条近等宽的全高竖栏铺满屏幕，人物和手部多为中近景或特写，中央跨栏区域叠放总结文字。",
+     "at": "",
+     "from": 41,
+     "to": 47,
+     "role": "把四种 AI 技能的示例汇在满屏四栏中，给后续的合并总结提供画面参照。",
+     "motion": {
+      "edgeMotion": 9.557,
+      "edgeChanged": 0.1574,
+      "solidShare": 0.014
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AIT绘画",
+     "position": "位置区中左",
+     "box": {
+      "x": 56,
+      "y": 466,
+      "w": 121,
+      "h": 71
+     },
+     "at": "AI数字",
+     "from": 41,
+     "to": 42,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": true,
+     "source": "code",
+     "role": "为最左侧轮换的作品标出绘画类别。",
+     "sfx": "sfx.user-1c57d2ca4c366c78.v1"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI视频剪辑",
+     "position": "位置区中中",
+     "box": {
+      "x": 258,
+      "y": 456,
+      "w": 227,
+      "h": 91
+     },
+     "at": "AI数字",
+     "from": 41,
+     "to": 42,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "把第二栏的人物短片归到 AI 视频剪辑。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI写作",
+     "position": "位置区中中",
+     "box": {
+      "x": 537,
+      "y": 455,
+      "w": 137,
+      "h": 85
+     },
+     "at": "AI数字",
+     "from": 41,
+     "to": 42,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "把第三栏的键盘操作明确标成 AI 写作。"
+    },
+    {
+     "id": "t4",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI数字人直播",
+     "position": "位置区中右",
+     "box": {
+      "x": 762,
+      "y": 468,
+      "w": 215,
+      "h": 71
+     },
+     "at": "AI数字",
+     "from": 41,
+     "to": 42,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "点出新补齐的最右栏是 AI 数字人直播，完成四项列举。"
+    },
+    {
+     "id": "t5",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "它们共同构成了普通人赚钱的",
+     "position": "位置区中中",
+     "box": {
+      "x": 68,
+      "y": 440,
+      "w": 869,
+      "h": 126
+     },
+     "at": "他们共同",
+     "from": 42.1,
+     "to": 43.8,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用跨栏的一句话把四个独立示例合并为对普通人的赚钱机会。"
+    },
+    {
+     "id": "t6",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "而这些技能的门檻",
+     "position": "位置区中中",
+     "box": {
+      "x": 279,
+      "y": 381,
+      "w": 443,
+      "h": 107
+     },
+     "at": "而这些技",
+     "from": 44.4,
+     "to": 47,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "把总结从技能种类转向观众关心的入门门槛。"
+    },
+    {
+     "id": "t7",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "远比你想象的要低",
+     "position": "位置区中中",
+     "box": {
+      "x": 258,
+      "y": 515,
+      "w": 488,
+      "h": 122
+     },
+     "at": "你想象的",
+     "from": 45.9,
+     "to": 47,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "以末行红字强调门槛比预期低，落下这段的结论。"
+    }
+   ]
+  },
+  "s020": {
+   "shotId": "s020",
+   "paragraph": "p04",
+   "start": 47,
+   "end": 50.6,
+   "asr": "一台电脑利用下班后的碎片化时间，一两个小时内用A",
+   "effect": "夕阳下的一尾彩鱼先从人物肩边掠过，再占据画面，最后视野打开到落满紫金光雨的森林，奇幻感从近处的小细节扩展到整个场景。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "高审美电影感AI画面本身即核心吸引力，去掉大字让美感充分释放。",
+   "cuts": [
+    {
+     "second": 48.63,
+     "kind": "硬切",
+     "what": "换底"
+    },
+    {
+     "second": 49.53,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "夕阳逆光下，金发人物背对镜头，橙红色长鳍鱼在肩旁游过。",
+     "position": "人物肩背近景占右半幅，鱼在左侧，左上留出一片暖金色天空。",
+     "at": "",
+     "from": 47,
+     "to": 48.63,
+     "role": "用前后景的距离和夕阳轮廓光，让彩鱼掠过肩头的动作更醒目。",
+     "motion": {
+      "edgeMotion": 5.276,
+      "edgeChanged": 0.1153,
+      "solidShare": 0.393
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "蓝紫色鱼身和红色长鳍掠过绿叶与暖金色散景。",
+     "position": "鱼的特写从画面中央移过，叶片从上缘和两侧探入，背景虚化。",
+     "at": "",
+     "from": 48.63,
+     "to": 49.53,
+     "role": "把彩鱼放大，让观众看清长鳍的颜色和摆动。",
+     "motion": {
+      "edgeMotion": 17.039,
+      "edgeChanged": 0.4642,
+      "solidShare": 0.393
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b3",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "暮色森林中垂落密集的紫金色光线，近处可见深色树干和枝叶。",
+     "position": "森林全景，两侧和下缘由深色植物框住，中上部留给明亮的光雨。",
+     "at": "",
+     "from": 49.53,
+     "to": 50.6,
+     "role": "把视线从鱼的特写拉到整片森林，展示更大范围的光影效果。",
+     "motion": {
+      "edgeMotion": 33.32,
+      "edgeChanged": 0.6822,
+      "solidShare": 0.136
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s021": {
+   "shotId": "s021",
+   "paragraph": "p04",
+   "start": 50.6,
+   "end": 51.2,
+   "asr": "I生成一",
+   "effect": "紫金光雨继续从暗色林间落下，短短一镜保留了上一镜的奇幻氛围。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "精致AI角色光影画面直接担当视觉种草主角。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "暗色林间有密集的紫金色光丝向下垂落，右侧泛出暖金亮光。",
+     "position": "森林全景，深色枝叶贴着画面边缘，中部偏右留给光雨和亮光。",
+     "at": "",
+     "from": 50.6,
+     "to": 51.2,
+     "role": "延续林间的光雨，让口播转到生成成果时仍保持同一场景的氛围。",
+     "motion": {
+      "edgeMotion": 12.273,
+      "edgeChanged": 0.2738,
+      "solidShare": 0.225
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s022": {
+   "shotId": "s022",
+   "paragraph": "p04",
+   "start": 51.2,
+   "end": 52.4,
+   "asr": "套商用电竞海报，",
+   "effect": "观众顺着银发少女的视线和手势看向紫色晶体，暖金散景中的紫光成为焦点。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "微距特写光影本身即视觉奇观，无需大字抢戏。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "银发少女侧身抬手，手指逐渐靠近悬浮的紫色发光晶体，身后布满暖金色散景。",
+     "position": "人物侧面中近景居左，手从左下伸向右侧，晶体位于右侧中上部。",
+     "at": "",
+     "from": 51.2,
+     "to": 52.4,
+     "role": "用人物的视线和手指引导观众看向晶体，为随后的发光特写蓄势。",
+     "motion": {
+      "edgeMotion": 2.758,
+      "edgeChanged": 0.0414,
+      "solidShare": 0.27
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s023": {
+   "shotId": "s023",
+   "paragraph": "p04",
+   "start": 52.4,
+   "end": 55.2,
+   "asr": "剪出一条爆款短视频，写出一篇高质量推文，",
+   "effect": "手边的紫光迅速放大成满屏白闪，随即切入倾斜掠动的暗紫画面，形成明暗和速度的突变。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "炫目动态转场画面直接承担节奏快感与高能视觉冲击。",
+   "cuts": [
+    {
+     "second": 53.4,
+     "kind": "渐变",
+     "what": "不是换画面"
+    },
+    {
+     "second": 53.87,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "手指伸向紫色发光晶体，指间光芒持续增强，最终把整屏照白。",
+     "position": "手部特写从下方斜伸至画面右半部，左侧留有暖金色散景，亮光从右侧向全屏扩散。",
+     "at": "",
+     "from": 52.4,
+     "to": 53.87,
+     "role": "把伸手靠近晶体的动作推向白闪，为随后的切换蓄积冲击力。",
+     "motion": {
+      "edgeMotion": 2.876,
+      "edgeChanged": 0.0524,
+      "solidShare": 0.258
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "暗色空间里，带紫色高光的条带和块状结构斜向掠过，间或闪出冷白或暖金光点。",
+     "position": "满屏倾斜构图，斜向条带横贯画面，暗部之间穿插零散亮点。",
+     "at": "",
+     "from": 53.87,
+     "to": 55.2,
+     "role": "用暗紫色和斜向运动接住白闪，让画面在口播列举成果时突然提速。",
+     "motion": {
+      "edgeMotion": 27.88,
+      "edgeChanged": 0.5366,
+      "solidShare": 0.421
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s024": {
+   "shotId": "s024",
+   "paragraph": "p04",
+   "start": 55.2,
+   "end": 56.4,
+   "asr": "或者搭建一个二十",
+   "effect": "手与晶体的轮廓被越来越亮的粉紫光吞没，最后收成一整屏近白色。",
+   "device": "夸张",
+   "weight": "visual",
+   "weightReason": "纯净冷蓝荧光海面本身即视觉亮点，保持无大字留白。",
+   "cuts": [
+    {
+     "second": 56,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "紫粉色光晕中隐约可见伸起的手和发光晶体，光线逐渐向四周漫开。",
+     "position": "手与晶体的近景在中间偏右，左侧散落圆形光斑，主体轮廓逐渐淡入亮光。",
+     "at": "",
+     "from": 55.2,
+     "to": 56,
+     "role": "延续晶体的发光动作，并把亮度推向整屏过渡。",
+     "motion": {
+      "edgeMotion": 2.415,
+      "edgeChanged": 0.0204,
+      "solidShare": 0.294
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "纯色底",
+     "layer": "底",
+     "genre": "淡粉白纯色底",
+     "content": "全屏过渡到近白色，色值为 #fff5ff。",
+     "position": "纯色铺满画布，整屏留白。",
+     "at": "",
+     "from": 56,
+     "to": 56.4,
+     "role": "用短暂的白场结束粉紫光段落，为随后的冷蓝画面留出过渡。",
+     "color": "#fff5ff",
+     "motion": {
+      "edgeMotion": 35.133,
+      "edgeChanged": 0.9225,
+      "solidShare": 0.947
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s025": {
+   "shotId": "s025",
+   "paragraph": "p04",
+   "start": 56.4,
+   "end": 57.6,
+   "asr": "四小时不停播的数字",
+   "effect": "远处的月亮和水面的白色倒影把视线引向海平线，冷蓝色的开阔海面让上一镜白闪后的节奏缓下来。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "唯美荧光夜景延续视觉审美享受，不加干扰字。",
+   "cuts": [
+    {
+     "second": 56.57,
+     "kind": "渐变",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "深蓝夜空下，一轮亮月照在海面上，拉出纵向白色倒影，近处水面泛着蓝光。",
+     "position": "海面远景，地平线横贯画面上部，月亮和倒影接近中轴，下方留出大面积水面。",
+     "at": "",
+     "from": 56.4,
+     "to": 57.6,
+     "role": "用开阔、平稳的月夜海面缓冲前一镜的强光。",
+     "motion": {
+      "edgeMotion": 85.072,
+      "edgeChanged": 0.9867,
+      "solidShare": 0.575
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s026": {
+   "shotId": "s026",
+   "paragraph": "p04",
+   "start": 57.6,
+   "end": 62.2,
+   "asr": "人，直播间就能轻松赚到几百块的外快。这就是时代赋予我们的红",
+   "effect": "银发少女从垂眼到望向镜头，再仰头闭目，动作舒缓，末格的斜向月海延续了冷蓝月夜的氛围。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "少女从容仰头的细腻表情直接承载“轻松赚红利”的情绪感染力。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "冷蓝月夜中，银发少女先垂眼，随后抬眼望向镜头，再微仰头闭目，发丝轻动。末格可见倾斜的海平线和月光倒影。",
+     "position": "主体为略带仰角的面部特写，脸在中间偏左，右上留出蓝色夜空和圆月。末格的海平线与倒影呈斜向构图。",
+     "at": "",
+     "from": 57.6,
+     "to": 62.2,
+     "role": "用人物逐渐放松的神态承接口播里的轻松感，再以月海延续夜景氛围。",
+     "motion": {
+      "edgeMotion": 4.366,
+      "edgeChanged": 0.0933,
+      "solidShare": 0.018
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s027": {
+   "shotId": "s027",
+   "paragraph": "p05",
+   "start": 62.2,
+   "end": 63.8,
+   "asr": "利。你可能觉得这很复杂，",
+   "effect": "倾斜的蓝色月海渐换成赤脚踏过水镜的近特写，中央红字「复杂」把注意力拉到观众的顾虑上。",
+   "device": "代入",
+   "weight": "packaging",
+   "weightReason": "奇幻月夜画面延续美学氛围，预判观众顾虑的逻辑全靠居中大字。",
+   "cuts": [
+    {
+     "second": 63.07,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "深蓝海面泛着荧光，远处月亮在水上拉出一道亮白倒影。",
+     "position": "倾斜远景，海面铺向左下，月亮位于右上，中央偏右留有深蓝空间。",
+     "at": "",
+     "from": 62.2,
+     "to": 63.07,
+     "role": "用开阔的月夜水面延续奇幻氛围。",
+     "motion": {
+      "edgeMotion": 5.85,
+      "edgeChanged": 0.0717,
+      "solidShare": 0.587
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "你可能觉得这很复杂",
+     "position": "位置区中中",
+     "box": {
+      "x": 258,
+      "y": 455,
+      "w": 471,
+      "h": 100
+     },
+     "at": "可能觉得",
+     "from": 62.6,
+     "to": 63.8,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "直接说出观众可能有的顾虑，并用红色突出「复杂」。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "赤脚踏过映着月光的水面，脚和倒影随步伐移动。",
+     "position": "贴近水面的低机位特写，小腿从上方入画，脚落在左半至中央，右侧保留水面和月光。",
+     "at": "",
+     "from": 63.07,
+     "to": 63.8,
+     "role": "把视线从远处月海拉到近处动作，让居中的顾虑继续被读到。",
+     "motion": {
+      "edgeMotion": 5.749,
+      "edgeChanged": 0.1146,
+      "solidShare": 0.401
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s028": {
+   "shotId": "s028",
+   "paragraph": "p05",
+   "start": 63.8,
+   "end": 65,
+   "asr": "需要漫长的学习，",
+   "effect": "银发女孩在深蓝夜空下举麦演唱，中央由一行字变成两行，把「复杂」进一步落到学习时间上。",
+   "device": "代入",
+   "weight": "packaging",
+   "weightReason": "角色演唱仅延续唯美暗调风格，顾虑累加全靠两行居中大字。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "银发女孩在带云的深蓝夜空下手持麦克风演唱。",
+     "position": "上半身近景，人物居中偏右，麦克风斜伸向左上，两侧露出夜空。",
+     "at": "",
+     "from": 63.8,
+     "to": 65,
+     "role": "延续蓝夜氛围，让两行居中文字承担顾虑的递进。",
+     "motion": {
+      "edgeMotion": 8.256,
+      "edgeChanged": 0.2361,
+      "solidShare": 0.241
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "你可能觉得这很复杂",
+     "position": "位置区中中",
+     "box": {
+      "x": 258,
+      "y": 455,
+      "w": 471,
+      "h": 100
+     },
+     "at": "需要漫长",
+     "from": 63.8,
+     "to": 65,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "保留上一镜的「复杂」，给下方新出现的顾虑提供上文。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "需要漫长的学习",
+     "position": "位置区中中",
+     "box": {
+      "x": 487,
+      "y": 533,
+      "w": 354,
+      "h": 96
+     },
+     "at": "要漫长的",
+     "from": 64,
+     "to": 65,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "补上「需要漫长的学习」，用黄色突出「学习」，把顾虑具体化为时间成本。"
+    }
+   ]
+  },
+  "s029": {
+   "shotId": "s029",
+   "paragraph": "p05",
+   "start": 65,
+   "end": 65.8,
+   "asr": "但事实是",
+   "effect": "举麦近景继续，中央只剩白字「但事实是」，在前面的两行顾虑之后形成短促的转折。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "视觉连贯推进，逻辑反转完全靠居中四字转折词触发。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "银发女孩继续举麦，麦克风转向镜头，身后仍是深蓝天空和云。",
+     "position": "人物居中的上半身近景，麦克风靠近脸部并朝向镜头，夜空分布在两侧。",
+     "at": "",
+     "from": 65,
+     "to": 65.8,
+     "role": "保持演唱画面的连贯，让中央字句的变化带出转折。",
+     "motion": {
+      "edgeMotion": 9.798,
+      "edgeChanged": 0.2221,
+      "solidShare": 0.487
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "但事实是",
+     "position": "位置区中中",
+     "box": {
+      "x": 376,
+      "y": 443,
+      "w": 249,
+      "h": 120
+     },
+     "at": "但事实是",
+     "from": 65.1,
+     "to": 65.8,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用独占中央的一句「但事实是」打断顾虑的累积，引出后面的解释。"
+    }
+   ]
+  },
+  "s030": {
+   "shotId": "s030",
+   "paragraph": "p05",
+   "start": 65.8,
+   "end": 68,
+   "asr": "会用工具和能用工具赚钱之间",
+   "effect": "流星划过荧光海面，两句白字一左一右先后出现，中间留空，让观众看见「会用」到「能赚钱」之间还有距离。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "流星夜海烘托哲思感，核心概念对照全靠左右分列排版传达。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "白衣长发人物背向镜头望着荧光海，流星从深蓝夜空斜划下来。",
+     "position": "远景，人物靠左下，海天横向展开，中部和右侧留出较大的排字空间。",
+     "at": "",
+     "from": 65.8,
+     "to": 68,
+     "role": "用横向展开的海天承托两项概念，并让中间的空档清楚可见。",
+     "motion": {
+      "edgeMotion": 2.361,
+      "edgeChanged": 0.0357,
+      "solidShare": 0.62
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "会用",
+     "position": "位置区中左",
+     "box": {
+      "x": 164,
+      "y": 456,
+      "w": 125,
+      "h": 74
+     },
+     "at": "会用工具",
+     "from": 65.9,
+     "to": 68,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "在左侧先标出「会用」，建立对照的起点。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "能用工具赚钱",
+     "position": "位置区中右",
+     "box": {
+      "x": 524,
+      "y": 451,
+      "w": 286,
+      "h": 86
+     },
+     "at": "和能用工",
+     "from": 66.6,
+     "to": 68,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "在右侧补出「能用工具赚钱」，把结果与左侧的起点并列。"
+    }
+   ]
+  },
+  "s031": {
+   "shotId": "s031",
+   "paragraph": "p05",
+   "start": 68,
+   "end": 69.4,
+   "asr": "只隔着一层窗户纸。我",
+   "effect": "满月与银发女孩的近景上，竖排黄字「窗户纸」插进两组白字之间，把两者的距离表现成一层薄隔膜。",
+   "device": "比喻",
+   "weight": "packaging",
+   "weightReason": "核心比喻与金句冲击力完全来自左右白字加居中竖排黄字的巧妙排版。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "银发女孩低头握着麦克风，左侧是一轮大满月，右侧浮着发光的水母状形体。",
+     "position": "人物近景居中偏右，满月占据左侧，水母状形体沿右缘分布，两组白字之间留出竖排字位。",
+     "at": "",
+     "from": 68,
+     "to": 69.4,
+     "role": "延续冷蓝奇幻氛围，承托两侧白字和中间的黄色隔断。",
+     "motion": {
+      "edgeMotion": 3.075,
+      "edgeChanged": 0.0613,
+      "solidShare": 0.096
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "会用",
+     "position": "位置区中左",
+     "box": {
+      "x": 164,
+      "y": 456,
+      "w": 125,
+      "h": 74
+     },
+     "at": "只隔着一",
+     "from": 68,
+     "to": 69.3,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "在左侧保留「会用」，作为窗户纸一边的起点。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "能用工具赚钱",
+     "position": "位置区中右",
+     "box": {
+      "x": 524,
+      "y": 451,
+      "w": 286,
+      "h": 86
+     },
+     "at": "只隔着一",
+     "from": 68,
+     "to": 69.3,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "在右侧保留「能用工具赚钱」，作为窗户纸另一边的结果。"
+    }
+   ]
+  },
+  "s032": {
+   "shotId": "s032",
+   "paragraph": "p05",
+   "start": 69.4,
+   "end": 73.6,
+   "asr": "之前自己摸索AI绘画出来的图人物扭曲，根本没法看。尝",
+   "effect": "画面从冷蓝演唱场景过渡到明亮的窗前插画，再切到实拍敲键盘，话题也从自学绘画的受挫转向尝试写作。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "二次元插画锚定AI绘画主题，口播与底字幕补充自学翻车细节。",
+   "cuts": [
+    {
+     "second": 69.6,
+     "kind": "渐变",
+     "what": "换底"
+    },
+    {
+     "second": 73.37,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "段首处在上一画面的淡出过渡，首张采样已看到窗前插画。",
+     "position": "过渡段缺少独立截图，首张可见构图是居中偏左的坐姿人物和铺满背景的大窗。",
+     "at": "",
+     "from": 69.4,
+     "to": 69.6,
+     "role": "从蓝夜金句过渡到自学绘画的个人经历。",
+     "motion": {
+      "edgeMotion": 46.345,
+      "edgeChanged": 0.9425,
+      "solidShare": 0.15
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "浅色丸子头、黑裙的二次元女孩坐在大窗前，背景是晴天高楼，后段低头将蓝色笔记本电脑放在膝上操作。",
+     "position": "坐姿人物居中偏左，大窗横贯背景，右侧留出城市景观。",
+     "at": "",
+     "from": 69.6,
+     "to": 73.37,
+     "role": "用二次元插画锚定AI绘画话题，由底部字幕交代自学时的失败。",
+     "motion": {
+      "edgeMotion": 0.667,
+      "edgeChanged": 0.0064,
+      "solidShare": 0.141
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b3",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "双手在明亮桌面的白色键盘上敲击。",
+     "position": "斜拍特写，键盘从左下斜铺向右侧，手部占画面上半和中央。",
+     "at": "",
+     "from": 73.37,
+     "to": 73.6,
+     "role": "用敲键动作提前接上下一句尝试AI写作。",
+     "motion": {
+      "edgeMotion": 13.734,
+      "edgeChanged": 0.2576,
+      "solidShare": 0.139
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s033": {
+   "shotId": "s033",
+   "paragraph": "p05",
+   "start": 73.6,
+   "end": 74,
+   "asr": "是AI",
+   "effect": "白色键盘上的敲击动作配合底部「尝试AI写作」，把尝试写作带入熟悉的桌面场景。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "敲键盘具象写作行为，口播与字幕交代尝试AI写作。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "双手手指在白色键盘上连续按键。",
+     "position": "斜拍特写，手从上方和左侧入画，键盘斜占中央至下半部，桌面只在边缘露出。",
+     "at": "",
+     "from": 73.6,
+     "to": 74,
+     "role": "用熟悉的打字动作把尝试AI写作落到具体情境。",
+     "motion": {
+      "edgeMotion": 14.479,
+      "edgeChanged": 0.2306,
+      "solidShare": 0.164
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s034": {
+   "shotId": "s034",
+   "paragraph": "p05",
+   "start": 74,
+   "end": 75.6,
+   "asr": "写作内容，干巴巴像机器",
+   "effect": "反复按键的特写配上「内容干巴巴像机器人」，用重复的动作呼应写作结果的机械感。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "机械敲键提供枯燥听视觉暗示，底字幕点出内容像机器人。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "双手在白色键盘上交替落指，后段手指从按键上抬起。",
+     "position": "斜拍手部特写，键盘铺满下半部，画面集中在手指与按键接触的位置。",
+     "at": "",
+     "from": 74,
+     "to": 75.6,
+     "role": "让重复的按键动作呼应字幕里「像机器人」的评价。",
+     "motion": {
+      "edgeMotion": 16.285,
+      "edgeChanged": 0.316,
+      "solidShare": 0.107
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s035": {
+   "shotId": "s035",
+   "paragraph": "p05",
+   "start": 75.6,
+   "end": 76.6,
+   "asr": "人毫无吸引",
+   "effect": "同一键盘特写持续，底部换成「毫无吸引力」，重复的打字动作衬出写作结果的乏味。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "单调画面强化无聊感，字幕与口播给出负面评价。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "手指在白色键盘上反复抬起、落下。",
+     "position": "斜拍特写，手部在上半部和中央活动，白键盘沿对角线占据下半部。",
+     "at": "",
+     "from": 75.6,
+     "to": 76.6,
+     "role": "延续单调的打字节奏，让底部字幕给出对内容的评价。",
+     "motion": {
+      "edgeMotion": 21.767,
+      "edgeChanged": 0.3583,
+      "solidShare": 0.124
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s036": {
+   "shotId": "s036",
+   "paragraph": "p05",
+   "start": 76.6,
+   "end": 77.4,
+   "asr": "力。我一度以",
+   "effect": "敲键特写继续，底部小字从「毫无吸引力」换成「我一度以为是自己没有天赋」，叙述由评价作品转向怀疑自己。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "平凡桌面动作与自我怀疑独白共同营造真实低谷感。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "双手继续在白色键盘上操作，手指在键面上方起落。",
+     "position": "斜拍特写，左侧近处的手较大，另一只手在右上方，键盘斜铺在画面下方。",
+     "at": "",
+     "from": 76.6,
+     "to": 77.4,
+     "role": "以日常打字动作承接第一人称自述，让字幕完成向自我怀疑的转折。",
+     "motion": {
+      "edgeMotion": 20.115,
+      "edgeChanged": 0.3883,
+      "solidShare": 0.119
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s037": {
+   "shotId": "s037",
+   "paragraph": "p05",
+   "start": 77.4,
+   "end": 78.6,
+   "asr": "为是自己没有天赋，",
+   "effect": "手指从白色键盘上抬起，画面随后压暗，底部关于「没有天赋」的自述在渐暗中收住。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "画面渐暗转赛博特效预告转折，字幕收束怀疑天赋的谷底情绪。",
+   "cuts": [
+    {
+     "second": 78.37,
+     "kind": "渐变",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "双手继续敲击白色键盘，随后抬起，末格仍能辨认出压暗后的手与键盘。",
+     "position": "沿用斜拍特写，手部在上方，键盘占下半部，末段整幅画面变暗。",
+     "at": "",
+     "from": 77.4,
+     "to": 78.6,
+     "role": "用抬手和渐暗收束自我怀疑的情绪。",
+     "motion": {
+      "edgeMotion": 21.123,
+      "edgeChanged": 0.3528,
+      "solidShare": 0.088
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s038": {
+   "shotId": "s038",
+   "paragraph": "p06",
+   "start": 78.6,
+   "end": 79,
+   "asr": "直到朋友",
+   "effect": "白色推荐语随中央机械核心亮起，把叙事带到朋友推荐这一转折。",
+   "device": "代入",
+   "weight": "packaging",
+   "weightReason": "科技引擎只负责拉高转折能量感，引出朋友推荐的叙事全靠大字。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "深蓝机械空间里，圆形机械核心正对镜头，环形部件和周围光线逐渐亮起。",
+     "position": "机械核心居中，正面中远景，两侧保留大面积暗蓝空间。",
+     "at": "",
+     "from": 78.6,
+     "to": 79,
+     "role": "用中央亮起的机械核心为推荐语的出现蓄势。",
+     "motion": {
+      "edgeMotion": 11.552,
+      "edgeChanged": 0.2556,
+      "solidShare": 0.452
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "直到朋友给我推荐",
+     "position": "位置区中中",
+     "box": {
+      "x": 318,
+      "y": 392,
+      "w": 365,
+      "h": 96
+     },
+     "at": "直到朋友",
+     "from": 78.6,
+     "to": 79,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "交代朋友推荐是接下来故事的起点。"
+    }
+   ]
+  },
+  "s039": {
+   "shotId": "s039",
+   "paragraph": "p06",
+   "start": 79,
+   "end": 82.6,
+   "asr": "给我推荐这个三天AI应用直播训练营。我利用下班时间",
+   "effect": "黄字在发光机械核心前亮出训练营名称，换成线框跑车后，白字接上利用下班时间学习的经历。",
+   "device": "代入",
+   "weight": "packaging",
+   "weightReason": "3D科技特效营造前沿加速氛围，产品名称与学习场景完全由大字传达。",
+   "cuts": [
+    {
+     "second": 81,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "圆形机械装置在暗蓝空间里发光，蓝紫电光与竖向红光围绕核心闪动。",
+     "position": "圆形核心正面居中，两侧是较暗的机械空间，底部横贯蓝色光线。",
+     "at": "",
+     "from": 79,
+     "to": 81,
+     "role": "让视线集中在中央两行推荐文案上。",
+     "motion": {
+      "edgeMotion": 4.672,
+      "edgeChanged": 0.097,
+      "solidShare": 0.435
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "直到朋友给我推荐",
+     "position": "位置区中中",
+     "box": {
+      "x": 318,
+      "y": 392,
+      "w": 365,
+      "h": 96
+     },
+     "at": "友给我推",
+     "from": 79,
+     "to": 81.6,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "延续朋友推荐的来由，引出被推荐的课程。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "三天AI应用直播训练营",
+     "position": "位置区中中",
+     "box": {
+      "x": 262,
+      "y": 526,
+      "w": 475,
+      "h": 100
+     },
+     "at": "个三天A",
+     "from": 79.7,
+     "to": 81.6,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "用亮黄字突出训练营名称和三天时长。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "蓝色线框跑车横向延展，车身和车轮逐渐显出，蓝色光束扫过车身。",
+     "position": "跑车侧面横跨画面中下部，上方是较暗的蓝色空间。",
+     "at": "",
+     "from": 81,
+     "to": 82.6,
+     "role": "用车身光流接住节奏变化，让叙述转入下班学习的经历。",
+     "motion": {
+      "edgeMotion": 11.332,
+      "edgeChanged": 0.269,
+      "solidShare": 0.27
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "我利用下班时间看了",
+     "position": "位置区中中",
+     "box": {
+      "x": 289,
+      "y": 466,
+      "w": 421,
+      "h": 96
+     },
+     "at": "我利用下",
+     "from": 81.7,
+     "to": 82.6,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "交代讲述者把学习安排在下班后。"
+    }
+   ]
+  },
+  "s040": {
+   "shotId": "s040",
+   "paragraph": "p06",
+   "start": 82.6,
+   "end": 84,
+   "asr": "看了里面的AI云教",
+   "effect": "画面从线框跑车切入高速隧道，再掠过蓝色城市街道，黄字在前冲动势中亮出云教室名称。",
+   "device": "比喻",
+   "weight": "packaging",
+   "weightReason": "高速隧道与赛博都市只提供云端高速意象，具体载体名称由黄字点出。",
+   "cuts": [
+    {
+     "second": 82.97,
+     "kind": "渐变",
+     "what": "换底"
+    },
+    {
+     "second": 83.73,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "蓝色线框跑车的侧面仍占据画幅，发亮的轮廓和光束掠过车身。",
+     "position": "车身横占中下部，两侧接近画边，上方较暗。",
+     "at": "",
+     "from": 82.6,
+     "to": 82.97,
+     "role": "延续下班学习的叙述，为下一段速度画面保留衔接。",
+     "motion": {
+      "edgeMotion": 9.155,
+      "edgeChanged": 0.2003,
+      "solidShare": 0.267
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "我利用下班时间看了",
+     "position": "位置区中中",
+     "box": {
+      "x": 289,
+      "y": 466,
+      "w": 421,
+      "h": 96
+     },
+     "at": "间看了里",
+     "from": 82.6,
+     "to": 83.1,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "把下班学习的个人经历接到下一段课程介绍。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "深蓝发光隧道向前急速延伸，前方可见车影，蓝红光线向两侧拉开。",
+     "position": "前方车影和消失点靠中央，隧道顶壁与两侧光轨包围画幅。",
+     "at": "",
+     "from": 82.97,
+     "to": 83.73,
+     "role": "用向中央汇聚的光轨突出云教室标题的亮相。",
+     "motion": {
+      "edgeMotion": 12.278,
+      "edgeChanged": 0.2459,
+      "solidShare": 0.581
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "Ai云教室",
+     "position": "位置区中中",
+     "box": {
+      "x": 362,
+      "y": 286,
+      "w": 275,
+      "h": 118
+     },
+     "at": "里面的A",
+     "from": 83.1,
+     "to": 84,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "用亮黄字点名接下来要介绍的学习环境。"
+    },
+    {
+     "id": "b3",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "画面掠入夜间高楼之间的蓝光道路，路面光轨伸向远处。",
+     "position": "道路消失点靠中央，高楼分列两侧，仍有明显的中央纵深。",
+     "at": "",
+     "from": 83.73,
+     "to": 84,
+     "role": "延续向前穿行的速度感，让云教室标题在换景间保持焦点。",
+     "motion": {
+      "edgeMotion": 21.856,
+      "edgeChanged": 0.5056,
+      "solidShare": 0.4
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s041": {
+   "shotId": "s041",
+   "paragraph": "p06",
+   "start": 84,
+   "end": 84.6,
+   "asr": "室，不用",
+   "effect": "蓝光道路在高楼之间继续向前掠过，画面略有倾斜，黄字仍把视线定在云教室名称上。",
+   "device": "代入",
+   "weight": "packaging",
+   "weightReason": "背景仅维持高速科技动感，标题字定住当前讨论对象。",
+   "cuts": [
+    {
+     "second": 84.33,
+     "kind": "渐变",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "深蓝城市夜景中，镜头沿发光道路向两侧高楼之间推进，画面开始倾斜。",
+     "position": "道路从画面下方伸向中央远处，高楼沿两边抬升，中上部承托标题。",
+     "at": "",
+     "from": 84,
+     "to": 84.6,
+     "role": "保持高速前冲的科技氛围，承托持续显示的标题。",
+     "motion": {
+      "edgeMotion": 15.936,
+      "edgeChanged": 0.3894,
+      "solidShare": 0.433
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "Ai云教室",
+     "position": "位置区中中",
+     "box": {
+      "x": 362,
+      "y": 286,
+      "w": 275,
+      "h": 118
+     },
+     "at": "教室，不",
+     "from": 84,
+     "to": 84.6,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "持续标明当前介绍的是云教室。"
+    }
+   ]
+  },
+  "s042": {
+   "shotId": "s042",
+   "paragraph": "p06",
+   "start": 84.6,
+   "end": 85.8,
+   "asr": "下载任何复杂软件，",
+   "effect": "蓝光道路持续倾斜推进，黄标题下的白字把免下载的卖点直接亮出来。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "消除安装顾虑的关键卖点全靠居中第二行大字直接点破。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "蓝色道路光轨在夜间楼群之间高速延伸，视角越转越斜。",
+     "position": "光轨从画面下方收向中部远点，楼群沿边缘倾斜，字组占据中部。",
+     "at": "",
+     "from": 84.6,
+     "to": 85.8,
+     "role": "以复杂的科技画面衬托简明的免下载说明。",
+     "motion": {
+      "edgeMotion": 16.315,
+      "edgeChanged": 0.3765,
+      "solidShare": 0.424
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "Ai云教室",
+     "position": "位置区中中",
+     "box": {
+      "x": 362,
+      "y": 286,
+      "w": 275,
+      "h": 118
+     },
+     "at": "下载任何",
+     "from": 84.6,
+     "to": 85.8,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "保留功能名称，让下方的免下载说明有明确指向。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "不用下载任何软件",
+     "position": "位置区中中",
+     "box": {
+      "x": 285,
+      "y": 451,
+      "w": 427,
+      "h": 100
+     },
+     "at": "下载任何",
+     "from": 84.6,
+     "to": 85.8,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "明确说明使用云教室无需下载软件。"
+    }
+   ]
+  },
+  "s043": {
+   "shotId": "s043",
+   "paragraph": "p06",
+   "start": 85.8,
+   "end": 87,
+   "asr": "打开网页就能边",
+   "effect": "斜向道路光轨转入蓝色电路网格，第三行白字补齐了从打开网页到边学边练的使用方式。",
+   "device": "代入",
+   "weight": "packaging",
+   "weightReason": "三行整齐大字构成完整的轻上手卖点清单，电路网格充当科技托底。",
+   "cuts": [
+    {
+     "second": 86.4,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "深蓝道路光轨和沿边的城市灯点以倾斜视角向前掠过。",
+     "position": "发光道路斜贯画幅，中部较暗，两侧有零散灯点。",
+     "at": "",
+     "from": 85.8,
+     "to": 86.4,
+     "role": "延续前一镜动势，让原有两行卖点保持可读。",
+     "motion": {
+      "edgeMotion": 10.126,
+      "edgeChanged": 0.2475,
+      "solidShare": 0.786
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "Ai云教室",
+     "position": "位置区中中",
+     "box": {
+      "x": 362,
+      "y": 286,
+      "w": 275,
+      "h": 118
+     },
+     "at": "件，打开",
+     "from": 85.8,
+     "to": 87,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "在三行字组顶部标明功能名称。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "不用下载任何软件",
+     "position": "位置区中中",
+     "box": {
+      "x": 285,
+      "y": 451,
+      "w": 427,
+      "h": 100
+     },
+     "at": "件，打开",
+     "from": 85.8,
+     "to": 87,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "先交代使用前无需安装软件。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "打开网页边学边练",
+     "position": "位置区中中",
+     "box": {
+      "x": 287,
+      "y": 607,
+      "w": 425,
+      "h": 96
+     },
+     "at": "网页就能",
+     "from": 86.3,
+     "to": 87,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "把上手方式落到打开网页后同步学习和练习。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "暗蓝空间浮现密集的电路状网格、点光和青蓝横向亮线。",
+     "position": "网格铺满画幅，亮线和节点分散在四周与下部，三行字居中。",
+     "at": "",
+     "from": 86.4,
+     "to": 87,
+     "role": "用铺满画幅的科技纹理承托完整的三行说明。",
+     "motion": {
+      "edgeMotion": 15.63,
+      "edgeChanged": 0.4581,
+      "solidShare": 0.501
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s044": {
+   "shotId": "s044",
+   "paragraph": "p06",
+   "start": 87,
+   "end": 87.8,
+   "asr": "学边练。才",
+   "effect": "三行云教室说明在电路背景上收尾，清屏后露出正向延伸的全息通道，为接下来的学习成果留出空间。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "视觉随科技通道换景，速成时间悬念全由居中“三天”二字建立。",
+   "cuts": [
+    {
+     "second": 87.5,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "蓝色电路状网格和横向光束继续掠过暗色画面。",
+     "position": "网格和点光铺满画幅，青蓝横线穿过中下部，三行字仍居中。",
+     "at": "",
+     "from": 87,
+     "to": 87.5,
+     "role": "承托云教室说明的最后一次完整停留。",
+     "motion": {
+      "edgeMotion": 12.111,
+      "edgeChanged": 0.3164,
+      "solidShare": 0.636
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "Ai云教室",
+     "position": "位置区中中",
+     "box": {
+      "x": 362,
+      "y": 286,
+      "w": 275,
+      "h": 118
+     },
+     "at": "学边练。",
+     "from": 87,
+     "to": 87.5,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "在功能说明退场前保留云教室的名称。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "不用下载任何软件",
+     "position": "位置区中中",
+     "box": {
+      "x": 285,
+      "y": 451,
+      "w": 427,
+      "h": 100
+     },
+     "at": "学边练。",
+     "from": 87,
+     "to": 87.5,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "保留免下载这一使用条件，供观众读完整组说明。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "打开网页边学边练",
+     "position": "位置区中中",
+     "box": {
+      "x": 287,
+      "y": 607,
+      "w": 425,
+      "h": 96
+     },
+     "at": "学边练。",
+     "from": 87,
+     "to": 87.5,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "以网页内边学边练结束功能说明。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "蓝色全息城市通道向远处延伸，两旁是高耸的发光结构，前方浮着矩形光框。",
+     "position": "通道消失点靠中央，亮轨从底部伸向远处，两侧发光结构围出纵深。",
+     "at": "",
+     "from": 87.5,
+     "to": 87.8,
+     "role": "用新场景把节奏从功能说明转向成果叙述。",
+     "motion": {
+      "edgeMotion": 25.132,
+      "edgeChanged": 0.5275,
+      "solidShare": 0.354
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s045": {
+   "shotId": "s045",
+   "paragraph": "p06",
+   "start": 87.8,
+   "end": 92.6,
+   "asr": "三天，我就做出那个商用标准的作品。后面我才恍然大悟，不是我笨，而是我没",
+   "effect": "全息通道上的大字先强调三天做出商用标准作品，随后随画面倾转和近掠，把注意力转到讲述者的顿悟。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "科技纵深背景烘托顿悟通透感，速成结果与反转逻辑全靠居中大字递进。",
+   "cuts": [
+    {
+     "second": 91.93,
+     "kind": "硬切",
+     "what": "换底"
+    },
+    {
+     "second": 92.2,
+     "kind": "硬切",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "镜头沿蓝色全息城市通道推进，掠过悬浮矩形光框，后段视角倾斜。",
+     "position": "初段通道向中央汇聚，近处矩形光框逐渐占据右侧和画面中部。",
+     "at": "",
+     "from": 87.8,
+     "to": 91.93,
+     "role": "维持向前推进的节奏，承托从展示成果到反思的字组递进。",
+     "motion": {
+      "edgeMotion": 8.379,
+      "edgeChanged": 0.2047,
+      "solidShare": 0.3
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "三天商用标准作品",
+     "position": "位置区中左",
+     "box": {
+      "x": 244,
+      "y": 412,
+      "w": 514,
+      "h": 132
+     },
+     "at": "才三天，",
+     "from": 87.8,
+     "to": 90.1,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "把三天耗时和商用标准作品并在一处，突出成果。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "后面我才恍然大悟",
+     "position": "位置区中中",
+     "box": {
+      "x": 312,
+      "y": 462,
+      "w": 375,
+      "h": 93
+     },
+     "at": "后面我才",
+     "from": 90.2,
+     "to": 91.4,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "把叙述从成果转到讲述者对原先困难的反思。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "不是我笨",
+     "position": "位置区中中",
+     "box": {
+      "x": 395,
+      "y": 354,
+      "w": 211,
+      "h": 112
+     },
+     "at": "不是我笨",
+     "from": 91.4,
+     "to": 92.6,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用红色强调自我否定中的关键词，带出认知转折。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "红青发光框边和蓝色光束从近处斜掠而过，画面短暂模糊后显出更清楚的框线与暗蓝点光。",
+     "position": "粗亮框边斜切画幅，光束沿斜向延伸，字组集中在中央。",
+     "at": "",
+     "from": 91.93,
+     "to": 92.6,
+     "role": "用贴近镜头的光框掠过强化认知转折。",
+     "motion": {
+      "edgeMotion": 36.255,
+      "edgeChanged": 0.6628,
+      "solidShare": 0.283
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t4",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "面是我没掌握那个",
+     "position": "位置区中中",
+     "box": {
+      "x": 318,
+      "y": 529,
+      "w": 367,
+      "h": 85
+     },
+     "at": "而是我没",
+     "from": 92.1,
+     "to": 92.6,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "把原因指向尚未掌握的东西，为下一镜的概念揭晓留出悬念。"
+    }
+   ]
+  },
+  "s046": {
+   "shotId": "s046",
+   "paragraph": "p06",
+   "start": 92.6,
+   "end": 95.6,
+   "asr": "掌握那个商业开关。原来我最缺的不是能力的提",
+   "effect": "红青霓虹方框持续穿梭，黄字先揭晓“商业开关”，随后把注意力移到对能力提升的重新判断。",
+   "device": "比喻",
+   "weight": "packaging",
+   "weightReason": "高速霓虹通道维持顿悟爽感，核心概念词与认知升华全由大字承载。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "暗蓝空间中悬浮着多组红青描边的立体矩形光框，彩色光束在框间延伸，镜头旋转穿行。",
+     "position": "光框和光束斜贯画面，近处大框从右侧掠过，文字维持在中央。",
+     "at": "",
+     "from": 92.6,
+     "to": 95.6,
+     "role": "用穿行的光框为“商业开关”概念营造科技氛围。",
+     "motion": {
+      "edgeMotion": 14.434,
+      "edgeChanged": 0.3191,
+      "solidShare": 0.156
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "不是我笨",
+     "position": "位置区中中",
+     "box": {
+      "x": 395,
+      "y": 354,
+      "w": 211,
+      "h": 112
+     },
+     "at": "掌握那个",
+     "from": 92.6,
+     "to": 93.9,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "延续对原先自我归因的否定，让后续概念接得上。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "面是我没掌握那个",
+     "position": "位置区中中",
+     "box": {
+      "x": 318,
+      "y": 529,
+      "w": 367,
+      "h": 85
+     },
+     "at": "掌握那个",
+     "from": 92.6,
+     "to": 93.2,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "承接上一镜留下的悬念，引出尚未掌握的关键。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "而货商业开关1",
+     "position": "位置区中中",
+     "box": {
+      "x": 293,
+      "y": 502,
+      "w": 367,
+      "h": 122
+     },
+     "at": "商业开关",
+     "from": 93.2,
+     "to": 93.9,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "用亮黄字揭晓“商业开关”这一核心概念。"
+    },
+    {
+     "id": "t4",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "原来我最缺的不是能力的提升",
+     "position": "位置区中中",
+     "box": {
+      "x": 154,
+      "y": 455,
+      "w": 695,
+      "h": 96
+     },
+     "at": "原来我最",
+     "from": 93.9,
+     "to": 95.6,
+     "entrance": "滑入",
+     "sound": false,
+     "source": "code",
+     "role": "用白黄两段文字铺垫对能力提升与机会把握的比较。"
+    }
+   ]
+  },
+  "s047": {
+   "shotId": "s047",
+   "paragraph": "p06",
+   "start": 95.6,
+   "end": 96,
+   "asr": "升，而",
+   "effect": "画面短暂被黑色遮住大半，黄色字样拉开退场，红字接入同一行结论。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "核心意思由居中单行大字维持，背景仅保持科技流动态。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "红青霓虹光框和交错光轨继续掠过，转场瞬间只在左侧露出一条背景，随后重新铺满画幅。",
+     "position": "转场中可见的发光方框靠左，恢复全幅后横竖光轨在中部交错。",
+     "at": "",
+     "from": 95.6,
+     "to": 96,
+     "role": "在句子后半截换色替换时维持同一科技空间的连续感。",
+     "motion": {
+      "edgeMotion": 5.285,
+      "edgeChanged": 0.1033,
+      "solidShare": 0.856
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "原来我最缺的不是能力的提升",
+     "position": "位置区中中",
+     "box": {
+      "x": 154,
+      "y": 455,
+      "w": 695,
+      "h": 96
+     },
+     "at": "升，而是",
+     "from": 95.6,
+     "to": 96,
+     "entrance": "滑入",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "以前半句固定阅读起点，给后半句的换字留出承接。"
+    }
+   ]
+  },
+  "s048": {
+   "shotId": "s048",
+   "paragraph": "p06",
+   "start": 96,
+   "end": 98.6,
+   "asr": "是机会的把握。这门课最暴力直接的地方在",
+   "effect": "持续旋转的霓虹光框上，红字先落定“机会的把握”，随后一行白字把注意力引向课程接下来要讲的内容。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "观点收束与下段强钩子全靠居中大字就地换色与切句完成。",
+   "cuts": [
+    {
+     "second": 96.83,
+     "kind": "渐变",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "红青立体光框在暗蓝空间内持续旋转推进，镜头掠过红色亮点和近处彩色光束。",
+     "position": "矩形光框分布在不同深度，近处光束从边缘斜穿画幅，字组持续占据中部。",
+     "at": "",
+     "from": 96,
+     "to": 98.6,
+     "role": "用连续的旋转和推进行进感把前一句结论接到后一句课程钩子。",
+     "motion": {
+      "edgeMotion": 9.69,
+      "edgeChanged": 0.2068,
+      "solidShare": 0.602
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "原来我最缺的不是能力的提升",
+     "position": "位置区中中",
+     "box": {
+      "x": 154,
+      "y": 455,
+      "w": 695,
+      "h": 96
+     },
+     "at": "是机会的",
+     "from": 96,
+     "to": 97,
+     "entrance": "滑入",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "用仍可见的白色前半句托住结论的句式。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "而是机会的把握",
+     "position": "位置区中中",
+     "box": {
+      "x": 458,
+      "y": 451,
+      "w": 394,
+      "h": 104
+     },
+     "at": "是机会的",
+     "from": 96,
+     "to": 96.9,
+     "entrance": "闪烁故障",
+     "sound": false,
+     "source": "code",
+     "role": "用红字把机会的把握标为这段认知转折的落点。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "这门课最暴力直接的地方在于",
+     "position": "位置区中中",
+     "box": {
+      "x": 193,
+      "y": 459,
+      "w": 613,
+      "h": 96
+     },
+     "at": "这门课最",
+     "from": 97,
+     "to": 98.6,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用新的白字句子开启下一段课程卖点，留下继续听的悬念。"
+    }
+   ]
+  },
+  "s049": {
+   "shotId": "s049",
+   "paragraph": "p07",
+   "start": 98.6,
+   "end": 99.2,
+   "asr": "于，他",
+   "effect": "居中的开场白横跨两段隧道，画面从红青霓虹转入冷蓝暗部，把注意力收向接下来的课程卖点。",
+   "device": "代入",
+   "weight": "packaging",
+   "weightReason": "科技隧道仅给干货推进氛围，不谈理论的承诺完全靠居中大字传递。",
+   "cuts": [
+    {
+     "second": 98.8,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "红青霓虹方框与蓝色光束组成倾斜的科技通道。",
+     "position": "方框偏左，光束斜向穿过全景，中央承接大字。",
+     "at": "",
+     "from": 98.6,
+     "to": 98.8,
+     "role": "用亮色和斜向动势托住课程亮点的开场。",
+     "motion": {
+      "edgeMotion": 13.462,
+      "edgeChanged": 0.2699,
+      "solidShare": 0.291
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "这门课最暴力直接的地方在于",
+     "position": "位置区中中",
+     "box": {
+      "x": 193,
+      "y": 459,
+      "w": 613,
+      "h": 96
+     },
+     "at": "在于，他",
+     "from": 98.6,
+     "to": 99,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "延续课程亮点的引子，留出一句话的悬念。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "画面渐入深蓝科幻隧道，地面光轨通向远处门框。",
+     "position": "正中一点透视，两侧压暗，中央有连续的文字区。",
+     "at": "",
+     "from": 98.8,
+     "to": 99.2,
+     "role": "把镜头的推进方向收拢到中央，承接下一句。",
+     "motion": {
+      "edgeMotion": 6.89,
+      "edgeChanged": 0.1789,
+      "solidShare": 0.695
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s050": {
+   "shotId": "s050",
+   "paragraph": "p07",
+   "start": 99.2,
+   "end": 101,
+   "asr": "不跟你谈空洞的理论，只教",
+   "effect": "隧道一路向前，居中文字从回应理论顾虑推进到“两件最核心的事”，让观众开始期待课程重点。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "隧道提供节奏推进感，核心课程总框架由居中大字确立。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "冷蓝隧道的方形门框层层掠过，青紫地面光轨持续向前延伸。",
+     "position": "正面广角，门框和光轨在中轴汇聚，两侧较暗，字放在中央。",
+     "at": "",
+     "from": 99.2,
+     "to": 101,
+     "role": "用连续穿门的动势串起前后两句课程主张。",
+     "motion": {
+      "edgeMotion": 13.87,
+      "edgeChanged": 0.3626,
+      "solidShare": 0.627
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "它不跟你谈空洞的理论",
+     "position": "位置区中中",
+     "box": {
+      "x": 270,
+      "y": 466,
+      "w": 459,
+      "h": 93
+     },
+     "at": "他不跟你",
+     "from": 99.2,
+     "to": 100.6,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "先回应观众对课程内容空泛的顾虑。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "只教你两件最核心的事",
+     "position": "位置区中中",
+     "box": {
+      "x": 266,
+      "y": 462,
+      "w": 471,
+      "h": 93
+     },
+     "at": "只教你两",
+     "from": 100.7,
+     "to": 101,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "明确接下来只讲两件核心的事，并用黄字强化重点。"
+    }
+   ]
+  },
+  "s051": {
+   "shotId": "s051",
+   "paragraph": "p07",
+   "start": 101,
+   "end": 103.2,
+   "asr": "你两件最核心的事。第一，如何用",
+   "effect": "狭长通道渐开成深蓝圆形大厅，中央双行大字像揭题一样推出第一件事。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "科幻大厅赋予隆重仪式感，第一卖点的完整命题靠双行大字输出。",
+   "cuts": [
+    {
+     "second": 101.53,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "冷蓝方形隧道继续向亮处推进，近处门框从画面边缘掠过。",
+     "position": "中轴对称的广角画面，暗部围住中央亮口和大字。",
+     "at": "",
+     "from": 101,
+     "to": 101.53,
+     "role": "延续总纲出现时的推进节奏。",
+     "motion": {
+      "edgeMotion": 3.987,
+      "edgeChanged": 0.0863,
+      "solidShare": 0.713
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "只教你两件最核心的事",
+     "position": "位置区中中",
+     "box": {
+      "x": 266,
+      "y": 462,
+      "w": 471,
+      "h": 93
+     },
+     "at": "你两件最",
+     "from": 101,
+     "to": 102.3,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "让课程的两项总纲跨过底画面的渐变。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "展开为深蓝色圆形科技大厅，环形结构围绕中央发光核心。",
+     "position": "偏俯视大全景，核心在中下部，上方和中轴容纳两行大字。",
+     "at": "",
+     "from": 101.53,
+     "to": 103.2,
+     "role": "用空间打开的变化突出第一项课程主题的揭示。",
+     "motion": {
+      "edgeMotion": 10.532,
+      "edgeChanged": 0.2099,
+      "solidShare": 0.722
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "如何用AI生成能卖钱的作品",
+     "position": "位置区中中",
+     "box": {
+      "x": 47,
+      "y": 507,
+      "w": 884,
+      "h": 156
+     },
+     "at": "第一，如",
+     "from": 102.4,
+     "to": 103.2,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "把第一项课程主题落到如何用 AI 做出可售作品。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "第一",
+     "position": "位置区中中",
+     "box": {
+      "x": 437,
+      "y": 377,
+      "w": 129,
+      "h": 115
+     },
+     "at": "一，如何",
+     "from": 102.6,
+     "to": 103.2,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "用黄色序号标出当前进入第一项。"
+    }
+   ]
+  },
+  "s052": {
+   "shotId": "s052",
+   "paragraph": "p07",
+   "start": 103.2,
+   "end": 106.6,
+   "asr": "AI生成能卖钱的作品课程，会手把手教你一套",
+   "effect": "机械核心的发光细节和随后横展的全息车体，让“手把手教一套”的承诺带上精密、有步骤的观感。",
+   "device": "比喻",
+   "weight": "packaging",
+   "weightReason": "机械核心与线框跑车提供精密系统隐喻，具体教学承诺靠大字输出。",
+   "cuts": [
+    {
+     "second": 106.33,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "圆形机械核心悬在蓝色光环上方，内部发光，周围掠过红蓝光线。",
+     "position": "正面近景，圆形装置居中，两侧偏暗，大字横跨中轴。",
+     "at": "",
+     "from": 103.2,
+     "to": 106.33,
+     "role": "以组装感鲜明的机械装置衬托课程主题和教学承诺。",
+     "motion": {
+      "edgeMotion": 4.029,
+      "edgeChanged": 0.0718,
+      "solidShare": 0.41
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "如何用AI生成能卖钱的作品",
+     "position": "位置区中中",
+     "box": {
+      "x": 47,
+      "y": 507,
+      "w": 884,
+      "h": 156
+     },
+     "at": "用AI生",
+     "from": 103.2,
+     "to": 104.8,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "延续可售作品这一学习目标。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "第一",
+     "position": "位置区中中",
+     "box": {
+      "x": 437,
+      "y": 377,
+      "w": 129,
+      "h": 115
+     },
+     "at": "用AI生",
+     "from": 103.2,
+     "to": 104.8,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "延续第一项的序号，让提问继续挂在课程结构下。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "课程会手把手教你一套",
+     "position": "位置区中中",
+     "box": {
+      "x": 247,
+      "y": 371,
+      "w": 507,
+      "h": 103
+     },
+     "at": "课程，会",
+     "from": 104.9,
+     "to": 106.6,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "把观众的注意力从学习目标转向课程的手把手教法。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "切到冷蓝色全息线框跑车，扫描般的光带掠过车身。",
+     "position": "横向展开的侧视构图，车身横跨画面中下部，中轴上方承接文字。",
+     "at": "",
+     "from": 106.33,
+     "to": 106.6,
+     "role": "承接手把手教学的文案，并把精密结构的意象带到工作流揭名。",
+     "motion": {
+      "edgeMotion": 9.636,
+      "edgeChanged": 0.2537,
+      "solidShare": 0.292
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s053": {
+   "shotId": "s053",
+   "paragraph": "p07",
+   "start": 106.6,
+   "end": 107.6,
+   "asr": "万能变现工作",
+   "effect": "全息车体上的流光托住上下两行字，观众能一眼抓住亮黄色的“万能变现工作流”。",
+   "device": "比喻",
+   "weight": "packaging",
+   "weightReason": "线框跑车仅提供精密流水线意象，方法论命名完全靠亮黄大字定格。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "蓝色全息线框跑车横陈，冷蓝光束与发亮的轮圈持续变化。",
+     "position": "横向侧视，车身在中下部，画面中央容纳上下两行字。",
+     "at": "",
+     "from": 106.6,
+     "to": 107.6,
+     "role": "用可见的线框结构衬托工作流的成套感。",
+     "motion": {
+      "edgeMotion": 11.525,
+      "edgeChanged": 0.2591,
+      "solidShare": 0.278
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "课程会手把手教你一套",
+     "position": "位置区中中",
+     "box": {
+      "x": 247,
+      "y": 371,
+      "w": 507,
+      "h": 103
+     },
+     "at": "万能变现",
+     "from": 106.6,
+     "to": 107.6,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "保留手把手教学的承诺，引出要教的方法。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "万能变现工作流",
+     "position": "位置区中中",
+     "box": {
+      "x": 231,
+      "y": 481,
+      "w": 533,
+      "h": 144
+     },
+     "at": "能变现工",
+     "from": 106.7,
+     "to": 107.6,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "用更醒目的黄字给整套方法命名。"
+    }
+   ]
+  },
+  "s054": {
+   "shotId": "s054",
+   "paragraph": "p07",
+   "start": 107.6,
+   "end": 109.4,
+   "asr": "流AI绘画不是随便画着玩，",
+   "effect": "白发少女与发光气泡组成鲜明的蓝紫画面，让观众先看到 AI 绘画的动态成品。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "高颜值AI二次元动态插画本身就是最直观的能力展品，左上角标仅做分类。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "白发动漫少女侧脸面向左侧发光圆泡，周围漂浮蓝紫光斑。",
+     "position": "侧脸近景占右半，气泡和蓝色空间留在左侧。",
+     "at": "",
+     "from": 107.6,
+     "to": 109.4,
+     "role": "以一张具备明确光影风格的动漫成品开启绘画示例。",
+     "motion": {
+      "edgeMotion": 14.571,
+      "edgeChanged": 0.3334,
+      "solidShare": 0.203
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI绘画",
+     "position": "位置区上左",
+     "box": {
+      "x": 54,
+      "y": 99,
+      "w": 154,
+      "h": 89
+     },
+     "at": "流AI绘",
+     "from": 107.7,
+     "to": 109.4,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "把这段动漫样片归入 AI 绘画模块。"
+    }
+   ]
+  },
+  "s055": {
+   "shotId": "s055",
+   "paragraph": "p07",
+   "start": 109.4,
+   "end": 111.4,
+   "asr": "而是精准生成商用的国潮插画",
+   "effect": "双飞天、飘带和金色圆光带来饱满的壁画质感，让“国潮插画”有了具体样貌，末格已带出下一张产品图。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "华丽敦煌国潮插画本身即最具说服力的商用级成品证据。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "敦煌壁画风格的两位飞天隔着圆形纹样和金光相对伸手，彩色飘带横贯画面。",
+     "position": "全景铺满纹样，两人位于左下与右上，中央为圆光和伸手动作。",
+     "at": "",
+     "from": 109.4,
+     "to": 111.4,
+     "role": "用构图与风格明确的成品举例展示国潮插画。",
+     "motion": {
+      "edgeMotion": 20.459,
+      "edgeChanged": 0.4788,
+      "solidShare": 0.22
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI绘画",
+     "position": "位置区上左",
+     "box": {
+      "x": 54,
+      "y": 99,
+      "w": 154,
+      "h": 89
+     },
+     "at": "而是精准",
+     "from": 109.4,
+     "to": 111.4,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "延续 AI 绘画分类，让国潮插画接上前一件展品。"
+    }
+   ]
+  },
+  "s056": {
+   "shotId": "s056",
+   "paragraph": "p07",
+   "start": 111.4,
+   "end": 112.4,
+   "asr": "电商产品图，",
+   "effect": "透光的粉色饮料、桃片和并排罐装产品，让观众直接看到电商产品图的成品形态。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "大牌商业静物质感的产品海报本身就是最强商用变现证据。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "阳光草地上，一杯粉色饮料里立着桃片，右侧摆着粉色易拉罐。",
+     "position": "产品静物近景，杯在中左、罐在中右，上方是浅蓝天空，草地托底。",
+     "at": "",
+     "from": 111.4,
+     "to": 112.4,
+     "role": "用完整静物构图示范饮料类电商产品图。",
+     "motion": {
+      "edgeMotion": 1.655,
+      "edgeChanged": 0.0099,
+      "solidShare": 0.195
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI绘画",
+     "position": "位置区上左",
+     "box": {
+      "x": 54,
+      "y": 99,
+      "w": 154,
+      "h": 89
+     },
+     "at": "电商产品",
+     "from": 111.4,
+     "to": 112.4,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "说明这张电商产品图属于 AI 绘画样例。"
+    }
+   ]
+  },
+  "s057": {
+   "shotId": "s057",
+   "paragraph": "p07",
+   "start": 112.4,
+   "end": 113.2,
+   "asr": "游戏角色设",
+   "effect": "发亮的粉色眼罩与对称扶耳机的姿势，让观众迅速看清赛博游戏角色的造型。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "精致炫酷的游戏角色立绘动态本身即高客单外包实力的直观证据。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "双丸子头少女戴发光粉色眼罩和耳机，双手扶住耳机，身后是蓝紫光点。",
+     "position": "正面胸像近景，头部居中，双臂朝两侧展开。",
+     "at": "",
+     "from": 112.4,
+     "to": 113.2,
+     "role": "用醒目的配饰和姿态给出游戏角色设定样例。",
+     "motion": {
+      "edgeMotion": 7.259,
+      "edgeChanged": 0.1681,
+      "solidShare": 0.13
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI绘画",
+     "position": "位置区上左",
+     "box": {
+      "x": 54,
+      "y": 99,
+      "w": 154,
+      "h": 89
+     },
+     "at": "游戏角色",
+     "from": 112.4,
+     "to": 113.2,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "将游戏角色设定接入 AI 绘画成品序列。"
+    }
+   ]
+  },
+  "s058": {
+   "shotId": "s058",
+   "paragraph": "p07",
+   "start": 113.2,
+   "end": 114.6,
+   "asr": "定直接对接设计外",
+   "effect": "角色持续正面展示，观众能在讲到设计外包时继续看清眼罩、耳机和轮廓。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "高精游戏角色稳态展示持续证明品质足以交付外包甲方。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "赛博少女继续双手扶耳机，粉色眼罩和冷色轮廓光保持醒目。",
+     "position": "正面近景沿中轴展开，头肩在中央，双臂伸向两边。",
+     "at": "",
+     "from": 113.2,
+     "to": 114.6,
+     "role": "保持同一角色的可见细节，给外包话题一个具体样例。",
+     "motion": {
+      "edgeMotion": 8.847,
+      "edgeChanged": 0.2018,
+      "solidShare": 0.125
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI绘画",
+     "position": "位置区上左",
+     "box": {
+      "x": 54,
+      "y": 99,
+      "w": 154,
+      "h": 89
+     },
+     "at": "定直接对",
+     "from": 113.2,
+     "to": 114.6,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "让设计外包的话题继续归在 AI 绘画模块下。"
+    }
+   ]
+  },
+  "s059": {
+   "shotId": "s059",
+   "paragraph": "p07",
+   "start": 114.6,
+   "end": 115.8,
+   "asr": "包市场需求。 Ai",
+   "effect": "正面的角色近景突然切成沿轨道向下看的第一人称画面，观众靠动势变化感受到模块切换。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "视觉动势从静美瞬间切入高速俯冲，与左上标签同步完成模块切换。",
+   "cuts": [
+    {
+     "second": 115.5,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "赛博少女戴着粉色发光眼罩，双手仍贴近耳机。",
+     "position": "正面居中近景，双臂撑开两侧，背景为深蓝。",
+     "at": "",
+     "from": 114.6,
+     "to": 115.5,
+     "role": "收住 AI 绘画模块的最后一项角色样例。",
+     "motion": {
+      "edgeMotion": 17.089,
+      "edgeChanged": 0.2835,
+      "solidShare": 0.133
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI绘画",
+     "position": "位置区上左",
+     "box": {
+      "x": 54,
+      "y": 99,
+      "w": 154,
+      "h": 89
+     },
+     "at": "包市场需",
+     "from": 114.6,
+     "to": 115.5,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "保留到角色样片结束，收束绘画模块。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "第一人称视角看向下坡轨道，画面下沿可见握住横杆的手，轨道通向层叠的中式屋顶。",
+     "position": "手和横杆在前景下缘，轨道在中轴向远处俯冲，建筑夹在两侧。",
+     "at": "",
+     "from": 115.5,
+     "to": 115.8,
+     "role": "用有明显纵深的动态样片开启视频剪辑展示。",
+     "motion": {
+      "edgeMotion": 26.076,
+      "edgeChanged": 0.5388,
+      "solidShare": 0.185
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI视频剪辑",
+     "position": "位置区上左",
+     "box": {
+      "x": 258,
+      "y": 456,
+      "w": 227,
+      "h": 91
+     },
+     "at": "Ai视频",
+     "from": 115.6,
+     "to": 115.8,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "给刚切入的过山车样片标明 AI 视频剪辑分类。"
+    }
+   ]
+  },
+  "s060": {
+   "shotId": "s060",
+   "paragraph": "p07",
+   "start": 115.8,
+   "end": 120,
+   "asr": "视频剪辑用AI一键搭成爆款文案、脚本、智能配音配乐、自动匹",
+   "effect": "沿轨俯冲的视角从日照屋顶接到灯火河道，观众在一段有速度感的样片里看到剪辑模块的效果。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "极具沉浸爽感的昼夜奇幻过山车AI视频本身就是视频能力的最佳展演。",
+   "cuts": [
+    {
+     "second": 119.03,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "第一人称镜头沿轨道掠过日照下的中式屋顶和树木，近处可见抓横杆的手。",
+     "position": "广角俯视，轨道从下方伸向中央远处，两侧屋顶和树木迅速掠过。",
+     "at": "",
+     "from": 115.8,
+     "to": 119.03,
+     "role": "用清楚的前进方向和近处参照物建立速度感。",
+     "motion": {
+      "edgeMotion": 26.788,
+      "edgeChanged": 0.5826,
+      "solidShare": 0.22
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI视频剪辑",
+     "position": "位置区上左",
+     "box": {
+      "x": 258,
+      "y": 456,
+      "w": 227,
+      "h": 91
+     },
+     "at": "i视频剪",
+     "from": 115.8,
+     "to": 120,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "把前后两段过山车画面持续归在 AI 视频剪辑模块下。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "轨道从暖灯屋檐间向下延伸，远处展开灯火密集的蓝色河道。",
+     "position": "俯视广角，轨道占据中轴，两侧暖色灯火夹住河道纵深。",
+     "at": "",
+     "from": 119.03,
+     "to": 120,
+     "role": "用灯火更密集的场景延续俯冲动势，展示第二段环境。",
+     "motion": {
+      "edgeMotion": 23.382,
+      "edgeChanged": 0.5246,
+      "solidShare": 0.148
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s061": {
+   "shotId": "s061",
+   "paragraph": "p07",
+   "start": 120,
+   "end": 120.6,
+   "asr": "配素材和",
+   "effect": "暖色灯火和深蓝河道从轨道两侧掠过，让观众继续感到第一人称俯冲的速度。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "绚丽夜景动态延续大片级AI视频观感。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "轨道向夜色中的古镇河道下行，两岸屋檐挂满暖色灯火。",
+     "position": "广角俯瞰，近处屋顶夹住两侧，轨道指向画面深处的水面。",
+     "at": "",
+     "from": 120,
+     "to": 120.6,
+     "role": "在字幕讲到匹配素材时维持样片的连续动势。",
+     "motion": {
+      "edgeMotion": 24.716,
+      "edgeChanged": 0.5248,
+      "solidShare": 0.132
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI视频剪辑",
+     "position": "位置区上左",
+     "box": {
+      "x": 258,
+      "y": 456,
+      "w": 227,
+      "h": 91
+     },
+     "at": "匹配素材",
+     "from": 120,
+     "to": 120.6,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "维持夜景样片的 AI 视频剪辑归属。"
+    }
+   ]
+  },
+  "s062": {
+   "shotId": "s062",
+   "paragraph": "p07",
+   "start": 120.6,
+   "end": 121.2,
+   "asr": "字幕",
+   "effect": "两格截图都沿着轨道俯瞰灯火河面，画面持续前冲，为“自动匹配素材和字幕”收尾。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "脑洞大开的创意啤酒手机视频本身就是极具说服力的信息流广告样例。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "夜景轨道继续下探，近处亮着暖灯的屋檐掠过，河面映出片片亮光。",
+     "position": "俯视广角，轨道由下部导向远处，屋檐与灯火分列两侧。",
+     "at": "",
+     "from": 120.6,
+     "to": 121.2,
+     "role": "让过山车例片的动势贯穿字幕功能的最后一个短句。",
+     "motion": {
+      "edgeMotion": 32.357,
+      "edgeChanged": 0.588,
+      "solidShare": 0.122
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI视频剪辑",
+     "position": "位置区上左",
+     "box": {
+      "x": 258,
+      "y": 456,
+      "w": 227,
+      "h": 91
+     },
+     "at": "和字幕高",
+     "from": 120.6,
+     "to": 121.2,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "延续 AI 视频剪辑标记，串住同一段夜景素材。"
+    }
+   ]
+  },
+  "s063": {
+   "shotId": "s063",
+   "paragraph": "p07",
+   "start": 121.2,
+   "end": 122,
+   "asr": "高效产出信息",
+   "effect": "街头近景把金黄色杯状物和手机图标放在同一个物体上，让观众看到一条有明确创意点的信息流样片。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "充满活力的脑洞广告特写直接支撑信息流广告接单说服力。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "一只手在街头举着金黄色半透明杯状物，正面排布手机应用图标，手指在下缘活动。",
+     "position": "手持物占据中央近景，街道与行人在背景虚化。",
+     "at": "",
+     "from": 121.2,
+     "to": 122,
+     "role": "用可见的视觉创意举例说明信息流广告的产出形态。",
+     "motion": {
+      "edgeMotion": 6.778,
+      "edgeChanged": 0.1418,
+      "solidShare": 0.165
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI视频剪辑",
+     "position": "位置区上左",
+     "box": {
+      "x": 258,
+      "y": 456,
+      "w": 227,
+      "h": 91
+     },
+     "at": "高效产出",
+     "from": 121.2,
+     "to": 122,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "把街头创意广告标成 AI 视频剪辑成品。"
+    }
+   ]
+  },
+  "s064": {
+   "shotId": "s064",
+   "paragraph": "p07",
+   "start": 122,
+   "end": 122.6,
+   "asr": "流广告、",
+   "effect": "拇指掠过金黄色表面时，应用图标随之换位，杯状物看起来像一块能操作的手机屏。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "拇指划动冒泡屏的物理交互细节本身极具惊艳感与商业说服力。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "街头手持金黄色杯状物的特写延续，拇指划过正面，应用图标排布变化。",
+     "position": "带图标的物体居中占大半画面，手指从左下进入，街景退在背后。",
+     "at": "",
+     "from": 122,
+     "to": 122.6,
+     "role": "用滑动与图标变化演示广告样片里的交互细节。",
+     "motion": {
+      "edgeMotion": 14.364,
+      "edgeChanged": 0.2691,
+      "solidShare": 0.186
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI视频剪辑",
+     "position": "位置区上左",
+     "box": {
+      "x": 258,
+      "y": 456,
+      "w": 227,
+      "h": 91
+     },
+     "at": "息流广告",
+     "from": 122,
+     "to": 122.6,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "维持这段交互特写的 AI 视频剪辑分类。"
+    }
+   ]
+  },
+  "s065": {
+   "shotId": "s065",
+   "paragraph": "p07",
+   "start": 122.6,
+   "end": 123,
+   "asr": "智能",
+   "effect": "图标杯仍在街头特写中，底部字幕已转入“本地生活探店视频”，观众在同一例片里听到下一项应用。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "街头创意广告画面持续提供强商业应用质感。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "手持带手机图标的金黄色杯状物，虚焦街道里可见行人和灯点。",
+     "position": "物体和手集中在中部近景，左右保留街景。",
+     "at": "",
+     "from": 122.6,
+     "to": 123,
+     "role": "让创意样片连续播放，承接应用场景的切换。",
+     "motion": {
+      "edgeMotion": 14.144,
+      "edgeChanged": 0.2739,
+      "solidShare": 0.216
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI视频剪辑",
+     "position": "位置区上左",
+     "box": {
+      "x": 258,
+      "y": 456,
+      "w": 227,
+      "h": 91
+     },
+     "at": "告、智能",
+     "from": 122.6,
+     "to": 123,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "在应用场景切换时维持 AI 视频剪辑的模块归属。"
+    }
+   ]
+  },
+  "s066": {
+   "shotId": "s066",
+   "paragraph": "p07",
+   "start": 123,
+   "end": 124.2,
+   "asr": "生活探店视频，",
+   "effect": "居中的图标杯与两侧虚化街景持续同框，观众能同时辨认广告创意和口播提到的街头场景。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "创意啤酒广告片完整连贯呈现，直接兑现高吸睛短视频实力。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "手继续举着排满应用图标的金黄色杯状物，手部与街景随镜头微动。",
+     "position": "杯身和手在中央前景，暖色店面光和行人分布在两侧背景。",
+     "at": "",
+     "from": 123,
+     "to": 124.2,
+     "role": "用街头背景衔接本地生活话题并延续同一广告样片。",
+     "motion": {
+      "edgeMotion": 17.532,
+      "edgeChanged": 0.3112,
+      "solidShare": 0.159
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI视频剪辑",
+     "position": "位置区上左",
+     "box": {
+      "x": 258,
+      "y": 456,
+      "w": 227,
+      "h": 91
+     },
+     "at": "生活探店",
+     "from": 123,
+     "to": 124.2,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "让本地生活应用仍清楚地归在 AI 视频剪辑模块下。"
+    }
+   ]
+  },
+  "s067": {
+   "shotId": "s067",
+   "paragraph": "p07",
+   "start": 124.2,
+   "end": 125.6,
+   "asr": "让甲方追着你下单A",
+   "effect": "杯身右侧亮起荧绿流光，给创意广告加了醒目的收尾，末格已带出键盘打字画面。",
+   "device": "夸张",
+   "weight": "visual",
+   "weightReason": "流光收尾的创意广告样片直接支撑甲方追单的说服力。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "手举带手机图标的金黄色杯状物，右缘亮起几道向外伸展的荧绿光线。",
+     "position": "杯状物居中近景，右边留给流光，虚化街景包住两侧。",
+     "at": "",
+     "from": 124.2,
+     "to": 125.6,
+     "role": "用突然亮起的流光给视频剪辑样片做视觉收尾。",
+     "motion": {
+      "edgeMotion": 6.734,
+      "edgeChanged": 0.1478,
+      "solidShare": 0.077
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI视频剪辑",
+     "position": "位置区上左",
+     "box": {
+      "x": 258,
+      "y": 456,
+      "w": 227,
+      "h": 91
+     },
+     "at": "让甲方追",
+     "from": 124.2,
+     "to": 125.5,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "在广告样片收尾时完成 AI 视频剪辑模块的标记。"
+    }
+   ]
+  },
+  "s068": {
+   "shotId": "s068",
+   "paragraph": "p07",
+   "start": 125.6,
+   "end": 126,
+   "asr": "I写",
+   "effect": "斜拍的键盘和敲击中的手让画面迅速落到写作操作，黄色角标明确交代新模块。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "笔记本打字特写确立写作场景，左上黄标明确进入AI写作模块。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实操与直播场景演示",
+     "content": "双手在银色笔记本键盘上敲击，左侧露出一角屏幕。",
+     "position": "斜俯拍特写，键盘沿对角线铺开，双手从右侧进入。",
+     "at": "",
+     "from": 125.6,
+     "to": 126,
+     "role": "以直接可辨认的输入动作建立电脑写作场景。",
+     "motion": {
+      "edgeMotion": 9.227,
+      "edgeChanged": 0.2159,
+      "solidShare": 0.178
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI写作",
+     "position": "位置区上左",
+     "box": {
+      "x": 537,
+      "y": 455,
+      "w": 137,
+      "h": 85
+     },
+     "at": "AI写作",
+     "from": 125.6,
+     "to": 126,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "点明打字镜头开启 AI 写作模块。"
+    }
+   ]
+  },
+  "s069": {
+   "shotId": "s069",
+   "paragraph": "p07",
+   "start": 126,
+   "end": 126.8,
+   "asr": "作，不再是我上",
+   "effect": "连续的手部敲击给口播中的“我上我也行”配上可感知的写作动作。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "实拍打字保持场景真实，口播与字幕完成先破后立。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实操与直播场景演示",
+     "content": "双手继续在笔记本键盘上交替敲击，屏幕一角沿左边缘露出。",
+     "position": "近距离斜拍，深色键盘占中部，双手占右半。",
+     "at": "",
+     "from": 126,
+     "to": 126.8,
+     "role": "维持正在输入的场景，为接下来的模板示例做铺垫。",
+     "motion": {
+      "edgeMotion": 4.629,
+      "edgeChanged": 0.0919,
+      "solidShare": 0.137
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI写作",
+     "position": "位置区上左",
+     "box": {
+      "x": 537,
+      "y": 455,
+      "w": 137,
+      "h": 85
+     },
+     "at": "作，不再",
+     "from": 126,
+     "to": 126.8,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "保持 AI 写作的主题可见，串起这一段口播。"
+    }
+   ]
+  },
+  "s070": {
+   "shotId": "s070",
+   "paragraph": "p07",
+   "start": 126.8,
+   "end": 127.4,
+   "asr": "我也行。",
+   "effect": "手指敲击贯穿口播短句，给观众留下连续的电脑写作场景，顺势衔接模板展示。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "打字特写维持连续实操底板，配合口播衔接干货演示。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实操与直播场景演示",
+     "content": "双手持续敲击银色笔记本的黑色键盘，手指位置快速变化。",
+     "position": "斜俯视特写，键盘占中央，手掌与手指从右上进入。",
+     "at": "",
+     "from": 126.8,
+     "to": 127.4,
+     "role": "保留输入动作的节奏，承接即将出现的写作材料。",
+     "motion": {
+      "edgeMotion": 9.914,
+      "edgeChanged": 0.1858,
+      "solidShare": 0.149
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI写作",
+     "position": "位置区上左",
+     "box": {
+      "x": 537,
+      "y": 455,
+      "w": 137,
+      "h": 85
+     },
+     "at": "上我也行",
+     "from": 126.8,
+     "to": 127.4,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "让口播的短句继续归在 AI 写作话题里。"
+    }
+   ]
+  },
+  "s071": {
+   "shotId": "s071",
+   "paragraph": "p07",
+   "start": 127.4,
+   "end": 132.6,
+   "asr": "而是利用AI快速搭建爆款网文，开头小红书种草文案，知乎高赞回答的框",
+   "effect": "两张密排文字卡依次切到白底框架图，键盘与手始终可见，观众能看出三种写作材料的呈现形式。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "三张高信息密度的真实提示词和思维导图截图本身就是最强干货铁证。",
+   "cuts": [
+    {
+     "second": 131.3,
+     "kind": "渐变",
+     "what": "叠层出现"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实操与直播场景演示",
+     "content": "斜拍双手在笔记本键盘上连续输入，资料卡出现后仍可从旁边看到手和键盘。",
+     "position": "键盘斜贯画面，手集中于右半，资料先后盖住中部及左侧。",
+     "at": "",
+     "from": 127.4,
+     "to": 132.6,
+     "role": "用连续的打字底画面串起三份写作材料。",
+     "motion": {
+      "edgeMotion": 4.429,
+      "edgeChanged": 0.0996,
+      "solidShare": 0.125
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI写作",
+     "position": "位置区上左",
+     "box": {
+      "x": 537,
+      "y": 455,
+      "w": 137,
+      "h": 85
+     },
+     "at": "行。而是",
+     "from": 127.4,
+     "to": 132.6,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "给三种不同版式的写作材料保留统一的 AI 写作标识。"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "实操与直播场景演示",
+     "content": "第一张深灰矩形截图，内有多段密排的浅色文字，细字难辨。",
+     "position": "中部偏左，覆盖部分屏幕边缘和键盘，右侧仍能看到手。",
+     "box": {
+      "x": 65,
+      "y": 63,
+      "w": 460,
+      "h": 720
+     },
+     "at": "",
+     "from": 129,
+     "to": 129.9,
+     "role": "在口播指向网文开头时展示一份密排文字材料。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o2",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "实操与直播场景演示",
+     "content": "第二张深灰截图，版面更窄更高，浅色文字分段排列，细字难辨。",
+     "position": "居中偏右，压住中央一块键盘，左侧斜屏仍露出。",
+     "box": {
+      "x": 440,
+      "y": 35,
+      "w": 356,
+      "h": 833
+     },
+     "at": "",
+     "from": 129.9,
+     "to": 131.3,
+     "role": "在小红书种草文案的口播处换入另一份模板样例。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o3",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "实操与直播场景演示",
+     "content": "白底树状框架图，左侧可见红色节点，右侧展开多条分支与灰色文字。",
+     "position": "画面左中部，右边的打字手仍清楚可见。",
+     "box": {
+      "x": 131,
+      "y": 16,
+      "w": 397,
+      "h": 839
+     },
+     "at": "",
+     "from": 131.3,
+     "to": 132.6,
+     "role": "用树状结构把知乎回答的框架从口播变成可见图示。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s072": {
+   "shotId": "s072",
+   "paragraph": "p07",
+   "start": 132.6,
+   "end": 135.4,
+   "asr": "架，填充你的灵感，实现多渠道内容变现",
+   "effect": "白底框架图淡出后，视线回到持续敲键盘的手上，写作示例随口播收束。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "轻快敲键盘具象灵感输入，底字幕与口播点明多渠道内容变现。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实操与直播场景演示",
+     "content": "双手继续在同一台笔记本电脑上输入，框架图淡出后键盘重新完整露出。",
+     "position": "斜俯拍近景，键盘横跨中央，双手在右侧，左边露出屏幕。",
+     "at": "",
+     "from": 132.6,
+     "to": 135.4,
+     "role": "让观众从资料展示回到具体的写作动作。",
+     "motion": {
+      "edgeMotion": 4.764,
+      "edgeChanged": 0.0943,
+      "solidShare": 0.145
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "实操与直播场景演示",
+     "content": "上一镜白底树状框架图在开头短暂留下浅色淡出残影。",
+     "position": "仍在画面左中部，键盘从其下透出。",
+     "box": {
+      "x": 131,
+      "y": 16,
+      "w": 397,
+      "h": 839
+     },
+     "at": "",
+     "from": 132.6,
+     "to": 132.85,
+     "role": "把上一个框架示例的退场接到完整键盘画面，退场秒数按相邻截图估计。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI写作",
+     "position": "位置区上左",
+     "box": {
+      "x": 537,
+      "y": 455,
+      "w": 137,
+      "h": 85
+     },
+     "at": "架，填充",
+     "from": 132.6,
+     "to": 135.4,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "保留 AI 写作标签，直到写作模块的应用总结结束。"
+    }
+   ]
+  },
+  "s073": {
+   "shotId": "s073",
+   "paragraph": "p07",
+   "start": 135.4,
+   "end": 139.2,
+   "asr": "AI数字人直播，教你搭建永不疲倦的虚拟主播，七成二十",
+   "effect": "举瓶讲解的主播与不断变化的礼物、聊天信息同框，让观众看到虚拟美妆直播间如何呈现。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "高还原度带货直播间与刷屏下单氛围本身即最具说服力的变现证据。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实操与直播场景演示",
+     "content": "粉色直播间里，浅色西装女主播举起细长瓶状产品向镜头展示，左侧礼物计数和聊天行变化，右侧可见界面图标。",
+     "position": "主播中近景居中偏右，产品举到胸前，左侧让出直播互动区。",
+     "at": "",
+     "from": 135.4,
+     "to": 139.2,
+     "role": "用商品展示动作和直播界面给出美妆数字人直播样例。",
+     "motion": {
+      "edgeMotion": 3.78,
+      "edgeChanged": 0.0965,
+      "solidShare": 0.386
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI数字人直播",
+     "position": "位置区上左",
+     "box": {
+      "x": 762,
+      "y": 468,
+      "w": 215,
+      "h": 71
+     },
+     "at": "AI数字",
+     "from": 135.5,
+     "to": 139.2,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "把粉色带货场景标为 AI 数字人直播的示例。"
+    }
+   ]
+  },
+  "s074": {
+   "shotId": "s074",
+   "paragraph": "p07",
+   "start": 139.2,
+   "end": 142.2,
+   "asr": "四小时为商家进行商品讲解品牌宣传，实",
+   "effect": "红衣主播在雪景里举起两根玉米，直播互动区仍在刷新，观众能看出同一种直播形式也能换品类和场地，末格已带出下一位主播。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "迥异品类的逼真虚拟主播带货实况直接证实商业服务广度。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实操与直播场景演示",
+     "content": "穿红色外套、戴白帽和围巾的男主播在雪地木屋前举着两根玉米，左侧直播礼物和聊天界面持续变化。",
+     "position": "主播中景在右半，两根玉米伸到中央，左侧留给木屋、红灯笼与互动信息。",
+     "at": "",
+     "from": 139.2,
+     "to": 142.2,
+     "role": "用户外农产品讲解扩展数字人直播的场景示例。",
+     "motion": {
+      "edgeMotion": 5.338,
+      "edgeChanged": 0.1172,
+      "solidShare": 0.018
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI数字人直播",
+     "position": "位置区上左",
+     "box": {
+      "x": 762,
+      "y": 468,
+      "w": 215,
+      "h": 71
+     },
+     "at": "四小时为",
+     "from": 139.2,
+     "to": 142.2,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "把雪地商品讲解接入同一 AI 数字人直播模块。"
+    }
+   ]
+  },
+  "s075": {
+   "shotId": "s075",
+   "paragraph": "p07",
+   "start": 142.2,
+   "end": 143.2,
+   "asr": "现税后收入。",
+   "effect": "双马尾主播和直播界面共同变暗，观众在第三个带货样例上感到这一段结束。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "第三位截然不同风格的虚拟主播带货补全矩阵实证，收官四大工作流。",
+   "cuts": [
+    {
+     "second": 143,
+     "kind": "渐变",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实操与直播场景演示",
+     "content": "双马尾女主播面向镜头坐在浅色帘幕前，左侧是礼物与聊天界面，末格仍可辨认同一主体与同一构图，整体亮度降低。",
+     "position": "主播中近景居中偏右，浅色背景衬出人物，左侧排列互动信息。",
+     "at": "",
+     "from": 142.2,
+     "to": 143.2,
+     "role": "以另一位主播的直播样例收束演示，并通过整幅变暗结束这一段。",
+     "motion": {
+      "edgeMotion": 4.101,
+      "edgeChanged": 0.1099,
+      "solidShare": 0.167
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "AI数字人直播",
+     "position": "位置区上左",
+     "box": {
+      "x": 762,
+      "y": 468,
+      "w": 215,
+      "h": 71
+     },
+     "at": "现税后收",
+     "from": 142.2,
+     "to": 143.2,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "延续 AI 数字人直播标识，让最后一位主播保持明确的模块归属。"
+    }
+   ]
+  },
+  "s076": {
+   "shotId": "s076",
+   "paragraph": "p08",
+   "start": 143.2,
+   "end": 145.2,
+   "asr": "你的审美和文笔可以慢慢提升，",
+   "effect": "居中的白字从暗底上亮起又短暂闪动退场，让观众先读清“审美和文笔可以慢慢提升”这个铺垫。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "纯暗底无具象信息，语义完全由居中白字单行传达。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "纯色底",
+     "layer": "底",
+     "genre": "黑底金句大字屏",
+     "content": "近黑全屏底，散布极淡的星尘状细点。",
+     "position": "暗底铺满全屏，画面中央及四周都有留白。",
+     "at": "",
+     "from": 143.2,
+     "to": 145.2,
+     "role": "用暗底托出中央的一行白字，让视线集中在口播的铺垫上。",
+     "color": "#020202",
+     "motion": {
+      "edgeMotion": 0.482,
+      "edgeChanged": 0.0025,
+      "solidShare": 0.952
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "你的审美和文笔可以慢慢提升",
+     "position": "位置区中中",
+     "box": {
+      "x": 45,
+      "y": 437,
+      "w": 909,
+      "h": 133
+     },
+     "at": "你的审美",
+     "from": 143.3,
+     "to": 145.1,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "把审美和文笔可以逐步提升的观点放在画面正中，为下一镜的转折铺垫。"
+    }
+   ]
+  },
+  "s077": {
+   "shotId": "s077",
+   "paragraph": "p08",
+   "start": 145.2,
+   "end": 151,
+   "asr": "但让作品产生商业价值的指令。模板和渠道是自学者永远无法快速触及的核心壁垒。",
+   "effect": "观众先看到三个黄词依次亮出，再看到上行切换到以红字收尾的结论，将三项内容与“核心壁垒”联系起来。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "全屏纯暗底，核心商业壁垒论证完全靠双行三色大字层级完成。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "纯色底",
+     "layer": "底",
+     "genre": "黑底金句大字屏",
+     "content": "近黑全屏底，散布极淡的星尘状细点。",
+     "position": "暗底铺满全屏，中央留出双行文字区，四周保留大面积暗部。",
+     "at": "",
+     "from": 145.2,
+     "to": 151,
+     "role": "为上下两行文字提供稳定的底色，让黄词的逐个出现和上行的变化更醒目。",
+     "color": "#020202",
+     "motion": {
+      "edgeMotion": 0.499,
+      "edgeChanged": 0.0029,
+      "solidShare": 0.946
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "但让作品产生商业价值的",
+     "position": "位置区中中",
+     "box": {
+      "x": 220,
+      "y": 374,
+      "w": 559,
+      "h": 92
+     },
+     "at": "但让作品",
+     "from": 145.2,
+     "to": 148.1,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用上行白字承接上一镜，借“但”转向作品如何产生商业价值。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "指令模板渠道",
+     "position": "位置区中中",
+     "box": {
+      "x": 264,
+      "y": 512,
+      "w": 467,
+      "h": 122
+     },
+     "at": "指令。模",
+     "from": 146.8,
+     "to": 151,
+     "entrance": "逐字出现",
+     "sound": false,
+     "source": "code",
+     "role": "在下行依次亮出并保留“指令”“模板”“渠道”，让观众读清壁垒具体指哪三项。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "是自学者永远无法快速触及的核心壁垒",
+     "position": "位置区中中",
+     "box": {
+      "x": 70,
+      "y": 369,
+      "w": 859,
+      "h": 101
+     },
+     "at": "自学者永",
+     "from": 148.4,
+     "to": 151,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "在上行给出结论，用红色突出“核心壁垒”，与下方保留的三个黄词对应。"
+    }
+   ]
+  },
+  "s078": {
+   "shotId": "s078",
+   "paragraph": "p09",
+   "start": 151,
+   "end": 161.2,
+   "asr": "第二，提供一条龙式的变现通道，让你学完就能直接下场抢钱，这才是这套课程最具杀伤力的地方。课程结束后，你会获得一套独家的内部资源包，其中包括",
+   "effect": "蓝青光道把抽象的变现通道变成一条看得见的路，居中大字接着把注意力引向课后资源包，镜尾转入办公场景。",
+   "device": "比喻",
+   "weight": "packaging",
+   "weightReason": "科技光道隐喻直通变现通道，核心权益卖点全由四组连环大字输出。",
+   "cuts": [
+    {
+     "second": 160.87,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "深蓝空间里，发光网格铺向远处，蓝青光块沿中央光道移动。",
+     "position": "全屏透视构图，光道由下沿中央伸向画面中部，星点分布在上半部，中央留出叠字空间。",
+     "at": "",
+     "from": 151,
+     "to": 160.87,
+     "role": "用一条向前延伸的光道表现口播里的变现通道。",
+     "motion": {
+      "edgeMotion": 1.553,
+      "edgeChanged": 0.0214,
+      "solidShare": 0.367
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "第二",
+     "position": "位置区中中",
+     "box": {
+      "x": 435,
+      "y": 374,
+      "w": 129,
+      "h": 118
+     },
+     "at": "第二，提",
+     "from": 151,
+     "to": 153,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "用序号提示观众进入第二项课程卖点。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "提供一条龙式的变现通道",
+     "position": "位置区中中",
+     "box": {
+      "x": 189,
+      "y": 529,
+      "w": 623,
+      "h": 111
+     },
+     "at": "第二，提",
+     "from": 151,
+     "to": 153,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "点明这一项卖点是一条龙式的变现通道。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "让你学完就能直接下场抢钱",
+     "position": "位置区中中",
+     "box": {
+      "x": 145,
+      "y": 432,
+      "w": 697,
+      "h": 127
+     },
+     "at": "道，让你",
+     "from": 153.1,
+     "to": 157.6,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用醒目的“下场抢钱”把变现收益说得更直接。"
+    },
+    {
+     "id": "t4",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "这才是这套课程最具杀伤力的地方",
+     "position": "位置区中中",
+     "box": {
+      "x": 159,
+      "y": 463,
+      "w": 679,
+      "h": 195
+     },
+     "at": "这才是这",
+     "from": 155.3,
+     "to": 157.6,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "强化上一行的承诺，把它标成课程的核心卖点。"
+    },
+    {
+     "id": "t5",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "课程结束后",
+     "position": "位置区中中",
+     "box": {
+      "x": 385,
+      "y": 396,
+      "w": 231,
+      "h": 85
+     },
+     "at": "课程结束",
+     "from": 157.6,
+     "to": 160.4,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "把叙述从学习过程转到结课后的权益。"
+    },
+    {
+     "id": "t6",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "你会获得一套独家的内部资源包",
+     "position": "位置区中中",
+     "box": {
+      "x": 179,
+      "y": 537,
+      "w": 643,
+      "h": 85
+     },
+     "at": "你会获得",
+     "from": 158.6,
+     "to": 160.4,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "点出具体交付物，并用黄色突出“内部资源包”。"
+    },
+    {
+     "id": "t7",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "其中包括",
+     "position": "位置区中中",
+     "box": {
+      "x": 351,
+      "y": 432,
+      "w": 294,
+      "h": 139
+     },
+     "at": "其中包括",
+     "from": 160.6,
+     "to": 161.1,
+     "entrance": "闪烁故障",
+     "sound": false,
+     "source": "code",
+     "role": "引出接下来逐项展示的资源。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "暖调办公场景，几个人围着木桌和打开的笔记本电脑交谈。",
+     "position": "桌边中景，木桌横贯画面，电脑居中偏右，左侧人物的手臂伸入画面。",
+     "at": "",
+     "from": 160.87,
+     "to": 161.2,
+     "role": "把资源包的引子接到下一镜的办公洽谈场景。",
+     "motion": {
+      "edgeMotion": 16.9,
+      "edgeChanged": 0.6581,
+      "solidShare": 0.68
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s079": {
+   "shotId": "s079",
+   "paragraph": "p09",
+   "start": 161.2,
+   "end": 169.2,
+   "asr": "多平台投稿与接单、渠道与内容、平台设计、网站、电商、服务商建立的内部推荐通道，让你的作品有处可投，有单可接",
+   "effect": "围桌交流的实拍让投稿和接单落到一个可想象的商务沟通场景，右上红标把这一项权益固定下来。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "办公团队洽谈提供真实商业对接氛围，右上红标与字幕点明具体渠道权益。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "暖光下几个人围坐长木桌，桌上摆着打开的笔记本电脑和玻璃杯，左侧的人抬手比划。",
+     "position": "从桌侧拍的中景，桌沿横贯画面中下部，笔记本电脑居中偏右，人物多在两侧且脸部大多出框。",
+     "at": "",
+     "from": 161.2,
+     "to": 169.2,
+     "role": "用工作交流的场景让观众想象投稿和接单背后的商务沟通。",
+     "motion": {
+      "edgeMotion": 2.067,
+      "edgeChanged": 0.0379,
+      "solidShare": 0.128
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "多平台投稿与接单渠道",
+     "position": "位置区上右",
+     "box": {
+      "x": 454,
+      "y": 62,
+      "w": 518,
+      "h": 93
+     },
+     "at": "多平台投",
+     "from": 161.2,
+     "to": 169.2,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "在右上角持续标明当前讲的是多平台投稿与接单渠道。"
+    }
+   ]
+  },
+  "s080": {
+   "shotId": "s080",
+   "paragraph": "p09",
+   "start": 169.2,
+   "end": 173.8,
+   "asr": "矩、阵化变现玩法，教你如何将同一份AI作品。比如，一套AI图同步用于",
+   "effect": "戴墨镜抱吉他的橘猫把口播中的“一套AI图”变成观众看得见的作品样例。",
+   "device": "证据",
+   "weight": "shared",
+   "weightReason": "高萌感墨镜弹吉他橘猫具象化爆款AI图样例，右上红标定性矩阵玩法。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "暖光照进木栏杆旁，一只戴深色墨镜的长毛橘猫抱着木吉他，前爪搭在琴身和琴颈上。",
+     "position": "猫的上半身中近景，脸在中央偏左，琴身在下方，琴颈斜向右上延伸。",
+     "at": "",
+     "from": 169.2,
+     "to": 173.8,
+     "role": "为矩阵化玩法提供第一个可见的AI作品样例。",
+     "motion": {
+      "edgeMotion": 1.022,
+      "edgeChanged": 0.0128,
+      "solidShare": 0.172
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "矩阵化变现玩法",
+     "position": "位置区上右",
+     "box": {
+      "x": 610,
+      "y": 62,
+      "w": 362,
+      "h": 97
+     },
+     "at": "矩、阵化",
+     "from": 169.3,
+     "to": 173.8,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "把这张猫弹吉他的样例归到“矩阵化变现玩法”这一节。"
+    }
+   ]
+  },
+  "s081": {
+   "shotId": "s081",
+   "paragraph": "p09",
+   "start": 173.8,
+   "end": 177,
+   "asr": "小红书壁纸号、抖音故事视频公众号，配图，",
+   "effect": "橘猫换成了白猫，抱吉他的主题延续下来，让观众在听到不同平台用途时看到同主题的另一版画面。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "与前镜一脉相承的变体白猫弹吉他图直接直观演示了同源批量生产概念。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "一只白色长毛猫抱着木吉他，背后是绿植、暖色小灯和木质墙面。",
+     "position": "猫的上半身中近景，主体居中偏右，琴颈斜指右上，左侧主要是绿植背景。",
+     "at": "",
+     "from": 173.8,
+     "to": 177,
+     "role": "以白猫版本延续猫与吉他的主题，配合口播列举不同平台用途。",
+     "motion": {
+      "edgeMotion": 0.592,
+      "edgeChanged": 0.0065,
+      "solidShare": 0.219
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "矩阵化变现玩法",
+     "position": "位置区上右",
+     "box": {
+      "x": 610,
+      "y": 62,
+      "w": 362,
+      "h": 97
+     },
+     "at": "小红书壁",
+     "from": 173.8,
+     "to": 177,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "跨镜保留玩法标签，让观众把白猫和前一镜的橘猫归为同一组样例。"
+    }
+   ]
+  },
+  "s082": {
+   "shotId": "s082",
+   "paragraph": "p09",
+   "start": 177,
+   "end": 179,
+   "asr": "实现一次生产n次变现",
+   "effect": "蓝眼猫抱吉他接成第三个同主题样例，让“一次生产，N次变现”有了连续的视觉对应，末格露出下一段的会议桌。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "三只不同品种猫同动作弹吉他构成极直观的“一次生产多次复用”视觉隐喻。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "一只蓝眼、深色脸和耳朵的猫抱着木吉他，身后是木栏杆和绿色田野。",
+     "position": "猫的上半身中近景，脸居中偏左，琴身在下缘，琴颈斜向右侧，后景留出一片绿色田野。",
+     "at": "",
+     "from": 177,
+     "to": 179,
+     "role": "用同一主题的第三种呈现呼应口播里的一次生产多次复用。",
+     "motion": {
+      "edgeMotion": 2.469,
+      "edgeChanged": 0.0565,
+      "solidShare": 0.161
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "矩阵化变现玩法",
+     "position": "位置区上右",
+     "box": {
+      "x": 610,
+      "y": 62,
+      "w": 362,
+      "h": 97
+     },
+     "at": "实现一次",
+     "from": 177,
+     "to": 178.9,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "延续同一玩法标签，把第三个样例和口播的总结句连在一起。"
+    }
+   ]
+  },
+  "s083": {
+   "shotId": "s083",
+   "paragraph": "p09",
+   "start": 179,
+   "end": 186.2,
+   "asr": "企业合作资源课程合作的众多知名公司为你后续承接更大的商业项目提供了信任背书和机会保障。我当时",
+   "effect": "会议桌、电脑和报表给企业合作资源一个具体的工作场景，镜尾切到红灯映照的人物，接上第一人称讲述。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "正规商务会议与数据报表提供企业级项目真实氛围，右上红标点明第三项权益。",
+   "cuts": [
+    {
+     "second": 185.77,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "会议桌上摊着彩色图表，左侧穿蓝色西装的人拿着平板，右侧穿白衬衫的人在笔记本电脑前做手势。",
+     "position": "桌面中近景，人物分居两侧，脸部在画外，前景由图表铺开，电脑位于右侧。",
+     "at": "",
+     "from": 179,
+     "to": 185.77,
+     "role": "用会议桌上的设备和报表营造企业项目讨论的氛围。",
+     "motion": {
+      "edgeMotion": 3.181,
+      "edgeChanged": 0.0541,
+      "solidShare": 0.14
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "企业合作资源",
+     "position": "位置区上右",
+     "box": {
+      "x": 661,
+      "y": 57,
+      "w": 314,
+      "h": 104
+     },
+     "at": "企业合作",
+     "from": 179,
+     "to": 185.8,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "在右上角把会议桌画面和这一段讲的企业合作资源对应起来。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "一位身穿红色服装、梳高发髻的人物出现在暗色场景中，身后可见几盏亮红灯笼。",
+     "position": "人物居中的中景，左右红灯形成亮点，周围背景较暗。",
+     "at": "",
+     "from": 185.77,
+     "to": 186.2,
+     "role": "用风格鲜明的人物画面承接从企业资源介绍转入个人经历的口播。",
+     "motion": {
+      "edgeMotion": 21.896,
+      "edgeChanged": 0.4567,
+      "solidShare": 0.221
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s084": {
+   "shotId": "s084",
+   "paragraph": "p10",
+   "start": 186.2,
+   "end": 187.2,
+   "asr": "学完就直接进入",
+   "effect": "红灯笼下的红白造型切到冷色金属环中的红衣少女，两段风格不同的动态角色短片接连亮相。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "高颜值酷炫AI动态作品连切直接彰显学员学完后的高水准产出。",
+   "cuts": [
+    {
+     "second": 186.83,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "红白宽袖衣装的少女在红灯笼之间向两侧展臂。",
+     "position": "人物居中，中近景，两侧灯笼框住人物，衣袖向画面下方两角展开。",
+     "at": "",
+     "from": 186.2,
+     "to": 186.83,
+     "role": "用灯笼、衣装和展袖动作呈现一段带国风造型的角色短片。",
+     "motion": {
+      "edgeMotion": 24.516,
+      "edgeChanged": 0.5813,
+      "solidShare": 0.043
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "齐刘海红衣少女在层叠的金属圆环间探身，脸部逐渐清晰。",
+     "position": "人物由中部偏右向镜头探近，圆环从左侧和后方包围人物。",
+     "at": "",
+     "from": 186.83,
+     "to": 187.2,
+     "role": "用冷色金属空间和贴近镜头的人物动作扩展成品的风格范围。",
+     "motion": {
+      "edgeMotion": 33.763,
+      "edgeChanged": 0.6863,
+      "solidShare": 0.082
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s085": {
+   "shotId": "s085",
+   "paragraph": "p10",
+   "start": 187.2,
+   "end": 188.2,
+   "asr": "了内部的接单群。",
+   "effect": "红衣少女从冷色金属环场景切到饱和的红花造景，让观众在一句话内看到两种角色设计。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "极速切换的高精多风格成品直观输出强大商业生产力印象。",
+   "cuts": [
+    {
+     "second": 187.43,
+     "kind": "硬切",
+     "what": "不是换画面"
+    },
+    {
+     "second": 187.77,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "齐刘海红衣少女在金属圆环中探身，手臂向画面右侧伸开。",
+     "position": "脸在中部偏右，中近景，弧形金属构件占据左侧和背景。",
+     "at": "",
+     "from": 187.2,
+     "to": 187.77,
+     "role": "延续上一镜的动作，让观众看清金属环场景中的人物。",
+     "motion": {
+      "edgeMotion": 5.829,
+      "edgeChanged": 0.1325,
+      "solidShare": 0.117
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "黑色短发女子穿红色花纹服装，在红白花簇和蓝绿色弧形装饰之间微转头。",
+     "position": "人物居中偏右，中近景，红色宽袖铺向右下，花簇和弧形装饰填满背景。",
+     "at": "",
+     "from": 187.77,
+     "to": 188.2,
+     "role": "换一套人物造型和布景，接续展示另一种视觉风格。",
+     "motion": {
+      "edgeMotion": 44.541,
+      "edgeChanged": 0.7703,
+      "solidShare": 0.034
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s086": {
+   "shotId": "s086",
+   "paragraph": "p10",
+   "start": 188.2,
+   "end": 188.8,
+   "asr": "当别人",
+   "effect": "红衣短发女子的花簇造景在段尾转入银发角色的暗色场景，延续成品连播的节奏。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "高精电影感二次元动态延续高端AI成品视觉吸引力。",
+   "cuts": [
+    {
+     "second": 188.7,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "黑色短发女子穿红色花纹服装，在花簇与蓝绿色弧形装饰前微侧头。",
+     "position": "人物居中偏右，中近景，衣袖占据右下，红白花簇填满周边。",
+     "at": "",
+     "from": 188.2,
+     "to": 188.7,
+     "role": "延续上一镜的华丽造景，让红衣角色的服装和姿态多停一拍。",
+     "motion": {
+      "edgeMotion": 36.255,
+      "edgeChanged": 0.6832,
+      "solidShare": 0.027
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "段尾接入银白发、黑橙装束的角色，人物出现在带橙色圆形光斑的暗色场景里，角色画面见紧邻的下一条截图。",
+     "position": "人物近景偏右，左侧以橙色圆形光斑和暗部为主。",
+     "at": "",
+     "from": 188.7,
+     "to": 188.8,
+     "role": "从红花造景转入更暗的黑橙角色段落。",
+     "motion": {
+      "edgeMotion": 5.824,
+      "edgeChanged": 0.1204,
+      "solidShare": 0.579
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s087": {
+   "shotId": "s087",
+   "paragraph": "p10",
+   "start": 188.8,
+   "end": 191.2,
+   "asr": "还在为如何注册软件，哪里找客户",
+   "effect": "口播提到注册软件和找客户的困难时，银发角色从容抬手拢发，形成画面情绪与口播痛点的反差。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "流畅高端的AI动漫角色短片与口播痛点形成潇洒领先的反差感。",
+   "cuts": [
+    {
+     "second": 190.07,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "银白长发角色穿黑橙机能风服装，在橙色环形光斑前抬起戴手套的手。",
+     "position": "人物中近景偏右，左侧留出暗背景和虚化圆形灯光。",
+     "at": "",
+     "from": 188.8,
+     "to": 190.07,
+     "role": "用平稳的角色姿态承接关于入门难题的口播。",
+     "motion": {
+      "edgeMotion": 10.553,
+      "edgeChanged": 0.2154,
+      "solidShare": 0.548
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "画面切近同一银发角色，戴手套的手抬到头侧，银白发丝随动作掠过肩部。",
+     "position": "脸和发丝偏左，手臂和肩部占据中部及右侧，背景仍见虚化光斑。",
+     "at": "",
+     "from": 190.07,
+     "to": 191.2,
+     "role": "把拢发动作拉近，让人物的从容与口播中的发愁形成反差。",
+     "motion": {
+      "edgeMotion": 38.004,
+      "edgeChanged": 0.4989,
+      "solidShare": 0.054
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s088": {
+   "shotId": "s088",
+   "paragraph": "p10",
+   "start": 191.2,
+   "end": 191.8,
+   "asr": "发愁时，",
+   "effect": "镜头在银发角色抬手遮住部分脸孔的动作上短暂停留，延续口播说到发愁时的停顿。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "画面陡然由暗转明，视觉上率先宣告自己跨入VIP高效通道。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "银白发、黑橙装束的角色低头，抬起的手臂挡住部分脸孔。",
+     "position": "人物特写集中在中部和右侧，左侧留有暗背景和虚化青光。",
+     "at": "",
+     "from": 191.2,
+     "to": 191.8,
+     "role": "用低头和抬臂的姿态托住前半句的情绪停顿。",
+     "motion": {
+      "edgeMotion": 13.548,
+      "edgeChanged": 0.2092,
+      "solidShare": 0.471
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s089": {
+   "shotId": "s089",
+   "paragraph": "p10",
+   "start": 191.8,
+   "end": 194.2,
+   "asr": "我已经在VIP通道里开始用AI完成",
+   "effect": "俯拍画面带观众进入明亮的机械工作舱，用专注于设备前的少女形象表现已经开始做任务的状态。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "少女操控精密机械舱隐喻驾驭AI工具，字幕点明VIP通道接任务。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "穿白衬衫、扎黑马尾的动画少女坐在青白色机械舱里，低头面对设备。",
+     "position": "俯拍中景，人物位于中部偏右，左侧和下方布满机械面板、线缆与橙色部件。",
+     "at": "",
+     "from": 191.8,
+     "to": 194.2,
+     "role": "借角色身处机械设备间的画面表现开始运用 AI 工具做任务。",
+     "motion": {
+      "edgeMotion": 13.289,
+      "edgeChanged": 0.3011,
+      "solidShare": 0.055
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s090": {
+   "shotId": "s090",
+   "paragraph": "p10",
+   "start": 194.2,
+   "end": 195,
+   "asr": "小任务，赚",
+   "effect": "机械舱俯拍稳定延续，让口播从做小任务顺势转到赚到第一笔收入。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "稳定画面维持从容氛围，底字幕承接小任务与首单收入。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "白衬衫黑马尾少女继续坐在青白机械舱中低头看向设备，构图轻微变化。",
+     "position": "俯拍中景，人物偏右，左侧留给机械面板、线缆和橙色部件。",
+     "at": "",
+     "from": 194.2,
+     "to": 195,
+     "role": "让设备前专注工作的形象贯穿做小任务和谈及收入的两句口播。",
+     "motion": {
+      "edgeMotion": 14.16,
+      "edgeChanged": 0.3053,
+      "solidShare": 0.108
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s091": {
+   "shotId": "s091",
+   "paragraph": "p10",
+   "start": 195,
+   "end": 196.4,
+   "asr": "到第一笔税后收入了。",
+   "effect": "明亮机械舱逐渐退入黑场，在第一笔收入的叙述后留出一拍，引出居中的总结文字。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "清新机械舱画面配合首单落地后渐黑，自然引出下镜黑底金句。",
+   "cuts": [
+    {
+     "second": 196.23,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "白衬衫黑马尾少女坐在机械舱内低头面对设备，段尾画面开始压暗。",
+     "position": "俯拍中景，人物偏右，青白设备占据左侧和背景。",
+     "at": "",
+     "from": 195,
+     "to": 196.23,
+     "role": "延续工作场景，让关于第一笔收入的口播说完。",
+     "motion": {
+      "edgeMotion": 11.456,
+      "edgeChanged": 0.2575,
+      "solidShare": 0.123
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "黑底金句大字屏",
+     "content": "机械舱渐隐至接近全黑，末帧中央隐约可见下一句文字。",
+     "position": "暗色覆盖全幅，视觉重心移到画面中央。",
+     "at": "",
+     "from": 196.23,
+     "to": 196.4,
+     "role": "收束机械舱画面，把注意力引向下一镜的总结。",
+     "motion": {
+      "edgeMotion": 50.851,
+      "edgeChanged": 0.8882,
+      "solidShare": 0.724
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s092": {
+   "shotId": "s092",
+   "paragraph": "p10",
+   "start": 196.4,
+   "end": 200.2,
+   "asr": "这种学完即变现的正反馈是支撑我走下去的最大动力。",
+   "effect": "黑底上两句话依次占据中央，黄色关键词把学完就有回报与继续做下去的动力连在一起。",
+   "device": "代入",
+   "weight": "packaging",
+   "weightReason": "全屏纯黑无具象画面，心理金句提炼完全由两屏居中大字承载。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "纯色底",
+     "layer": "底",
+     "genre": "黑底金句大字屏",
+     "content": "全屏纯黑静底。",
+     "position": "黑色铺满画面，中央承接文字，四周保留大片暗色留白。",
+     "at": "",
+     "from": 196.4,
+     "to": 200.2,
+     "role": "集中观众的视线，让两句总结依次成为视觉焦点。",
+     "color": "#000000",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.959
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "这种学完即变现的正反馈",
+     "position": "位置区中中",
+     "box": {
+      "x": 170,
+      "y": 437,
+      "w": 661,
+      "h": 111
+     },
+     "at": "这种学完",
+     "from": 196.4,
+     "to": 198.1,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用黄色突出“学完即变现”，概括前面学完后赚到第一笔收入所带来的正反馈。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "是支撑我走下去的最大动力",
+     "position": "位置区中中",
+     "box": {
+      "x": 195,
+      "y": 455,
+      "w": 607,
+      "h": 96
+     },
+     "at": "是支撑我",
+     "from": 198.2,
+     "to": 200.2,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用黄色突出“最大动力”，把这份正反馈落到继续做下去的个人感受上。"
+    }
+   ]
+  },
+  "s093": {
+   "shotId": "s093",
+   "paragraph": "p10",
+   "start": 200.2,
+   "end": 202.8,
+   "asr": "现在我已经能熟练运用这套组合群，",
+   "effect": "橘发少女的正脸从暗处渐亮，眨眼和眼中的高光把注意力从黑底总结带回角色作品。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "高艺术感复古手绘AI大作直接展示当下熟练产出的商业级水准。",
+   "cuts": [
+    {
+     "second": 200.47,
+     "kind": "渐变",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "黄衣橘发少女在蓝色背景前正视镜头并眨眼，首个采样帧已经能看到同一张偏暗的脸，随后渐亮。",
+     "position": "正脸特写居中，双眼靠近画面中线，橘色卷发贴近两侧，蓝色背景从边缘露出。",
+     "at": "",
+     "from": 200.2,
+     "to": 202.8,
+     "role": "用清晰的角色细节和轻微表情变化承接熟练运用工具的口播。",
+     "motion": {
+      "edgeMotion": 28.888,
+      "edgeChanged": 0.7981,
+      "solidShare": 0.247
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s094": {
+   "shotId": "s094",
+   "paragraph": "p10",
+   "start": 202.8,
+   "end": 204.2,
+   "asr": "用AI绘画接商单，",
+   "effect": "蓝色背景中的金发少女和飘动枫叶构成一幅动态插画，为“用 AI 绘画”提供可见的作品示例。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "同风格高质量系列插画直接佐证稳定接画单的专业水准。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "金发齐刘海少女微侧脸望向镜头，蓝色林木背景前有橙红枫叶飘过，末格已接入下一镜的红衣短发人物。",
+     "position": "主要画面为脸部特写，人物占中部和偏左区域，右侧留出蓝色背景和飞叶。",
+     "at": "",
+     "from": 202.8,
+     "to": 204.2,
+     "role": "给 AI 绘画的口播配上一幅能看见人物和环境细节的成品。",
+     "motion": {
+      "edgeMotion": 4.746,
+      "edgeChanged": 0.0936,
+      "solidShare": 0.068
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s095": {
+   "shotId": "s095",
+   "paragraph": "p10",
+   "start": 204.2,
+   "end": 207.6,
+   "asr": "用AI写作，做自媒体矩阵，甚至帮朋友的小店搭建了一",
+   "effect": "正面动画肖像切到竖幅拍摄花絮，谈到朋友小店时，画面转向有人物和机位的现场。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "片场花絮营造真实商业项目运作感，底字幕交代多线变现动作。",
+   "cuts": [
+    {
+     "second": 206,
+     "kind": "硬切",
+     "what": "换底"
+    },
+    {
+     "second": 206.97,
+     "kind": "渐变",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "AI视觉成品展示",
+     "content": "红衣短发动画少女看向镜头，蓝色背景上散布浅色小点。",
+     "position": "正面近景居中，脸和上半身占画面中央，左右保留蓝色背景。",
+     "at": "",
+     "from": 204.2,
+     "to": 206,
+     "role": "在口播列举 AI 写作和自媒体用途时延续角色成品展示。",
+     "motion": {
+      "edgeMotion": 5.085,
+      "edgeChanged": 0.0844,
+      "solidShare": 0.264
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实操与直播场景演示",
+     "content": "户外拍摄花絮中，前景可见摄影设备和走动的工作人员，后方逐渐露出穿深色披风坐在椅上的女孩。",
+     "position": "竖幅主体在中央，两侧模糊补边，设备位于中左，女孩在中部后方。",
+     "at": "",
+     "from": 206,
+     "to": 207.6,
+     "role": "用拍摄设备和现场人物托住口播转向帮朋友小店做项目的内容。",
+     "motion": {
+      "edgeMotion": 16.279,
+      "edgeChanged": 0.3748,
+      "solidShare": 0.245
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s096": {
+   "shotId": "s096",
+   "paragraph": "p10",
+   "start": 207.6,
+   "end": 209.8,
+   "asr": "个数字人。直播间副业收入从零",
+   "effect": "竖幅片场画面继续播放，居中红黄白大字把视线从坐着的女孩拉到副业收入的前后变化。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "片场实拍退作背景，首尾呼应的过万核心结果冲击全靠三色大字与叮声引爆。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "穿深色披风的女孩坐在户外片场的折叠椅上，前景两侧可见摄影设备和工作人员。",
+     "position": "竖幅中景居中，女孩位于中部，器材和人员分列两边，外侧模糊补边。",
+     "at": "",
+     "from": 207.6,
+     "to": 209.8,
+     "role": "延续片场实拍，为后段的收入大字提供连续背景。",
+     "motion": {
+      "edgeMotion": 6.213,
+      "edgeChanged": 0.1423,
+      "solidShare": 0.169
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "副业收入从零到现在稳定过万",
+     "position": "位置区中中",
+     "box": {
+      "x": 147,
+      "y": 455,
+      "w": 707,
+      "h": 96
+     },
+     "at": "副业收入",
+     "from": 209,
+     "to": 209.8,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "用红色“零”和黄色“稳定过万”标出收入叙述的起点与结果。",
+     "sfx": "叮"
+    }
+   ]
+  },
+  "s097": {
+   "shotId": "s097",
+   "paragraph": "p10",
+   "start": 209.8,
+   "end": 214.2,
+   "asr": "到现在稳定过万，彻底告别了只靠死工资的焦虑。生活。之前有很",
+   "effect": "收入和工资焦虑两句大字先后压在暗调影棚上，随后蓝色科技连线与私信提示把话题带入下一段。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "暗调影棚与科技粒子做氛围托底，情绪解脱结论与下段私信引流全由居中大字完成。",
+   "cuts": [
+    {
+     "second": 213.33,
+     "kind": "渐变",
+     "what": "换底"
+    },
+    {
+     "second": 213.9,
+     "kind": "渐变",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "短浅发、带橙色衣饰的人物站在昏暗影棚里，周围可见工作人员、摄影器材、吊灯和亮面摄影灯。",
+     "position": "竖幅中远景居中，站立人物居中偏左，器材和灯光集中在右侧，两边暗色虚化。",
+     "at": "",
+     "from": 209.8,
+     "to": 213.33,
+     "role": "让收入结果和摆脱工资焦虑的文字依次落在同一处拍摄现场背景上。",
+     "motion": {
+      "edgeMotion": 1.901,
+      "edgeChanged": 0.0224,
+      "solidShare": 0.529
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "副业收入从零到现在稳定过万",
+     "position": "位置区中中",
+     "box": {
+      "x": 147,
+      "y": 455,
+      "w": 707,
+      "h": 96
+     },
+     "at": "零到现在",
+     "from": 209.8,
+     "to": 210.9,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "跨镜保留收入结论，让红色“零”和黄色“稳定过万”的对比再停留一拍。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "彻底告别了只靠死工资的焦虑生活",
+     "position": "位置区中中",
+     "box": {
+      "x": 118,
+      "y": 434,
+      "w": 761,
+      "h": 119
+     },
+     "at": "彻底告别",
+     "from": 211.1,
+     "to": 213.6,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用红色标出“只靠死工资”，把收入变化转成对生活焦虑的个人叙述。"
+    },
+    {
+     "id": "b2",
+     "kind": "纯色底",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "影棚先压暗，蓝青色发光连线和零散的红色点状图形随后显现，并占满画幅。",
+     "position": "深色底铺满全幅，亮线斜穿画面，文字位于中央。",
+     "at": "",
+     "from": 213.33,
+     "to": 214.2,
+     "role": "通过满屏科技纹理切入私信问答的话题。",
+     "color": "#040b10",
+     "motion": {
+      "edgeMotion": 15.384,
+      "edgeChanged": 0.421,
+      "solidShare": 0.95
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "之前有很多人私信问我",
+     "position": "位置区中中",
+     "box": {
+      "x": 245,
+      "y": 451,
+      "w": 509,
+      "h": 100
+     },
+     "at": "之前有很",
+     "from": 213.6,
+     "to": 214.2,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "以居中白字引出观众私信提问，承接下一段内容。"
+    }
+   ]
+  },
+  "s098": {
+   "shotId": "s098",
+   "paragraph": "p11",
+   "start": 214.2,
+   "end": 217.8,
+   "asr": "多人私信问我，哪里可以获取变好AI应用的三天变现直",
+   "effect": "观众先看到熟悉的私信提问，随后被深蓝底上亮起的黄色课名吸引。",
+   "device": "代入",
+   "weight": "packaging",
+   "weightReason": "科技粒子网络提供清爽高级暗底，私信从众引导与课程复提全靠居中大字。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "深蓝画面里，青蓝发光轨迹穿过方块和光点，间有少量红色亮点，整片图案持续旋移。",
+     "position": "光轨和粒子铺满全屏，亮线在画面各处移动，暗蓝间隙为居中大字提供底色。",
+     "at": "",
+     "from": 214.2,
+     "to": 217.8,
+     "role": "给课程提问铺设科技氛围，让白字和后亮起的黄字都能被看清。",
+     "motion": {
+      "edgeMotion": 10.572,
+      "edgeChanged": 0.2875,
+      "solidShare": 0.733
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "之前有很多人私信问我",
+     "position": "位置区中中",
+     "box": {
+      "x": 245,
+      "y": 451,
+      "w": 509,
+      "h": 100
+     },
+     "at": "多人私信",
+     "from": 214.2,
+     "to": 215.2,
+     "entrance": "直接出现",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "用多人私信的说法引出观众可能也关心的问题。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "哪里可以获取变好ai应用的",
+     "position": "位置区中中",
+     "box": {
+      "x": 202,
+      "y": 455,
+      "w": 595,
+      "h": 96
+     },
+     "at": "哪里可以",
+     "from": 215.2,
+     "to": 217.3,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "把私信内容收束到哪里能获取这项资源。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "三天变现直播课",
+     "position": "位置区中中",
+     "box": {
+      "x": 196,
+      "y": 344,
+      "w": 537,
+      "h": 214
+     },
+     "at": "天变现直",
+     "from": 217.3,
+     "to": 217.8,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "用亮黄大字点出资源名称，让视线从提问转向课程。"
+    }
+   ]
+  },
+  "s099": {
+   "shotId": "s099",
+   "paragraph": "p11",
+   "start": 217.8,
+   "end": 218.6,
+   "asr": "播课的内部",
+   "effect": "深蓝光轨上先留着亮黄色课名，随后下方补出第二行，让人读清这是这门课的内部资源入口。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "核心高价值入口包装完全由上下双行亮黄大字完成。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "青蓝线网和零散红点在深蓝底上斜向流动，方块光斑随之移过画面。",
+     "position": "斜向光轨横贯全屏，画面中央偏上是两行黄字的阅读区。",
+     "at": "",
+     "from": 217.8,
+     "to": 218.6,
+     "role": "延续前镜的科技背景，让新增的入口字与课名连成一组。",
+     "motion": {
+      "edgeMotion": 9.521,
+      "edgeChanged": 0.2528,
+      "solidShare": 0.726
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "三天变现直播课",
+     "position": "位置区中中",
+     "box": {
+      "x": 196,
+      "y": 344,
+      "w": 537,
+      "h": 214
+     },
+     "at": "直播课的",
+     "from": 217.8,
+     "to": 218.6,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "保留课程名称，让随后出现的入口有明确指向。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "内部资源入口",
+     "position": "位置区中中",
+     "box": {
+      "x": 149,
+      "y": 469,
+      "w": 560,
+      "h": 163
+     },
+     "at": "的内部资",
+     "from": 218.3,
+     "to": 218.6,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "在课程名下补明观众要找的是内部资源入口。"
+    }
+   ]
+  },
+  "s100": {
+   "shotId": "s100",
+   "paragraph": "p11",
+   "start": 218.6,
+   "end": 222,
+   "asr": "资源入口，在这里统一回复一下，我都整理好，放在评",
+   "effect": "双行黄字让位给统一回复，随后句中亮黄的「评论区链接」让观众一眼知道去哪里找。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "行动入口位置指示全靠居中白黄大字清晰传达。",
+   "cuts": [
+    {
+     "second": 219.93,
+     "kind": "渐变",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "深蓝底上的青蓝光轨、方块和少量红点持续旋移，光轨从接近横向逐渐斜过画面。",
+     "position": "光轨铺满全屏，较亮的方块和线条分布在两侧及下半部，中央和中上部承载文字。",
+     "at": "",
+     "from": 218.6,
+     "to": 222,
+     "role": "在课名、统一回复和入口提示依次交接时维持连贯的视觉背景。",
+     "motion": {
+      "edgeMotion": 10.571,
+      "edgeChanged": 0.2868,
+      "solidShare": 0.669
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "三天变现直播课",
+     "position": "位置区中中",
+     "box": {
+      "x": 196,
+      "y": 344,
+      "w": 537,
+      "h": 214
+     },
+     "at": "部资源入",
+     "from": 218.6,
+     "to": 219.5,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "延续课名，让接下来的回复有清楚的对象。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "内部资源入口",
+     "position": "位置区中中",
+     "box": {
+      "x": 149,
+      "y": 469,
+      "w": 560,
+      "h": 163
+     },
+     "at": "部资源入",
+     "from": 218.6,
+     "to": 219.5,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "保留资源入口提示，衔接后面给出的具体位置。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "在这里统一回复一下",
+     "position": "位置区中中",
+     "box": {
+      "x": 293,
+      "y": 462,
+      "w": 415,
+      "h": 89
+     },
+     "at": "在这里统",
+     "from": 219.5,
+     "to": 220.9,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用简短白字将语气从提问转为统一答复。"
+    },
+    {
+     "id": "t4",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "我都整理好放在评论区链接啦",
+     "position": "位置区中中",
+     "box": {
+      "x": 177,
+      "y": 388,
+      "w": 648,
+      "h": 104
+     },
+     "at": "我都整理",
+     "from": 220.9,
+     "to": 222,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "用亮黄突出「评论区链接」，交代入口所在。"
+    }
+   ]
+  },
+  "s101": {
+   "shotId": "s101",
+   "paragraph": "p11",
+   "start": 222,
+   "end": 222.6,
+   "asr": "论区链接",
+   "effect": "流动的蓝色线网衬着停留在原位的白黄文字，观众能读清「评论区链接」。",
+   "device": "反差",
+   "weight": "packaging",
+   "weightReason": "入口坐标锁定完全依赖稳态居中白黄大字。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "深蓝画面里，几束近竖向的青蓝光轨与方块图案持续移动，间有少量红点。",
+     "position": "较亮的成束光轨经过画面中部偏右，提示文字横跨中上部。",
+     "at": "",
+     "from": 222,
+     "to": 222.6,
+     "role": "以持续流动的暗色背景衬托固定位置的入口提示。",
+     "motion": {
+      "edgeMotion": 11.627,
+      "edgeChanged": 0.3206,
+      "solidShare": 0.702
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "我都整理好放在评论区链接啦",
+     "position": "位置区中中",
+     "box": {
+      "x": 177,
+      "y": 388,
+      "w": 648,
+      "h": 104
+     },
+     "at": "论区链接",
+     "from": 222,
+     "to": 222.6,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "延续整句提示并保留「评论区链接」的黄字，让观众记住入口位置。"
+    }
+   ]
+  },
+  "s102": {
+   "shotId": "s102",
+   "paragraph": "p11",
+   "start": 222.6,
+   "end": 223,
+   "asr": "了，点",
+   "effect": "「点击就可以领取了」在评论区链接提示下方出现，观众随即知道找到链接后该做什么。",
+   "device": "代入",
+   "weight": "packaging",
+   "weightReason": "位置与动作的完整转化闭环全由上下双行大字承载。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "青蓝光轨和方块光斑在深蓝底上斜向移动，夹有稀疏红点。",
+     "position": "网纹铺满全屏，斜向光轨穿过中央，文字上下排列在画面中部。",
+     "at": "",
+     "from": 222.6,
+     "to": 223,
+     "role": "延续上一镜的阅读位置，让观众顺着原有提示读到新增动作。",
+     "motion": {
+      "edgeMotion": 11.177,
+      "edgeChanged": 0.2833,
+      "solidShare": 0.697
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "我都整理好放在评论区链接啦",
+     "position": "位置区中中",
+     "box": {
+      "x": 177,
+      "y": 388,
+      "w": 648,
+      "h": 104
+     },
+     "at": "了，点击",
+     "from": 222.6,
+     "to": 223,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "把评论区链接保留在上行，明确下一步动作的对象。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "点击就可以领取了",
+     "position": "位置区中中",
+     "box": {
+      "x": 316,
+      "y": 543,
+      "w": 372,
+      "h": 101
+     },
+     "at": "了，点击",
+     "from": 222.8,
+     "to": 223,
+     "entrance": "滑入",
+     "sound": false,
+     "source": "code",
+     "role": "在下行交代点击即可领取，把入口提示补成可执行的指令。"
+    }
+   ]
+  },
+  "s103": {
+   "shotId": "s103",
+   "paragraph": "p11",
+   "start": 223,
+   "end": 224.2,
+   "asr": "击就可以领取了。佛",
+   "effect": "两行字停留到观众能读完入口和领取动作，224.13 秒的末格已显出下一段的楼群画面。",
+   "device": "代入",
+   "weight": "packaging",
+   "weightReason": "入口与动作信息由双行大字完整定格输出。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "赛博科技特效叠字",
+     "content": "深蓝底上，青蓝斜向光轨与零散红色亮点持续移动，伴有细小方块和线框。",
+     "position": "斜向线网铺满全屏，两行提示居中，黄色关键词位于上行偏右。",
+     "at": "",
+     "from": 223,
+     "to": 224.2,
+     "role": "为完整的领取提示留出一个连续的阅读段落。",
+     "motion": {
+      "edgeMotion": 8.419,
+      "edgeChanged": 0.2128,
+      "solidShare": 0.697
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "我都整理好放在评论区链接啦",
+     "position": "位置区中中",
+     "box": {
+      "x": 177,
+      "y": 388,
+      "w": 648,
+      "h": 104
+     },
+     "at": "击就可以",
+     "from": 223,
+     "to": 224.1,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "维持评论区链接的黄色高亮，让入口位置继续醒目。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "点击就可以领取了",
+     "position": "位置区中中",
+     "box": {
+      "x": 316,
+      "y": 543,
+      "w": 372,
+      "h": 101
+     },
+     "at": "击就可以",
+     "from": 223,
+     "to": 224.1,
+     "entrance": "滑入",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "保留下行领取指令，让观众把链接位置和点击动作连起来读完。"
+    }
+   ]
+  },
+  "s104": {
+   "shotId": "s104",
+   "paragraph": "p11",
+   "start": 224.2,
+   "end": 228.2,
+   "asr": "度有缘人，我帮有心者，我们的命运始终掌握在自己手中。而",
+   "effect": "仰视楼群和楼缝透出的暖光给「掌握在自己手中」添了向上的气势，228.07 秒的末格已显出下一段的笔记本画面。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "高耸摩天楼仰拍赋予向上跃迁的视觉气势，大字完成高格局心态推演。",
+   "cuts": [
+    {
+     "second": 224.4,
+     "kind": "渐变",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "低角度仰看玻璃幕墙高楼，蓝色天空环绕楼顶，后段暖色阳光从左下方的楼缝透出。",
+     "position": "仰拍全景，体量最大的玻璃塔楼占中右，左侧几栋楼依次排开，楼间和上沿露出天空，文案横置于中部。",
+     "at": "",
+     "from": 224.2,
+     "to": 228.2,
+     "role": "借建筑向上延伸的形态，为掌握自身选择的文案增加昂扬感。",
+     "motion": {
+      "edgeMotion": 46.299,
+      "edgeChanged": 0.9758,
+      "solidShare": 0.173
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "佛渡有缘人我帮有心者",
+     "position": "位置区中中",
+     "box": {
+      "x": 350,
+      "y": 331,
+      "w": 299,
+      "h": 156
+     },
+     "at": "佛度有缘",
+     "from": 224.2,
+     "to": 226,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "用逐行出现的对句从领取提示转入面向有心者的劝勉。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "我们的命运始终掌握在自己手中",
+     "position": "位置区中中",
+     "box": {
+      "x": 172,
+      "y": 459,
+      "w": 653,
+      "h": 103
+     },
+     "at": "们的命运",
+     "from": 226.1,
+     "to": 228.1,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "把两句劝勉收束到个人选择，并用黄色强调「掌握在自己手中」。"
+    }
+   ]
+  },
+  "s105": {
+   "shotId": "s105",
+   "paragraph": "p11",
+   "start": 228.2,
+   "end": 235.82,
+   "asr": "现在一个足以改变你收入结构的机会就在眼前。不要白不要反正不费力点一下你的未来，或许就此发生改变。",
+   "effect": "观众看到手就在触控板上，逐行冒出的点击提示让这个动作显得顺手，最后一行金黄大字把注意力带到未来可能发生的改变。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "手指点触控板动作给观众直观点击心理暗示，居中大字完成零阻力催单与愿景升华。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "实拍空镜叠字画面",
+     "content": "明亮窗边的桌上放着一台打开的笔记本电脑，屏幕有浅色列表和小块彩色标记，一只手从右侧伸来，在触控板附近轻微移动。",
+     "position": "桌面近景偏侧拍，笔记本占中左，手位于右下，后方窗景虚化，画面中部供提示字横向展开。",
+     "at": "",
+     "from": 228.2,
+     "to": 235.82,
+     "role": "用触手可及的电脑和手部动作，把点击提示落到观众熟悉的使用场景。",
+     "motion": {
+      "edgeMotion": 1.69,
+      "edgeChanged": 0.0193,
+      "solidShare": 0.189
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "面现在",
+     "position": "位置区中中",
+     "box": {
+      "x": 427,
+      "y": 466,
+      "w": 147,
+      "h": 89
+     },
+     "at": "而现在一",
+     "from": 228.2,
+     "to": 228.7,
+     "entrance": "直接出现",
+     "sound": true,
+     "source": "code",
+     "role": "用短白字把话题从上一镜的感慨拉到眼前。",
+     "sfx": "重击"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "一个是以改变你收入结构的机会",
+     "position": "位置区中中",
+     "box": {
+      "x": 156,
+      "y": 455,
+      "w": 693,
+      "h": 100
+     },
+     "at": "一个足以",
+     "from": 228.8,
+     "to": 230.7,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用一行展开的白字交代所说的机会与收入结构有关。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "一个是就在眼前句的机会",
+     "position": "位置区中中",
+     "box": {
+      "x": 142,
+      "y": 421,
+      "w": 719,
+      "h": 189
+     },
+     "at": "就在眼前",
+     "from": 230.7,
+     "to": 231.4,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "用放大的黄字「就在眼前」强调机会近在手边。"
+    },
+    {
+     "id": "t4",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "不要自不要",
+     "position": "位置区中中",
+     "box": {
+      "x": 382,
+      "y": 329,
+      "w": 235,
+      "h": 98
+     },
+     "at": "不要白不",
+     "from": 231.4,
+     "to": 233.9,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "在三行提示的顶部先用口语化说法推动观众接受眼前的机会。"
+    },
+    {
+     "id": "t5",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "反正不费力",
+     "position": "位置区中中",
+     "box": {
+      "x": 383,
+      "y": 460,
+      "w": 238,
+      "h": 101
+     },
+     "at": "反正不费",
+     "from": 232.3,
+     "to": 233.9,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "补充「不费力」，让接下来的点击显得容易。"
+    },
+    {
+     "id": "t6",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "m0点一下",
+     "position": "位置区中中",
+     "box": {
+      "x": 371,
+      "y": 565,
+      "w": 210,
+      "h": 131
+     },
+     "at": "点一下你",
+     "from": 233.2,
+     "to": 233.9,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "把前两行理由落到「点一下」这个具体动作，并与触控板旁的手呼应。"
+    },
+    {
+     "id": "t7",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "你的未来或许就此发生改变",
+     "position": "位置区中中",
+     "box": {
+      "x": 62,
+      "y": 427,
+      "w": 871,
+      "h": 153
+     },
+     "at": "的未来，",
+     "from": 234,
+     "to": 235.7,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "用横跨画面的金黄色大字，将一次点击与未来可能发生的改变联系起来。",
+     "sfx": "其他"
+    }
+   ]
+  }
+ }
+}

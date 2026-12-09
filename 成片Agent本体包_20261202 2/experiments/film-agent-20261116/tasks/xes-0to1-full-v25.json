@@ -1,0 +1,23 @@
+{
+ "playbook": "case-0to1",
+ "name": "学而思数学_成片Agent_v25全流程",
+ "product": "xes-math-01",
+ "caseId": "40247430291",
+ "targetSeconds": 120,
+ "steps": [
+  0,
+  5
+ ],
+ "review": false,
+ "paid": true,
+ "voice": {
+  "provider": "cosyvoice",
+  "model": "cosyvoice-v2",
+  "voice": "longshuo_v2",
+  "speed": 1.15
+ },
+ "note": "v2.5 全流程测试：第 0–5 步，花钱开，独立审片关，每一步对照自评照常。规则同 v2.4：不设 Seedance 预算上限（全局 200 不动，照旧记账），重做次数由代码卡（每镜最多生成 3 次、全片重做合计最多 10 次）；配音百炼 cosyvoice-v2 longshuo_v2、1.15 倍速。交付后和 v2.4 逐段对比：音效、大字出现时间、讲题段脚本、被拒次数和用时。",
+ "budget": {
+  "seedanceYuan": null
+ }
+}

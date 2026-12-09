@@ -1,0 +1,4264 @@
+{
+ "schemaVersion": "film-agent.case-composition.v1",
+ "caseId": "38687475689",
+ "version": 4,
+ "at": "2026-11-24T05:14:59.180Z",
+ "model": "gpt-6.2-sol",
+ "shots": {
+  "s001": {
+   "shotId": "s001",
+   "paragraph": "p01",
+   "start": 0,
+   "end": 3.6,
+   "asr": "听证是高中生逆袭最快的方式，没有之一。老子今天",
+   "effect": "大耳朵黄豆先把“听劝”变成一眼能懂的表情，接着紫蓝舞台上白衣选手起身转背，给“今天要亮绝活”蓄势。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "表情包与舞台动作本身已明确传达“听劝”与“亮绝活”的姿态。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "先见白底方图里的大眼睛黄豆和一只大耳朵，末几格见紫蓝灯光下戴耳机的白衣电竞选手起身转背。",
+     "position": "两种素材均居中留黑。开头是小幅表情特写，末尾是更宽的横幅人物中景，显示器在右。",
+     "at": "",
+     "from": 0,
+     "to": 3.6,
+     "role": "先让观众读懂“听劝”的开场，再用舞台动作带出亮绝活的架势。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.823
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s002": {
+   "shotId": "s002",
+   "paragraph": "p01",
+   "start": 3.6,
+   "end": 5.2,
+   "asr": "就谢点祖传的逆袭绝活，",
+   "effect": "白衣选手在舞台显示器旁转回正面，把“祖传绝活”说出高手登场的气势，末尾转向猫眼画面。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "动态舞台场面直观输出高手出山的气势氛围。",
+   "cuts": [
+    {
+     "second": 5.03,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "影视电竞与热点视频切片",
+     "content": "紫蓝灯光的电竞舞台上，戴耳机的白衣选手在显示器旁移动，从背对镜头转到正面。",
+     "position": "横幅中景居中，人物在中偏右，显示器挡住右侧部分身形，外围留黑。",
+     "at": "",
+     "from": 3.6,
+     "to": 5.03,
+     "role": "借电竞舞台和选手的动作给“亮绝活”造势。",
+     "motion": {
+      "edgeMotion": 0.335,
+      "edgeChanged": 0.0033,
+      "solidShare": 0.577
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "猫眼画面见紧接的 s003 首格，圆形鱼眼里是夜间路面、停着的车和右侧露面的猫。",
+     "position": "圆形鱼眼画面居中，外围留黑，猫在圆形视野右下侧。",
+     "at": "",
+     "from": 5.03,
+     "to": 5.2,
+     "role": "将视线从电竞舞台转向接下来靠近镜头的猫。",
+     "motion": {
+      "edgeMotion": 0.11,
+      "edgeChanged": 0.0011,
+      "solidShare": 0.577
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s003": {
+   "shotId": "s003",
+   "paragraph": "p01",
+   "start": 5.2,
+   "end": 7.4,
+   "asr": "高中学渣照着做，我让你轻松混",
+   "effect": "猫从夜间鱼眼画面的右侧凑成大脸，末尾掠过白色亮线，把“轻松上985”的口吻演得活泼又夸张。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "搞笑猫咪状态给足戏谑语气，字幕补充“学渣混上985”的具体承诺。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "夜间鱼眼画面里，一只浅色猫从右侧靠近，最后一格是略模糊的猫脸，左边有一道白色亮线。",
+     "position": "鱼眼画面居中，路面和车辆先占据大部，猫随后从右下方靠近中央成为极近景，外围留黑。",
+     "at": "",
+     "from": 5.2,
+     "to": 7.4,
+     "role": "让猫越凑越近的动作给对学生喊话的口播加上戏谑感。",
+     "motion": {
+      "edgeMotion": 0.01,
+      "edgeChanged": 0,
+      "solidShare": 0.711
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s004": {
+   "shotId": "s004",
+   "paragraph": "p01",
+   "start": 7.4,
+   "end": 10,
+   "asr": "上九八五，主播高二从三百二十八分逆",
+   "effect": "猫脸笑点后，328 分截图先立住起点，画面再随满屏火焰亮出 649 分成绩表，突出分差。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "两张真实成绩单截图与火焰视觉反差本身就是最强核心证据。",
+   "cuts": [
+    {
+     "second": 9.67,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "前几格是左侧带白色放射线的猫脸，后几格显示醒目的“328”白底成绩截图，截图小字模糊。",
+     "position": "猫脸与成绩截图先后占据画面中央的一小块，四周有大面积黑色留白。",
+     "at": "",
+     "from": 7.4,
+     "to": 9.67,
+     "role": "从猫脸笑点转入可见的 328 分起点，让后面的高分有数字可比。",
+     "motion": {
+      "edgeMotion": 0.004,
+      "edgeChanged": 0,
+      "solidShare": 0.819
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "动态火焰特效",
+     "content": "橙黄色火焰从中央附近向四周铺展，形成明亮的火环。",
+     "position": "火焰铺满画幅，亮区集中在中央及周围，中央叠放成绩表。",
+     "at": "",
+     "from": 9.67,
+     "to": 10,
+     "role": "用突然增大的亮度和动态强调成绩反转。",
+     "motion": {
+      "edgeMotion": 79.943,
+      "edgeChanged": 0.8428,
+      "solidShare": 0.178
+     },
+     "sound": true,
+     "source": "model+code",
+     "sfx": "嗖"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "数字凭证截图与资料卡片",
+     "content": "中央浅底表格，可见下方的 649。",
+     "position": "处于火环中心，刚出现时在全屏画面里只占一小块。",
+     "box": {
+      "x": 415,
+      "y": 318,
+      "w": 173,
+      "h": 310
+     },
+     "at": "",
+     "from": 9.67,
+     "to": 10,
+     "role": "在火焰冲击中先露出 649 这个结果。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s005": {
+   "shotId": "s005",
+   "paragraph": "p01",
+   "start": 10,
+   "end": 11.6,
+   "asr": "袭到高考六百四十九分，",
+   "effect": "火光在成绩表四周翻动并逐渐转暗，视线落到中央清楚可见的总分 649。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "清晰的649分系统查分表本身就是无可辩驳的视觉证据。",
+   "cuts": [
+    {
+     "second": 10.47,
+     "kind": "渐变",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "动态火焰特效",
+     "content": "满屏橙黄色火焰持续翻卷，后段由亮黄渐渐转成深橙和暗褐色。",
+     "position": "火焰铺满全屏，亮部围绕中央表格分布，火纹延伸到画框边缘。",
+     "at": "",
+     "from": 10,
+     "to": 11.6,
+     "role": "延续报出高分时的冲击感，火光转暗后把注意力留给成绩表。",
+     "motion": {
+      "edgeMotion": 34.459,
+      "edgeChanged": 0.7493,
+      "solidShare": 0.149
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "数字凭证截图与资料卡片",
+     "content": "浅底查分表截图，能辨认化学 94、生物学 91、听力 0、总分 649。",
+     "position": "横向表格始终在画面中央，火焰围在四周。",
+     "box": {
+      "x": 244,
+      "y": 197,
+      "w": 491,
+      "h": 468
+     },
+     "at": "",
+     "from": 10,
+     "to": 11.6,
+     "role": "把口播报出的 649 分落到可见的查分记录上。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s006": {
+   "shotId": "s006",
+   "paragraph": "p01",
+   "start": 11.6,
+   "end": 15,
+   "asr": "你以为我是天才放屁？老子只有一招，绝活，",
+   "effect": "奶牛从头顶问号的疑惑脸变成抠鼻的不屑脸，把“你以为我是天才？”演成一句带回嘴的反问。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "奶牛两连表情演活反问与不屑态度，字幕给出否定天赋的具体观点。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "绿色背景里的卡通奶牛先皱眉直视，头顶有白色问号，随后换成抠鼻神情。最后一格见猫头和两只黄色手掌。",
+     "position": "奶牛以方形小幅近景居中，末格猫头也在中央，外围大面积留黑。",
+     "at": "",
+     "from": 11.6,
+     "to": 15,
+     "role": "用奶牛表情的变化演出从反问到不屑的语气。",
+     "motion": {
+      "edgeMotion": 0.001,
+      "edgeChanged": 0,
+      "solidShare": 0.846
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s007": {
+   "shotId": "s007",
+   "paragraph": "p01",
+   "start": 15,
+   "end": 16.4,
+   "asr": "抓样还比抓蚊子还准，",
+   "effect": "两只黄手在猫头两侧交替抬落，让“抓要害比抓蚊子还准”有了一个滑稽的动作示范。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "猫与手掌拼贴给出拍蚊子的滑稽动作，字幕点明其比喻的是“抓要害”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "纯色底",
+     "layer": "底",
+     "genre": "纯色底",
+     "content": "通屏纯黑。",
+     "position": "黑色铺满画布，猫头和手掌集中在中央区域。",
+     "at": "",
+     "from": 15,
+     "to": 16.4,
+     "role": "托住浅色猫头与亮黄色手掌，让两侧动作都清楚可见。",
+     "color": "#000000",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.918
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "黑底居中梗图贴片",
+     "content": "抠出的浅色猫头，脸略歪。",
+     "position": "猫头特写居中，位于左右两只黄手之间。",
+     "box": {
+      "x": 400,
+      "y": 285,
+      "w": 176,
+      "h": 344
+     },
+     "at": "",
+     "from": 15,
+     "to": 16.4,
+     "role": "充当拍蚊子手势里的表演主体。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "左侧黄色举起手掌贴纸",
+     "position": "按框",
+     "box": {
+      "x": 270,
+      "y": 380,
+      "w": 110,
+      "h": 210
+     },
+     "at": "抓样还比",
+     "from": 15,
+     "to": 16.4,
+     "sound": false,
+     "source": "code",
+     "role": "从猫头左侧做出半边拍蚊子手势。"
+    },
+    {
+     "id": "k2",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "右侧黄色举起手掌贴纸",
+     "position": "按框",
+     "box": {
+      "x": 620,
+      "y": 380,
+      "w": 110,
+      "h": 210
+     },
+     "at": "抓样还比",
+     "from": 15,
+     "to": 16.4,
+     "sound": false,
+     "source": "code",
+     "role": "在猫头右侧配合左手交替抬落，让双手拍蚊子的比喻成立。"
+    }
+   ]
+  },
+  "s008": {
+   "shotId": "s008",
+   "paragraph": "p01",
+   "start": 16.4,
+   "end": 21.2,
+   "asr": "都知道打蛇打七寸，但高考的七寸早，他奶奶被千万高考大军带进祖坟了，",
+   "effect": "小蛇把“七寸”变成可见的位置，接着一队举红旗的动物把“千万高考大军”演成夸张的队伍。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "蛇插刀与动物大军形象演绎比喻载体，字幕赋予其“高考七寸与大军”的含义。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "先是白底上的黄色卡通小蛇，随后见一只狗模样的动物骑白马举红旗，身后排着大队动物。",
+     "position": "小蛇以方形卡片居中，后段换成较高的竖幅群像，白马与旗手在画面前部，外围留黑。",
+     "at": "",
+     "from": 16.4,
+     "to": 21.2,
+     "role": "前后接住“七寸”和“高考大军”两个口播比喻。",
+     "motion": {
+      "edgeMotion": 0.157,
+      "edgeChanged": 0.0031,
+      "solidShare": 0.713
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "卡通滴血小刀贴纸",
+     "position": "按框",
+     "box": {
+      "x": 380,
+      "y": 278,
+      "w": 198,
+      "h": 231
+     },
+     "at": "道打蛇打",
+     "from": 16.9,
+     "to": 17.8,
+     "sound": true,
+     "source": "code",
+     "role": "用突然出现的小刀标出蛇身上的“七寸”，让观众立刻看到口播所指的位置。",
+     "sfx": "重击"
+    }
+   ]
+  },
+  "s009": {
+   "shotId": "s009",
+   "paragraph": "p01",
+   "start": 21.2,
+   "end": 23.2,
+   "asr": "在考场上指望祖坟冒青烟，不",
+   "effect": "密密麻麻的彩色考前祝词把押宝运气的心态演成笑点，末格严肃的猫脸把语气收回来。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "满屏锦鲤祈福图直观唤起玄学联想，字幕点出“指望祖坟冒青烟”的反讽。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "先见一张高饱和度的考前祈福图，彩色祝词层层排满图面。末格见眯眼直视镜头的浅色猫脸。",
+     "position": "祈福图是居中的小幅竖图，猫脸以小幅近距离正面特写接上，外围留黑。",
+     "at": "",
+     "from": 21.2,
+     "to": 23.2,
+     "role": "用祈福图调侃把希望寄托在运气上，再借猫脸引出下句。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.793
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s010": {
+   "shotId": "s010",
+   "paragraph": "p01",
+   "start": 23.2,
+   "end": 28,
+   "asr": "如我现在就给你开天眼。如果你正好是高中生，看到这就别继续往下滑了，",
+   "effect": "严肃猫脸先盯住观众，背着一摞书的人点明高中生，末尾指向镜头的食指把“别往下滑”喊到观众面前。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "三张图分别给气场、身份符号与指人动作，字幕把拦停指令说透。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "依次出现眯眼直视的浅色猫脸、背黑书包且背后带着一摞书的人物背影、前景有食指直指镜头的狸花猫。",
+     "position": "三幅素材均以小幅画面居中留黑。首尾是猫脸近景，中间是从背后拍到人、书包和书摞的竖幅画面。",
+     "at": "",
+     "from": 23.2,
+     "to": 28,
+     "role": "先用书包和书摞点明受众，再用正面指人的姿势把喊话落到观众身上。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.753
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s011": {
+   "shotId": "s011",
+   "paragraph": "p01",
+   "start": 28,
+   "end": 29.2,
+   "asr": "立刻让你爹妈准备好",
+   "effect": "双手从黑色布料旁抽出厚卷钞票，把“让爸妈准备好”变成一个立刻能看懂的掏钱动作。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "掏现金画面直给“掏钱”动作，字幕点出这是“985/211学费”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "实拍里，两只手在黑色布料旁捏住卷起的钞票，逐步将它抽出，能看到粉红色票面和成卷的纸边。",
+     "position": "手和钞票在画面中央的小幅近景里，人物脸部不入画，外围留黑。",
+     "at": "",
+     "from": 28,
+     "to": 29.2,
+     "role": "用日常能认出的掏现金动作接住“准备学费”的口播。",
+     "motion": {
+      "edgeMotion": 0.09,
+      "edgeChanged": 0.0014,
+      "solidShare": 0.765
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s012": {
+   "shotId": "s012",
+   "paragraph": "p01",
+   "start": 29.2,
+   "end": 29.6,
+   "asr": "九八",
+   "effect": "现金从露出卷边到翻开露出一叠纸边，继续让观众看到交学费的具体动作。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "展开钞票延续学费意象，靠字幕明确名校目标。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "双手承接前一镜，将抽出的钞票转过来并翻开，后格能看到厚厚的票边。",
+     "position": "居中小幅特写，主要是手指、票面和票边，周围留黑。",
+     "at": "",
+     "from": 29.2,
+     "to": 29.6,
+     "role": "延续掏钱到翻开钞票的动作，让学费话题连起来。",
+     "motion": {
+      "edgeMotion": 0.801,
+      "edgeChanged": 0.0189,
+      "solidShare": 0.758
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s013": {
+   "shotId": "s013",
+   "paragraph": "p01",
+   "start": 29.6,
+   "end": 30.8,
+   "asr": "五二幺幺的学费。",
+   "effect": "拇指一拨，厚厚的钞票散成扇面，把准备名校学费的豪气演出来，末格橘白猫接住下一句。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "拨钱炫厚度的特写演活豪气，字幕落实“名校学费”含义。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "双手捏住厚叠钞票，用拇指拨开成扇面，末格见一只正面看镜头的橘白猫。",
+     "position": "手和扇形钞票用居中小幅特写呈现，末格是更窄的居中猫近景，两侧均留黑。",
+     "at": "",
+     "from": 29.6,
+     "to": 30.8,
+     "role": "用可见的纸边厚度夸大学费准备的架势，随后用猫脸承接下一句。",
+     "motion": {
+      "edgeMotion": 0.625,
+      "edgeChanged": 0.0143,
+      "solidShare": 0.755
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s014": {
+   "shotId": "s014",
+   "paragraph": "p01",
+   "start": 30.8,
+   "end": 34,
+   "asr": "看完这篇还考不上，你不如去烤面筋，",
+   "effect": "橘白猫呆看镜头，和“你不如去烤面筋”的毒舌口播形成冷幽默，随后电视雪花填满画面，截断笑点。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "呆猫表情制造冷幽默反差，字幕输出毒舌收口金句，雪花完成章节切换。",
+   "cuts": [
+    {
+     "second": 33.4,
+     "kind": "硬切",
+     "what": "换底"
+    },
+    {
+     "second": 33.77,
+     "kind": "硬切",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "橘白猫正面看镜头，中间略抬头，随后回到发愣的表情。",
+     "position": "竖向小幅猫近景放在中央，四周大面积留黑。",
+     "at": "",
+     "from": 30.8,
+     "to": 33.4,
+     "role": "用呆滞的表情接住尖刻台词，形成冷幽默。",
+     "motion": {
+      "edgeMotion": 0.001,
+      "edgeChanged": 0,
+      "solidShare": 0.853
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "电视雪花噪点",
+     "content": "满屏黑白雪花和横向噪纹，末格整体变暗，仍可见横向噪纹。",
+     "position": "噪点覆盖整个画布，亮暗纹理横向分布。",
+     "at": "",
+     "from": 33.4,
+     "to": 34,
+     "role": "打断猫梗画面，给这一段一个突兀的收口。",
+     "motion": {
+      "edgeMotion": 47.809,
+      "edgeChanged": 0.8255,
+      "solidShare": 0.285
+     },
+     "sound": true,
+     "source": "model+code",
+     "sfx": "其他"
+    }
+   ]
+  },
+  "s015": {
+   "shotId": "s015",
+   "paragraph": "p02",
+   "start": 34,
+   "end": 37.2,
+   "asr": "知道为什么学霸明明跟你用同款教材、同款作业，",
+   "effect": "猫鼠凑在同一本书前，把“用同款教材、做同款作业”变成一眼能懂的画面，为下一镜的分数反差铺垫。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "动画呈现共同看书的学习场景，字幕点出“学霸和你用同款”的对比前提。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "影视电竞与热点视频切片",
+     "content": "黑底中央是猫鼠动画片段，灰猫起初托腮，小老鼠凑在摊开的书前，随后灰猫抬手伸向书页。",
+     "position": "近方形动画画面居中偏上，灰猫占主体，小老鼠和书在下部，四周留黑。",
+     "at": "",
+     "from": 34,
+     "to": 37.2,
+     "role": "用猫鼠围着同一本书的动作交代双方学习条件相同的前提。",
+     "motion": {
+      "edgeMotion": 0.271,
+      "edgeChanged": 0.0046,
+      "solidShare": 0.754
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s016": {
+   "shotId": "s016",
+   "paragraph": "p02",
+   "start": 37.2,
+   "end": 39.8,
+   "asr": "结果考试分数的差距比人和狗还大吗？",
+   "effect": "吐舌的科学家和张嘴的婴儿被并排放进“学霸”和“我”的对照图里，把分数差距说成一个夸张的笑话。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "对比梗图本身已完整讲出学霸与自己差距悬殊的荒诞感。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "白底对比梗图上方有红色标题和标签，左侧是科学家吐舌的黑白照片，右侧是张嘴的婴儿黑白照片。",
+     "position": "近方形白卡居中偏上，两张脸左右并列，卡片四周留黑。",
+     "at": "",
+     "from": 37.2,
+     "to": 39.8,
+     "role": "用两张反差强烈的脸，把学霸和自己的差距做成可见的对比。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.735
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s017": {
+   "shotId": "s017",
+   "paragraph": "p02",
+   "start": 39.8,
+   "end": 43,
+   "asr": "因为大部分学生的课堂效率连百分之二十都没有，",
+   "effect": "黄狗一直坐在书桌前，神情却从笑眯眯变为木然，让低效率显得既好笑又熟悉。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "变脸黄狗演活“人在桌前、魂已抽干”，字幕亮出“不足20%”核心痛点。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "白底漫画里，一只黄狗坐在有摊开书本的课桌前，两侧可见链条，后半段原位换成木然的眼神。",
+     "position": "小幅方形画面居中偏上，狗脸在上半部，课桌和书占下半部，四周留黑。",
+     "at": "",
+     "from": 39.8,
+     "to": 43,
+     "role": "靠同一姿势里的表情变化，表现人坐在桌前却已经失去专注的状态。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.818
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s018": {
+   "shotId": "s018",
+   "paragraph": "p02",
+   "start": 43,
+   "end": 46,
+   "asr": "九小时的上课时间，真正吸收的不到俩小时。",
+   "effect": "小黑猫突然张嘴又恢复呆望，给“上了九小时却吸收不到两小时”配上一个发懵的反应。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "黑猫呆愣神态给出没听懂的喜感，字幕算清“9小时换不到2小时”的时间账。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "竖幅萌宠视频里，胸前有一撮白毛的小黑猫盯着镜头，途中张大嘴，随后重新合上。",
+     "position": "竖幅画面居中并占满高度，猫脸和胸口是近景，两侧留宽黑边。",
+     "at": "",
+     "from": 43,
+     "to": 46,
+     "role": "用盯视和张嘴的神情，替观众演出听完这个时间差后的发懵反应。",
+     "motion": {
+      "edgeMotion": 0.819,
+      "edgeChanged": 0.016,
+      "solidShare": 0.576
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s019": {
+   "shotId": "s019",
+   "paragraph": "p02",
+   "start": 46,
+   "end": 48.4,
+   "asr": "扪心自问，你剩下的时间在干嘛？",
+   "effect": "抱膝缩坐的奶牛给追问加上心虚的神情，观众容易联想到自己上课走神的样子。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "抱膝奶牛演出心虚自省神态，字幕抛出直接拷问。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "绿草地背景里，皱眉的卡通奶牛抱膝缩坐，脸朝画面左侧。48.38 秒的末格已看到下一镜的托腮昆虫图。",
+     "position": "小幅方图居中偏上，奶牛全身入画，四周留大块黑色。",
+     "at": "",
+     "from": 46,
+     "to": 48.4,
+     "role": "让奶牛缩成一团的姿态替观众接住口播的直接追问。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.834
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s020": {
+   "shotId": "s020",
+   "paragraph": "p02",
+   "start": 48.4,
+   "end": 50.4,
+   "asr": "在走神再发呆，再用屁股思考。",
+   "effect": "坐得端端正正的蟑螂托着腮发呆，头顶的省略号把走神做成了一个荒诞的停顿。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "沉思蟑螂演活呆滞放空，字幕给出辛辣毒舌定义。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "白底简笔漫画里，一只棕色蟑螂侧身坐在小凳上托腮，头顶有一排省略号黑点。",
+     "position": "小幅方图居中偏上，蟑螂侧身占据图内大部分面积，四周留黑。",
+     "at": "",
+     "from": 48.4,
+     "to": 50.4,
+     "role": "用托腮和省略号把口播里的走神、发呆变成可见的姿态。",
+     "motion": {
+      "edgeMotion": 0.001,
+      "edgeChanged": 0,
+      "solidShare": 0.838
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s021": {
+   "shotId": "s021",
+   "paragraph": "p02",
+   "start": 50.4,
+   "end": 54.2,
+   "asr": "老师讲你会的内容时，大脑直接休眠，安慰自己睡会儿没事。",
+   "effect": "讲台后张嘴的动物和课桌前仰头眯眼的橘猫，把“老师讲得起劲、我已经犯困”演成课堂小剧场。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "动物抠图演活讲课与打盹姿态，头顶“老师/我”字标瞬间确立人物关系。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "铺满画布的教室照片，上方是绿色黑板，中右是白色讲台，前景可见木面课桌。",
+     "position": "正面中远景，横向黑板占画面上部，讲台居中偏右，课桌分布在下方。",
+     "at": "",
+     "from": 50.4,
+     "to": 54.2,
+     "role": "用讲台和课桌的位置建立老师授课、学生听讲的空间关系。",
+     "motion": {
+      "edgeMotion": 0.12,
+      "edgeChanged": 0.0027,
+      "solidShare": 0.048
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "动物抠图",
+     "content": "一只仰头眯眼的橘猫，身体立在课桌边。",
+     "position": "左侧前景，位于“我”字下方，猫的上身和头部清楚可见。",
+     "box": {
+      "x": 190,
+      "y": 365,
+      "w": 170,
+      "h": 505
+     },
+     "at": "",
+     "from": 50.4,
+     "to": 54.2,
+     "role": "用橘猫眯眼仰头的姿态演出学生犯困。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o2",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "动物抠图",
+     "content": "一个白脸张嘴、裹着绿色布料的动物形象，身体下部被讲台遮住。",
+     "position": "中右侧讲台后，位于“老师”字下方，露出头和上身。",
+     "box": {
+      "x": 480,
+      "y": 125,
+      "w": 175,
+      "h": 350
+     },
+     "at": "",
+     "from": 50.4,
+     "to": 54.2,
+     "role": "用张嘴的表情演出老师仍在讲课。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "老师",
+     "position": "位置区上中",
+     "box": {
+      "x": 545,
+      "y": 44,
+      "w": 90,
+      "h": 81
+     },
+     "at": "老师讲你",
+     "from": 50.5,
+     "to": 54.2,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "把讲台后的动物标成老师，明确这一侧正在授课。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "我",
+     "position": "位置区中左",
+     "box": {
+      "x": 243,
+      "y": 288,
+      "w": 52,
+      "h": 93
+     },
+     "at": "老师讲你",
+     "from": 50.5,
+     "to": 54.2,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "把课桌前的橘猫标成口播中的“我”，让观众对上打盹学生的视角。"
+    }
+   ]
+  },
+  "s022": {
+   "shotId": "s022",
+   "paragraph": "p02",
+   "start": 54.2,
+   "end": 56.2,
+   "asr": "老师讲到重点内容时，左耳进",
+   "effect": "棕猫贴着黑猫的耳朵，白色公式随即涌进黑底，黑猫呆望的神情让“听不进去”变得可见。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "黑猫呆滞神态叠加满屏乱飞公式，无需说明即直观传达“完全听不懂”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "纯色底",
+     "layer": "底",
+     "genre": "纯色底",
+     "content": "全画布为黑色。",
+     "position": "纯黑铺满画布，中央和四周留出叠放空间。",
+     "at": "",
+     "from": 54.2,
+     "to": 56.2,
+     "role": "用黑底衬出中央猫脸和随后出现的白色公式。",
+     "color": "#000000",
+     "motion": {
+      "edgeMotion": 0.022,
+      "edgeChanged": 0.0005,
+      "solidShare": 0.874
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "黑底居中梗图贴片",
+     "content": "左侧黑猫朝前呆望，右侧棕猫侧头贴近黑猫耳边。",
+     "position": "画面中央偏上，两只猫并排，只露出头部和上身。",
+     "box": {
+      "x": 370,
+      "y": 180,
+      "w": 285,
+      "h": 500
+     },
+     "at": "",
+     "from": 54.2,
+     "to": 56.2,
+     "role": "用一只猫凑近、一只猫呆望的姿态，演出讲和听之间的落差。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o2",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "数学公式动效",
+     "content": "白色公式、根号和几何图形在黑底各处移动，部分掠过猫脸。",
+     "position": "效果铺及全屏，中央猫脸四周和画面边缘均可见符号。",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 1000
+     },
+     "at": "",
+     "from": 55.7,
+     "to": 56.2,
+     "role": "在口播说到“左耳进”时，让抽象的课堂重点变成眼前掠过的符号。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s023": {
+   "shotId": "s023",
+   "paragraph": "p02",
+   "start": 56.2,
+   "end": 57.4,
+   "asr": "右耳出思绪跑到",
+   "effect": "白色算式不断从猫脸前掠过，黑猫始终呆望，把“右耳出”演成信息从眼前溜走的样子。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "满屏乱飞公式与呆滞猫脸继续直观输出“大脑彻底掉线”状态。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "延续黑底中央的双猫画面，棕猫贴近黑猫耳边，黑猫朝前呆望。",
+     "position": "双猫头部和上身居中偏上，主体集中在画面中央，四周留黑。",
+     "at": "",
+     "from": 56.2,
+     "to": 57.4,
+     "role": "延续前镜的听讲状态，让猫脸成为公式移过时的视觉参照。",
+     "motion": {
+      "edgeMotion": 7.399,
+      "edgeChanged": 0.125,
+      "solidShare": 0.811
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "数学公式动效",
+     "content": "白色算式、根号和几何图形持续移动，部分经过中央猫脸，部分掠向边缘。",
+     "position": "全屏分布，大小不一的符号散布在中央和四周。",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 1000
+     },
+     "at": "",
+     "from": 56.2,
+     "to": 57.4,
+     "role": "用持续掠过的符号表现知识进了耳朵却没有留下。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s024": {
+   "shotId": "s024",
+   "paragraph": "p02",
+   "start": 57.4,
+   "end": 58.2,
+   "asr": "九霄云外，",
+   "effect": "双猫仍留在中央，白色符号继续往四周飘散，把“思绪跑到九霄云外”做成可见的动势。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "公式飘散出画的动态直接呼应“跑到九霄云外”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑底中央仍是贴在一起的黑猫和棕猫，黑猫保持呆望的神情。",
+     "position": "双猫上半身居中偏上，黑色留白环绕在主体四周。",
+     "at": "",
+     "from": 57.4,
+     "to": 58.2,
+     "role": "用呆望的猫脸托住上一镜延续下来的走神状态。",
+     "motion": {
+      "edgeMotion": 8.802,
+      "edgeChanged": 0.1443,
+      "solidShare": 0.804
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "数学公式动效",
+     "content": "白色数学公式和几何线条继续掠过猫脸与外围，多个符号移至画面边缘。",
+     "position": "全屏分布，左右及上下边缘都可见白色符号。",
+     "box": {
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 1000
+     },
+     "at": "",
+     "from": 57.4,
+     "to": 58.2,
+     "role": "借符号向画面外围飘散，给“九霄云外”一个可见的方向。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s025": {
+   "shotId": "s025",
+   "paragraph": "p02",
+   "start": 58.2,
+   "end": 61.8,
+   "asr": "这种状态你还想逆袭考高分洗洗睡吧，知道为什么吗？",
+   "effect": "扁脸的敷衍笑容接上白猫张嘴指人的表情，让“洗洗睡吧”的调侃一下子变得更直接。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "两张嘲讽表情给足泼冷水情绪，字幕落定结论并发起下段提问。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "同一画面段前半可见锅盖头扁脸的微笑大头，后半可见张大嘴的浅色猫与伸向镜头的黄色手势。59.83 秒仍是大头，60.08 秒已是猫。",
+     "position": "前后素材均为居中偏上的小幅方图，主体为脸部近景，黄色手势位于后半图的左下方，四周留黑。",
+     "at": "",
+     "from": 58.2,
+     "to": 61.8,
+     "role": "用两种连续可见的嘲弄表情承接对高分的反问，并加重“洗洗睡吧”的语气。",
+     "motion": {
+      "edgeMotion": 0.001,
+      "edgeChanged": 0,
+      "solidShare": 0.838
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s026": {
+   "shotId": "s026",
+   "paragraph": "p03",
+   "start": 61.8,
+   "end": 63.4,
+   "asr": "因为人脑的短时记忆只",
+   "effect": "观众先看到铺满画面的教材原文，听到的短时记忆概念有了可对照的出处。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "纸质教材原字本身就是硬核权威凭证，右上注脚只负责补充来源背书。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "俯拍印有短时记忆相关段落的纸质教材，画面缓慢推近正文。",
+     "position": "书页特写铺满全屏，印刷段落由左至右展开，右侧留有较多浅色空白。",
+     "at": "",
+     "from": 61.8,
+     "to": 63.4,
+     "role": "用教材印刷原文为短时记忆的说法提供出处。",
+     "motion": {
+      "edgeMotion": 0.002,
+      "edgeChanged": 0,
+      "solidShare": 0.727
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "up的大学专业知识",
+     "position": "位置区上右",
+     "box": {
+      "x": 660,
+      "y": 165,
+      "w": 294,
+      "h": 86
+     },
+     "at": "因为人脑",
+     "from": 61.9,
+     "to": 63.4,
+     "entrance": "跟画面一起切进来",
+     "识别核对": {
+      "口播对不上": true,
+      "看截图": "画面上就是这几个字"
+     },
+     "sound": false,
+     "source": "code",
+     "role": "右上角的黄色注脚把教材内容与 UP 主的大学专业背景联系起来。"
+    }
+   ]
+  },
+  "s027": {
+   "shotId": "s027",
+   "paragraph": "p03",
+   "start": 63.4,
+   "end": 64.4,
+   "asr": "有五到九个组块，",
+   "effect": "观众顺着红圈在教材原文里找到口播说的「5～9 个组块」。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "教材原文加粗红圈直接呈现核心证据，右上注脚继续做背景背书。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "延续推近后的教材书页，正文印有短时记忆容量和组块数量。",
+     "position": "书页充满画面，文字密集排列，组块数量位于画面中上部偏右。",
+     "at": "",
+     "from": 63.4,
+     "to": 64.4,
+     "role": "把口播中的组块数量落到可直接对照的教材原文上。",
+     "motion": {
+      "edgeMotion": 0.002,
+      "edgeChanged": 0,
+      "solidShare": 0.766
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "up的大学专业知识",
+     "position": "位置区上右",
+     "box": {
+      "x": 660,
+      "y": 165,
+      "w": 294,
+      "h": 86
+     },
+     "at": "有五到九",
+     "from": 63.4,
+     "to": 64.4,
+     "entrance": "跟画面一起切进来",
+     "carried": true,
+     "识别核对": {
+      "口播对不上": true,
+      "看截图": "画面上就是这几个字"
+     },
+     "sound": false,
+     "source": "code",
+     "role": "延续右上角的专业背景注脚，让观众把圈出的数字和前一镜的教材出处连起来。"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "红色手绘高亮圆圈",
+     "position": "按框",
+     "box": {
+      "x": 540,
+      "y": 270,
+      "w": 265,
+      "h": 165
+     },
+     "at": "有五到九",
+     "from": 63.4,
+     "to": 64.4,
+     "sound": false,
+     "source": "code",
+     "role": "红圈把视线拉到「5～9 个组块」，让观众从密集正文里快速找到口播对应的数字。"
+    }
+   ]
+  },
+  "s028": {
+   "shotId": "s028",
+   "paragraph": "p03",
+   "start": 64.4,
+   "end": 73.8,
+   "asr": "不做特殊处理。一天下来，脑子里只能记住几十个字，这就是为啥考场上看题都熟悉，一做就不会的原因。现在老子来教你真正的开挂方法，对同龄",
+   "effect": "居中贴片接力演出啃书、记岔和做题卡壳的窘态，再用笑脸和持麦人物预告接下来的方法。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "连续五图精准外化失忆窘态与泄密预告，字幕串起完整因果推导。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "纯色底",
+     "content": "截图采样所见为纯黑画布，首个采样点在 64.69 秒，镜头起点画面未采到。",
+     "position": "黑色铺满全屏，居中贴片四周留有宽黑边，下方留出字幕位置。",
+     "at": "",
+     "from": 64.4,
+     "to": 73.8,
+     "role": "给连续更替的贴片提供统一底色，让视线始终停在画面中央。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.791
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "黑底居中梗图贴片",
+     "content": "白底插画里，一只黄色卡通狗趴在摊开的书页上，嘴贴着纸面。",
+     "position": "近方形小图居中偏上，四周留出黑边。",
+     "box": {
+      "x": 350,
+      "y": 170,
+      "w": 295,
+      "h": 520
+     },
+     "at": "",
+     "from": 64.5,
+     "to": 65.4,
+     "role": "用狗趴在书上啃纸的滑稽形象，把埋头啃书的状态演出来。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o2",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "影视电竞与热点视频切片",
+     "content": "偏绿的节目画面里有数名人物，画面上覆盖多行小字。",
+     "position": "小幅近方形贴片居中偏上，人物集中在画幅中部。",
+     "box": {
+      "x": 325,
+      "y": 155,
+      "w": 350,
+      "h": 530
+     },
+     "at": "",
+     "from": 65.4,
+     "to": 67.8,
+     "role": "用带弹幕的喜剧画面给「一天只记住几十个字」加上记岔的笑点。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o3",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "黑底居中梗图贴片",
+     "content": "白底黑线漫画里，一个人一手托住额头，低头看桌上的卷面。",
+     "position": "方形白底图居中偏上，头部和撑额的手落在图内中上部。",
+     "box": {
+      "x": 330,
+      "y": 165,
+      "w": 335,
+      "h": 530
+     },
+     "at": "",
+     "from": 67.8,
+     "to": 70.9,
+     "role": "用托额盯卷的姿势让观众代入看着题熟悉、动笔却卡住的处境。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o4",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "黑底居中梗图贴片",
+     "content": "一个人躺着咧嘴笑，身后可见浅色带花纹的靠面。",
+     "position": "近方形画面居中偏上，脸在贴片中下部。",
+     "box": {
+      "x": 345,
+      "y": 145,
+      "w": 305,
+      "h": 540
+     },
+     "at": "",
+     "from": 70.9,
+     "to": 73.3,
+     "role": "用咧嘴笑的反应把卡壳的挫败感转成即将揭晓方法的期待。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o5",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "影视电竞与热点视频切片",
+     "content": "戴黑框眼镜的人在暗色舞台上把话筒举到嘴边，身后可见亮色灯带。",
+     "position": "横版中近景居中偏上，人物位于贴片中部，四周留黑。",
+     "box": {
+      "x": 240,
+      "y": 145,
+      "w": 520,
+      "h": 555
+     },
+     "at": "",
+     "from": 73.3,
+     "to": 73.8,
+     "role": "在口播转到「对同龄人」时切入持麦发言的画面，为后续放话起势。",
+     "sound": true,
+     "source": "model",
+     "sfx": "sfx.user-be523823de9ec925.v1"
+    }
+   ]
+  },
+  "s029": {
+   "shotId": "s029",
+   "paragraph": "p03",
+   "start": 73.8,
+   "end": 74.6,
+   "asr": "人脑科学",
+   "effect": "舞台人物带着笑意对麦开口，把「脑科学」说出了放话的气势。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "电竞放话镜头给出高燃挑衅气势，字幕赋予定调关键词“脑科学”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "纯色底",
+     "content": "全屏纯黑画布。",
+     "position": "黑底四面围住中央横版窗口，窗口下方留出一条字幕区。",
+     "at": "",
+     "from": 73.8,
+     "to": 74.6,
+     "role": "隔开舞台素材与字幕，把注意力集中在人物表情和话筒上。",
+     "motion": {
+      "edgeMotion": 0.393,
+      "edgeChanged": 0.0055,
+      "solidShare": 0.694
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "影视电竞与热点视频切片",
+     "content": "舞台上戴黑框眼镜的人举麦说话，嘴角带笑，头部随发言转动。",
+     "position": "居中偏上的横版中近景，人物头肩在窗口中部，暗色背景里可见竖向灯带。",
+     "box": {
+      "x": 240,
+      "y": 140,
+      "w": 520,
+      "h": 560
+     },
+     "at": "",
+     "from": 73.8,
+     "to": 74.6,
+     "role": "借舞台发言的表情和举麦动作给口播起势。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s030": {
+   "shotId": "s030",
+   "paragraph": "p03",
+   "start": 74.6,
+   "end": 75,
+   "asr": "级别的",
+   "effect": "人物从偏低的位置抬头对麦张嘴，几帧之间的动作变化让接续的短语显得更有冲劲。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "激昂喊话动作放大狠话气场，字幕补齐完整定调句。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "纯色底",
+     "content": "全屏纯黑画布。",
+     "position": "黑底包围中央横版窗口，窗口与下方字幕间留有黑色间隔。",
+     "at": "",
+     "from": 74.6,
+     "to": 75,
+     "role": "保持人物的观看位置，让抬头和开口的动作更显眼。",
+     "motion": {
+      "edgeMotion": 0.372,
+      "edgeChanged": 0.0038,
+      "solidShare": 0.687
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "影视电竞与热点视频切片",
+     "content": "戴黑框眼镜的人举着话筒，从头部偏低、偏向一侧转为抬头正对前方开口。",
+     "position": "横版中近景居中偏上，人物从窗口中下部回到中部，粉色灯带位于背景左侧。",
+     "box": {
+      "x": 240,
+      "y": 140,
+      "w": 520,
+      "h": 560
+     },
+     "at": "",
+     "from": 74.6,
+     "to": 75,
+     "role": "用短促的抬头和张嘴动作给放话加重语气。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s031": {
+   "shotId": "s031",
+   "paragraph": "p03",
+   "start": 75,
+   "end": 75.6,
+   "asr": "降维打击。",
+   "effect": "持麦人物带笑继续发言，让「降维打击」以舞台放话的语气收尾。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "放狠话名场面提供降维碾压的气势，字幕给出点题金句。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "纯色底",
+     "content": "全屏纯黑画布。",
+     "position": "黑底环绕居中偏上的横版窗口，下方留有字幕位置。",
+     "at": "",
+     "from": 75,
+     "to": 75.6,
+     "role": "把收尾的视线留在人物表情和下方字幕上。",
+     "motion": {
+      "edgeMotion": 0.157,
+      "edgeChanged": 0.0025,
+      "solidShare": 0.738
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "影视电竞与热点视频切片",
+     "content": "戴黑框眼镜的人带笑对着话筒发言，头略向后仰，身后是暗色舞台和竖向灯带。",
+     "position": "横版中近景居中偏上，人物头肩在窗口中部，话筒靠近嘴边。",
+     "box": {
+      "x": 240,
+      "y": 140,
+      "w": 520,
+      "h": 560
+     },
+     "at": "",
+     "from": 75,
+     "to": 75.6,
+     "role": "用带笑的持麦发言把最后一句落成一句舞台狠话。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s032": {
+   "shotId": "s032",
+   "paragraph": "p04",
+   "start": 75.6,
+   "end": 82.8,
+   "asr": "先告诉你个心照不宣的秘密，这个时间段大把名校的学长学姐都在外面大机构实习，当助教你与其费那个功夫琢",
+   "effect": "画面从竖指示意转到电脑办公，再落到“静不下来”，让观众先产生好奇，再感到备考时的坐立不安。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "三张梗图演活泄密、办公和浮躁心境，字幕讲明名校助教信息差。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "中央小图依次显示竖起黄色食指的白色卡通角色、坐在椅子前用笔记本电脑的黑白卡通角色，以及写有“静不下来”的手写字梗图。",
+     "position": "三张图依次占据画面中央偏上，均为近方形小图，四周大片留黑，下方留出字幕区。",
+     "at": "",
+     "from": 75.6,
+     "to": 82.8,
+     "role": "用竖指、办公和手写字三个形象，分别接住透露秘密、机构实习和备考焦虑。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.819
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s033": {
+   "shotId": "s033",
+   "paragraph": "p04",
+   "start": 82.8,
+   "end": 83.8,
+   "asr": "磨，下次考试怎",
+   "effect": "密密麻麻的小字与伸进画面的剪刀，把口播里的小抄变成一眼能辨认的实物。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "剪缩印小抄的实拍特写一眼就能看出是在做作弊小抄。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "一只手捏着印满细字的纸条，剪刀从画面下方伸入，刀口贴近纸条。",
+     "position": "竖幅居中，两侧留黑，手、纸条和剪刀占据竖幅中央的特写。",
+     "at": "",
+     "from": 82.8,
+     "to": 83.8,
+     "role": "以纸条和剪刀交代口播里正在准备的小抄。",
+     "motion": {
+      "edgeMotion": 4.191,
+      "edgeChanged": 0.0955,
+      "solidShare": 0.04
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s034": {
+   "shotId": "s034",
+   "paragraph": "p04",
+   "start": 83.8,
+   "end": 84.6,
+   "asr": "么带小抄作",
+   "effect": "镜头紧贴双手和深色衣物，让观众看清纸条正被收进衣服里的动作。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "藏匿小纸条的实拍动作直观演活“带小抄”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "双手捏着一截印有小字的纸条，往深色衣物的开口处收。",
+     "position": "竖幅居中，两侧留黑，双手和衣物开口集中在竖幅中部。",
+     "at": "",
+     "from": 83.8,
+     "to": 84.6,
+     "role": "接续上一镜的纸条特写，把口播中的“带小抄”落到具体动作上。",
+     "motion": {
+      "edgeMotion": 3.366,
+      "edgeChanged": 0.076,
+      "solidShare": 0.541
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s035": {
+   "shotId": "s035",
+   "paragraph": "p04",
+   "start": 84.6,
+   "end": 85,
+   "asr": "弊，",
+   "effect": "衣物旁的收纸动作收尾，末帧露出的粉兔图带出下一句找人指点的建议。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "动作收梢自然完成作弊画面表达。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "双手在深色衣物旁继续收拢纸条，末个采样帧出现一只手指向粉兔的梗图。",
+     "position": "实拍竖幅居中，手和纸条处于近景，两侧留黑，末帧粉兔小图位于黑底中央偏上。",
+     "at": "",
+     "from": 84.6,
+     "to": 85,
+     "role": "收住藏纸动作，并在镜尾接到下一段的指点画面。",
+     "motion": {
+      "edgeMotion": 5.875,
+      "edgeChanged": 0.1226,
+      "solidShare": 0.533
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s036": {
+   "shotId": "s036",
+   "paragraph": "p04",
+   "start": 85,
+   "end": 88.8,
+   "asr": "不如正儿八经，找个过来人带一下你。因为他刚经历过你的角色，",
+   "effect": "一只手指向粉兔，随后是被缠住的红衣卡通角色，让“有人带”和“经历过同样处境”各有一个形象。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "两张梗图形象化“手把手带”与“同款煎熬”，字幕讲清核心逻辑。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "先是一只手握住粉兔、另一只手伸指指向它的插画，随后是身上缠着半透明条带的红衣卡通角色。",
+     "position": "两张近方形小图依次居中偏上，主体都在各自图块中部，四周留黑。",
+     "at": "",
+     "from": 85,
+     "to": 88.8,
+     "role": "先把“带一下你”画成当面指点，再用受困角色表现走过同样难关的处境。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.82
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s037": {
+   "shotId": "s037",
+   "paragraph": "p04",
+   "start": 88.8,
+   "end": 92.6,
+   "asr": "底台上的老师更清楚你的问题在哪。我当时就是个理科傻狗，",
+   "effect": "戴学士帽的思考脸接上瞪圆眼睛的懵脸，让学姐看得明白和讲述者当年摸不着头脑的反差一眼可见。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "一智一傻两表情对应助教洞察与主播昔日蠢萌，字幕衔接亲历故事。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "先是戴黑色学士帽、红框菱形眼镜的白色卡通脸，随后是睁大双眼、手靠近嘴边的粉发动漫角色特写。",
+     "position": "两张近方形小图依次居中偏上，人物脸部占据图块中心，四周留黑。",
+     "at": "",
+     "from": 88.8,
+     "to": 92.6,
+     "role": "用两种表情区分能看出问题的过来人和当年被理科难住的讲述者。",
+     "motion": {
+      "edgeMotion": 0.001,
+      "edgeChanged": 0,
+      "solidShare": 0.828
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s038": {
+   "shotId": "s038",
+   "paragraph": "p04",
+   "start": 92.6,
+   "end": 94.8,
+   "asr": "数学四五十分，连真题都看不懂，",
+   "effect": "观众先看到数学 53/150 的低分，再从右上的猫鼠追打感到真题带来的压迫感。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "53分截图与被真题暴打动图已完整直观地讲清数学垫底惨状。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "数字凭证截图与资料卡片",
+     "content": "黑底中央放着一条白色成绩卡，左侧写“数学”，右侧显示“53/150”。",
+     "position": "横向白卡居中，科目和分数分列卡内左右，四周留黑。",
+     "at": "",
+     "from": 92.6,
+     "to": 94.8,
+     "role": "把口播里的低分落到一个可直接读出的成绩上。",
+     "motion": {
+      "edgeMotion": 0.018,
+      "edgeChanged": 0,
+      "solidShare": 0.767
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "猫鼠追打“数学真题追我”动图贴纸",
+     "position": "按框",
+     "box": {
+      "x": 675,
+      "y": 55,
+      "w": 205,
+      "h": 350
+     },
+     "at": "狗，数学",
+     "from": 92.6,
+     "to": 94.8,
+     "sound": false,
+     "source": "code",
+     "role": "用猫鼠追打把“连真题都看不懂”画成被真题追着打，给低分截图补上当事人的感受。"
+    }
+   ]
+  },
+  "s039": {
+   "shotId": "s039",
+   "paragraph": "p04",
+   "start": 94.8,
+   "end": 96.2,
+   "asr": "课上一点听不进去，",
+   "effect": "黑发角色瞪大的双眼把听不懂课的茫然变成一个立刻可辨的表情。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "崩溃瞪眼神态加原台词直接说透“听天书”的痛苦。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "影视电竞与热点视频切片",
+     "content": "黑发动漫角色正面瞪眼，原片字幕贴在图块下沿，末个采样帧出现坐在书桌前拿手机的人。",
+     "position": "动漫横幅居中，人物脸部特写占据图块中央，外围留黑，末帧的书桌实拍铺满画幅。",
+     "at": "",
+     "from": 94.8,
+     "to": 96.2,
+     "role": "用动漫角色的茫然表情代演听课时的困惑，并在镜尾接到求助场景。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.757
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s040": {
+   "shotId": "s040",
+   "paragraph": "p04",
+   "start": 96.2,
+   "end": 100.8,
+   "asr": "然后就找到一个上海交大实习的学姐，帮我做了一份各科的知识盲区诊断，这",
+   "effect": "摊开的书本和手持的手机把知识盲区诊断放进一个具体的书桌求助场景。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "写实语音求助画面给出真实发生感，字幕点明对方是交大学姐及诊断服务。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "穿深色波点上衣的人坐在桌边，手持手机，面前摊着书和纸张，末个采样帧出现红衣人物双手点赞的小图。",
+     "position": "实拍铺满画幅，略俯视，人物在中上部偏左，浅色桌面和书页占据下半部及右侧，末帧点赞图居于黑底中央。",
+     "at": "",
+     "from": 96.2,
+     "to": 100.8,
+     "role": "用手机和摊开的书本把找学姐做诊断的叙述落到一个可见的学习场景。",
+     "motion": {
+      "edgeMotion": 0.993,
+      "edgeChanged": 0.0135,
+      "solidShare": 0.118
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "大哭白猫挡脸贴纸",
+     "position": "按框",
+     "box": {
+      "x": 355,
+      "y": 0,
+      "w": 205,
+      "h": 350
+     },
+     "at": "然后就找",
+     "from": 96.2,
+     "to": 100.7,
+     "sound": false,
+     "source": "code",
+     "role": "用张嘴哭泣的白猫盖住实拍人物的脸，同时延续前段的搞笑表情风格。"
+    }
+   ]
+  },
+  "s041": {
+   "shotId": "s041",
+   "paragraph": "p04",
+   "start": 100.8,
+   "end": 107.2,
+   "asr": "简直就是一份藏宝图。把我学科弱点圈的，明明白白哪里缺公式，补公式，哪块少定理肯定理，",
+   "effect": "双手点赞先表达认可，随后铺满画面的报告把问题诊断、提分建议和分数目标摆到观众眼前。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "滚屏展示的翔实诊断报告本身就是最硬核的说服物证。",
+   "cuts": [
+    {
+     "second": 102.63,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "红黑上衣的人面向镜头，双手竖起大拇指。",
+     "position": "人物以半身近景置于中央偏上的小图内，四周留黑，下方是字幕。",
+     "at": "",
+     "from": 100.8,
+     "to": 102.63,
+     "role": "用双手点赞接住把诊断报告称为“藏宝图”的赞叹。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.833
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "简笔爱心小人动图贴纸",
+     "position": "按框",
+     "box": {
+      "x": 765,
+      "y": 635,
+      "w": 155,
+      "h": 255
+     },
+     "at": "图。把我",
+     "from": 102.6,
+     "to": 107.2,
+     "sound": false,
+     "source": "code",
+     "role": "用右下简笔爱心小人给密集的报告滚屏加一个轻松的视觉点。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "数字凭证截图与资料卡片",
+     "content": "白底学情诊断报告向上滚动，依次露出“问题诊断”“提分建议”和“化学学科提分目标”，红橙条上可见 55 分、77 分和 22 分。",
+     "position": "报告铺满横向画幅，黑字段落主要靠左排列，红橙色目标条横向展开。",
+     "at": "",
+     "from": 102.63,
+     "to": 107.2,
+     "role": "把“弱点圈得明明白白”落实到可见的问题条目、建议和量化目标。",
+     "motion": {
+      "edgeMotion": 20.533,
+      "edgeChanged": 0.2879,
+      "solidShare": 0.724
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s042": {
+   "shotId": "s042",
+   "paragraph": "p04",
+   "start": 107.2,
+   "end": 108.6,
+   "asr": "这他妈才叫精准提分，",
+   "effect": "醒目的绿色大对勾和张嘴的人物把“精准提分”推成一次夸张的肯定。",
+   "device": "夸张",
+   "weight": "visual",
+   "weightReason": "巨大绿对勾与激情嘶吼一眼传递“太对了/强力肯定”的冲击力。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "影视电竞与热点视频切片",
+     "content": "小图里的人张着嘴，身旁竖着一块绿色圆形对勾牌，末个采样帧出现托下巴的猫图。",
+     "position": "小图位于黑底中央偏上，人物偏左、绿勾牌偏右，末帧猫图沿用居中小图构图。",
+     "at": "",
+     "from": 107.2,
+     "to": 108.6,
+     "role": "用大对勾和夸张表情给前一镜展示的诊断报告盖一个肯定的印记。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.814
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s043": {
+   "shotId": "s043",
+   "paragraph": "p04",
+   "start": 108.6,
+   "end": 111,
+   "asr": "将你有限的脑精力做到最大化，聚焦比",
+   "effect": "托下巴的猫让“把脑力用在重点上”带上一副正在认真思考的表情。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "睿智托腮猫给出“动脑子思考”的意象，字幕讲清精力聚焦原理。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "白底小图内是一只下巴旁露出托腮手势的猫，末个采样帧出现伏在桌前翻书的男子。",
+     "position": "猫脸和下巴处的手势以近景占据中央偏上的方形图块，四周留黑，末帧读书画面是居中的横幅。",
+     "at": "",
+     "from": 108.6,
+     "to": 111,
+     "role": "用托腮沉思表现集中脑力，并在镜尾引出翻书画面。",
+     "motion": {
+      "edgeMotion": 0.001,
+      "edgeChanged": 0,
+      "solidShare": 0.84
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s044": {
+   "shotId": "s044",
+   "paragraph": "p04",
+   "start": 111,
+   "end": 112.4,
+   "asr": "无脑看书高效十倍。",
+   "effect": "桌前男子埋头翻书的动作带出“无脑看书”的笑点，接住上一镜关于集中精力的比较。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "光速盲翻书演活“无脑看书”的荒唐，字幕给出“高效10倍”结论。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "影视电竞与热点视频切片",
+     "content": "一名男子坐在办公桌后低头翻书，桌后可见椅背和摆件，末个采样帧出现企鹅梗图。",
+     "position": "横幅居中，男子处于中部偏右，桌沿横过图块下部，外围留黑，末帧企鹅小图居中。",
+     "at": "",
+     "from": 111,
+     "to": 112.4,
+     "role": "用埋头翻页的肢体动作把“无脑看书”演成可以看见的笑点。",
+     "motion": {
+      "edgeMotion": 1.094,
+      "edgeChanged": 0.0266,
+      "solidShare": 0.604
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s045": {
+   "shotId": "s045",
+   "paragraph": "p05",
+   "start": 112.4,
+   "end": 115,
+   "asr": "其次我告诉你，如果你现在全科拉胯",
+   "effect": "墨镜企鹅掀开空餐盘，观众一下就看懂了「全科拉胯」时脑子空空的感觉。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "企鹅掀空盘演活脑子空空，字幕点名全科拉胯。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "白底图里，戴墨镜的企鹅掀开餐盘盖，露出空盘，图下缘自带红底白字「展示空荡大脑」。",
+     "position": "企鹅小图居中偏上，接近全身，两侧和下方保留大片黑色留白。",
+     "at": "",
+     "from": 112.4,
+     "to": 115,
+     "role": "用空餐盘把「脑子里没东西」变成一个看得见的动作。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.833
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s046": {
+   "shotId": "s046",
+   "paragraph": "p05",
+   "start": 115,
+   "end": 116,
+   "asr": "紧着数学去学，",
+   "effect": "白熊捧着摊开的数学教材，把「紧着数学去学」变成了一个具体动作。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "小熊捧读真实数学课本直观传递“专攻数学”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "圆脸白熊捧着一本摊开的蓝白色数学教材，熊脸和书封都朝向观众。",
+     "position": "竖幅小图居中偏上，框内是白熊和书的近景，四周留黑。",
+     "at": "",
+     "from": 115,
+     "to": 116,
+     "role": "让数学教材成为画面焦点，对应先集中学数学的建议。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.784
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s047": {
+   "shotId": "s047",
+   "paragraph": "p05",
+   "start": 116,
+   "end": 118,
+   "asr": "别搞鸡毛学科平均分配了，越",
+   "effect": "一排课本同时向躺平的灰猫连线，把每科都要兼顾的压力演成了荒诞的画面。",
+   "device": "夸张",
+   "weight": "visual",
+   "weightReason": "六科插管灌脑漫画直观演活全科平均用力的痛苦徒劳。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "漫画上方横排多本教材，细线从课本伸到下方躺在枕头上的灰猫头边，灰猫眯着眼。",
+     "position": "小幅漫画居中偏上，教材占图内上半部，灰猫占下半部，图外大面积留黑。",
+     "at": "",
+     "from": 116,
+     "to": 118,
+     "role": "把平均分配学习精力画成多科同时往一颗脑袋里灌。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.763
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s048": {
+   "shotId": "s048",
+   "paragraph": "p05",
+   "start": 118,
+   "end": 120.4,
+   "asr": "早完成，单科爆破，越不会被带节奏。",
+   "effect": "戴眼镜的白熊盯着绿本反复下笔，让观众看到专攻一科时专注做题的状态。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "白熊专注速记给足踏实执行态，字幕点明核心策略“单科爆破”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "纯色底",
+     "layer": "底",
+     "genre": "纯色底",
+     "content": "全幅纯黑底板。",
+     "position": "黑色铺满画布。",
+     "at": "",
+     "from": 118,
+     "to": 120.4,
+     "role": "留出干净的空间，突出白熊的写字动作。",
+     "color": "#000000",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.934
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "黑底居中梗图贴片",
+     "content": "戴圆框眼镜的简笔白熊捧着绿色小本，握笔的手反复变换位置。",
+     "position": "白熊小幅居中，头和绿本上下相接，四周留黑。",
+     "box": {
+      "x": 410,
+      "y": 295,
+      "w": 175,
+      "h": 380
+     },
+     "at": "",
+     "from": 118,
+     "to": 120.4,
+     "role": "用连续下笔的动作表现集中精力学习。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s049": {
+   "shotId": "s049",
+   "paragraph": "p05",
+   "start": 120.4,
+   "end": 121.4,
+   "asr": "知道为啥吗？",
+   "effect": "男子轻皱眉、眼神略有变化，像在当面问观众「知道为啥吗」。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "皱眉疑惑表情给出提问语气，字幕说出设问词。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "一名短发男子的脸部近景，眉头略收，后几帧嘴角微微上扬。",
+     "position": "竖幅人脸小图居中偏上，脸占小图大部分，四周留黑。",
+     "at": "",
+     "from": 120.4,
+     "to": 121.4,
+     "role": "用人脸的神情托住设问，让观众等着听下一句解释。",
+     "motion": {
+      "edgeMotion": 0.004,
+      "edgeChanged": 0,
+      "solidShare": 0.855
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s050": {
+   "shotId": "s050",
+   "paragraph": "p05",
+   "start": 121.4,
+   "end": 124,
+   "asr": "因为你按我上面说的定点，聚焦的方法去啃",
+   "effect": "猫板着脸对镜头一张一合地动嘴，让讲学习方法的口气带上反差笑感。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "折耳猫严肃讲话神态承托说理语气，字幕引出对比前提。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "灰白折耳猫从略高的拍摄角度望向镜头，眼神显得严肃，嘴巴在采样帧中有开合。",
+     "position": "竖幅小图居中偏上，猫脸占据图内主体，外侧留黑。",
+     "at": "",
+     "from": 121.4,
+     "to": 124,
+     "role": "让猫板着脸动嘴的样子像在认真讲解，承接口播对定点、聚焦方法的复述。",
+     "motion": {
+      "edgeMotion": 0.018,
+      "edgeChanged": 0,
+      "solidShare": 0.782
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s051": {
+   "shotId": "s051",
+   "paragraph": "p05",
+   "start": 124,
+   "end": 127.2,
+   "asr": "数学三十个小时就能从七十五干到一百一十五，",
+   "effect": "两张数学分数条上下对齐，观众能直接从画面读出 75 到 115 相差 40 分。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "上下两条成绩卡直观量化+40分暴涨幅度。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "数字凭证截图与资料卡片",
+     "content": "黑底上先显示一条白色成绩卡，左端写「数学」，右端写「75 /150」。",
+     "position": "横向成绩条放在画面左上偏内，下方为第二条留出空间，右侧保有大片黑色留白。",
+     "at": "",
+     "from": 124,
+     "to": 127.2,
+     "role": "把 75 分放在固定位置，作为读后续分数时的起点。",
+     "motion": {
+      "edgeMotion": 0.142,
+      "edgeChanged": 0.0035,
+      "solidShare": 0.705
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "红衣主播激昂呐喊小窗动图",
+     "position": "按框",
+     "box": {
+      "x": 745,
+      "y": 45,
+      "w": 165,
+      "h": 270
+     },
+     "at": "数学三十",
+     "from": 124,
+     "to": 127.2,
+     "sound": false,
+     "source": "code",
+     "role": "红衣主播的激动反应给分数跳升加重语气，视线仍能先读到左侧成绩条。"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "数字凭证截图与资料卡片",
+     "content": "第二条白色成绩卡，左端写「数学」，右端写「115 /150」。",
+     "position": "贴在第一条成绩卡正下方，两条左缘对齐，中间留一道黑缝。",
+     "box": {
+      "x": 132,
+      "y": 425,
+      "w": 532,
+      "h": 210
+     },
+     "at": "",
+     "from": 125.38,
+     "to": 127.2,
+     "role": "保留起始成绩的同时亮出 115 分，让 40 分差值可以直接对读。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s052": {
+   "shotId": "s052",
+   "paragraph": "p05",
+   "start": 127.2,
+   "end": 129.2,
+   "asr": "但语文三十个小时撑死涨十分，",
+   "effect": "语文沿用上一镜的成绩条排法，98 到 109 的差距和刚才数学的 40 分形成反差。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "与上镜完全对称的成绩条对照一眼看出涨幅寒酸。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "数字凭证截图与资料卡片",
+     "content": "黑底上方偏左显示一条白色成绩卡，左端写「语文」，右端写「98 /150」。",
+     "position": "横条仍在画面左上偏内，下方留出一行的位置，便于与上一镜按同一顺序对读。",
+     "at": "",
+     "from": 127.2,
+     "to": 129.2,
+     "role": "建立语文的起始分数，让观众沿用刚才的读图方式。",
+     "motion": {
+      "edgeMotion": 0.263,
+      "edgeChanged": 0.0068,
+      "solidShare": 0.698
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "红衣主播激昂呐喊小窗动图",
+     "position": "按框",
+     "box": {
+      "x": 745,
+      "y": 45,
+      "w": 165,
+      "h": 270
+     },
+     "at": "但语文三",
+     "from": 127.2,
+     "to": 129.2,
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "沿用同一红衣主播小窗，延续两镜的视觉节奏，让注意力集中在科目和分数的变化上。"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "数字凭证截图与资料卡片",
+     "content": "第二条白色成绩卡从上方卡片下缘露出，完整展开后可见「语文 109 /150」。",
+     "position": "完整出现后位于第一张卡正下方，两条的左缘近似对齐。",
+     "box": {
+      "x": 130,
+      "y": 435,
+      "w": 492,
+      "h": 218
+     },
+     "at": "",
+     "from": 127.58,
+     "to": 129.2,
+     "role": "亮出 109 分，用画面可读的 11 分差值与数学的 40 分作比较。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s053": {
+   "shotId": "s053",
+   "paragraph": "p05",
+   "start": 129.2,
+   "end": 130.6,
+   "asr": "这他妈是四倍效率差，",
+   "effect": "张嘴瞪眼的「牛惊」梗图把听到四倍效率差时的惊讶放大成一个表情。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "震惊奶牛演活目瞪口呆情绪，字幕点出核心结论“四倍效率差”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "绿色背景前，一头卡通奶牛瞪眼张嘴，图内左上写着「牛惊」。",
+     "position": "奶牛脸部近景以小图居中偏上，脸占小图大半，外侧留黑。",
+     "at": "",
+     "from": 129.2,
+     "to": 130.6,
+     "role": "在分数对比之后接一个吃惊反应，强调口播里的效率差。",
+     "motion": {
+      "edgeMotion": 0.004,
+      "edgeChanged": 0,
+      "solidShare": 0.819
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s054": {
+   "shotId": "s054",
+   "paragraph": "p05",
+   "start": 130.6,
+   "end": 135.8,
+   "asr": "人是需要及时反馈的，十天暴涨五十分才够爽，这才是支撑你逆袭的肾上腺素。",
+   "effect": "耳机男子从低头到露笑，随后换成带放射线的小兽，情绪从沉着一路推到暗爽。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "三连图演活由平淡到暗爽飞升的情绪爬坡，字幕讲透正反馈原理。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑底中央先见戴耳机男子低头的脸部近景，接着见他抬脸露笑，随后出现四周画满放射线的黑白简笔小兽。",
+     "position": "三种画面都占据中央偏上的小块区域，人物以脸部近景出现，小兽基本完整入框，四周留黑。",
+     "at": "",
+     "from": 130.6,
+     "to": 135.8,
+     "role": "用低头、露笑和放射线逐级表现及时反馈带来的兴奋。",
+     "motion": {
+      "edgeMotion": 0.001,
+      "edgeChanged": 0,
+      "solidShare": 0.831
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s055": {
+   "shotId": "s055",
+   "paragraph": "p05",
+   "start": 135.8,
+   "end": 137.8,
+   "asr": "没正反馈，你能坚持个屁呀。当",
+   "effect": "黄狗从被试卷围住到含泪写字，把「没正反馈」演成撑不下去的样子，末尾切到满屏答题卡。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "黄狗两连崩溃图演活无正反馈必弃坑，字幕点明反面结论。",
+   "cuts": [
+    {
+     "second": 137.7,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "先见卡通黄狗坐在散落的试卷之间，随后见黄狗流泪握笔，在桌前纸上写字。",
+     "position": "前后两张小图均居中偏上，前一张让黄狗和周围纸张同框，后一张拉近到狗脸和桌面，外侧留黑。",
+     "at": "",
+     "from": 135.8,
+     "to": 137.7,
+     "role": "用黄狗越来越沮丧的样子表现迟迟得不到正反馈的挫败。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.84
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "俯拍两张并排铺开的答题卡，上面可见红笔分数，画面已有顶部黄字和中央小猫贴纸。",
+     "position": "纸面铺满画布，答题卡分居左右，中间有接缝。",
+     "at": "",
+     "from": 137.7,
+     "to": 137.8,
+     "role": "在镜尾把视线从黄狗的反应引到下一镜要对照的纸面分数。",
+     "motion": {
+      "edgeMotion": 0.132,
+      "edgeChanged": 0,
+      "solidShare": 0.621
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s056": {
+   "shotId": "s056",
+   "paragraph": "p05",
+   "start": 137.8,
+   "end": 139.8,
+   "asr": "你数学三十小时提了四十分，",
+   "effect": "两张答题卡满屏并排，观众能直接对读纸上红笔写的 60 和 108。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "两张红笔60与108分真试卷本身就是最强证据，顶栏黄字点明时间跨度与归属。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "从上方拍两张并排的答题卡，纸面可见印刷题目、红笔批改痕迹和红笔写的 60、108。",
+     "position": "答题卡近景铺满画布，左右各一张，红笔分数落在画面上半部。",
+     "at": "",
+     "from": 137.8,
+     "to": 139.8,
+     "role": "把两张纸面的红笔分数放在同一画面里供观众直接对照。",
+     "motion": {
+      "edgeMotion": 0.001,
+      "edgeChanged": 0,
+      "solidShare": 0.622
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "up当时一周的提升",
+     "position": "位置区上中",
+     "box": {
+      "x": 252,
+      "y": 22,
+      "w": 494,
+      "h": 158
+     },
+     "at": "当你数学",
+     "from": 137.8,
+     "to": 139.8,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "把两张答题卡的对比标为 UP 主自己一周的提升。"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "委屈呆萌小猫表情贴纸",
+     "position": "按框",
+     "box": {
+      "x": 425,
+      "y": 270,
+      "w": 155,
+      "h": 255
+     },
+     "at": "当你数学",
+     "from": 137.8,
+     "to": 139.8,
+     "sound": false,
+     "source": "code",
+     "role": "在两张试卷之间加一个呆萌反应，让纸质证据镜头延续前文的幽默语气。"
+    }
+   ]
+  },
+  "s057": {
+   "shotId": "s057",
+   "paragraph": "p05",
+   "start": 139.8,
+   "end": 144.6,
+   "asr": "再回头看那些在班里死刷题的同学时，心里只会出现俩字。就这",
+   "effect": "回头斜笑接红框眼镜的冷脸，把「就这？」落成一个调侃的收尾。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "回头坏笑与不屑眼神演活俯视爽感，字幕补刀“就这？”完成爆发。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "先见白底简笔小人侧身回头、斜眼带笑，末段出现戴红色菱形眼镜的白色卡通角色，旁边有竖排点状符号。",
+     "position": "两张白底小图都居中偏上，前一张突出侧脸和回头姿态，末段小图突出正脸和红框眼镜，外侧留黑。",
+     "at": "",
+     "from": 139.8,
+     "to": 144.6,
+     "role": "让观众先跟着角色回看同学，再用淡定的正脸接住「就这？」的调侃。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.814
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s058": {
+   "shotId": "s058",
+   "paragraph": "p06",
+   "start": 144.6,
+   "end": 149.8,
+   "asr": "还有高二的同学问我，马上一轮要不要完全跟着学校复习？我的建议是不要",
+   "effect": "草地上的奶牛梗图铺出提问的轻松语气，随后举到镜头前的「停」牌把「我的建议是不要」落成一个干脆的回答。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "举“停”牌直观强化果断叫停态度，字幕点出针对的是“跟着学校复习”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑底中央先出现草地背景里把手指伸到鼻孔边的奶牛形象，随后同一位置换成坐在椅子上的小伙，他对着粉色话筒举起圆形「停」牌。",
+     "position": "两张小图均在画面中部略偏上。前一张接近方形，后一张是横幅近景，人物居中偏左、圆牌在右。周围留出大片黑色空间，字幕位于小图下方。",
+     "at": "",
+     "from": 144.6,
+     "to": 149.8,
+     "role": "先给高二同学的提问配一个轻松的表情，再用举牌动作明确回答。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.819
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s059": {
+   "shotId": "s059",
+   "paragraph": "p06",
+   "start": 149.8,
+   "end": 153,
+   "asr": "要知道，你高考是跟全国上千万的对手同台竞技",
+   "effect": "盘发女子从环顾到睁眼张口、笑起来的反应，让观众感受到面对全国大量考生时的规模感。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "熟梗名场面唤起人海震撼感，字幕明确是全国上千万高考对手。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "影视电竞与热点视频切片",
+     "content": "黑底中央是一段户外采访近景，盘发女子侧头张望，随后露出惊讶又带笑的表情。原片下方可见小字和一道黑条。尾帧短暂露出下一句对应的紫红哭脸图。",
+     "position": "采访画面以近方形小窗居中略偏上，人物面部占小窗主体，四周大面积留黑，口播字幕在窗下居中。",
+     "at": "",
+     "from": 149.8,
+     "to": 153,
+     "role": "借采访人物见到许多人的惊讶反应，把全国考生同场竞争的规模转成可感知的画面。",
+     "motion": {
+      "edgeMotion": 0.36,
+      "edgeChanged": 0.0088,
+      "solidShare": 0.791
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s060": {
+   "shotId": "s060",
+   "paragraph": "p06",
+   "start": 153,
+   "end": 154.6,
+   "asr": "教学资源本就不公平。",
+   "effect": "皱眉咧嘴的面具哭脸把「教学资源本就不公平」说出的委屈感直接摆在观众眼前。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "面具哭脸传递委屈心酸情绪，字幕点破资源不公残酷真相。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑底中央是一张紫红面具哭脸图，黑白脸部皱眉咧嘴，周围带有青蓝色块。",
+     "position": "方形小图居中略偏上，脸部是特写，四周大面积留黑，字幕在图下方居中。",
+     "at": "",
+     "from": 153,
+     "to": 154.6,
+     "role": "用夸张的哭相替面对教学资源差距的学生表达委屈。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.851
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s061": {
+   "shotId": "s061",
+   "paragraph": "p06",
+   "start": 154.6,
+   "end": 156.4,
+   "asr": "更何况还有那些复读老梆子",
+   "effect": "教室里斜眼仰头的男生给口播里的复读生配上了一张滑稽又有点不屑的脸。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "老油条翻白眼神态演活滑头强敌，字幕明确所指为复读生。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑底中央是一张教室截图，穿迷彩服的男生略仰头、斜眼往上看，后方还有其他人。",
+     "position": "方形小图居中略偏上，男生以头肩近景占据画面中央，后排人物只露出一部分，四周留黑，字幕在图下方。",
+     "at": "",
+     "from": 154.6,
+     "to": 156.4,
+     "role": "用教室场景和男生的神态，把口播点到的复读生对手变成观众能立刻想象的角色。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.836
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s062": {
+   "shotId": "s062",
+   "paragraph": "p06",
+   "start": 156.4,
+   "end": 162.2,
+   "asr": "无脑，跟着学校大部队复习。你的上限就是班级平均分加三十，又何谈世界的主角？学",
+   "effect": "沉思小人和「out」印章把盲跟复习的后果演成被淘汰，末尾突然铺满画面的课表随即把注意力转向课程安排。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "“out”淘汰印章直白宣告出局危机，字幕点明盲跟学校上限受限。",
+   "cuts": [
+    {
+     "second": 161.9,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑底中央先是一张白底的简笔光头小人图，小人把手放在下巴附近，左侧有三个点，脸部表情随后有变化。接着中央小图换成黄衣人物，胸前斜着一个写有「out」的印章。",
+     "position": "两张小图都居中略偏上，主体为头肩或上半身，四周大面积留黑，字幕居中放在图下。",
+     "at": "",
+     "from": 156.4,
+     "to": 161.9,
+     "role": "用思考表情承接复习上限的说法，再用「out」印章把反问落到出局的形象上。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.831
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "数字凭证截图与资料卡片",
+     "content": "蓝白课程表铺满画布，顶部是黄色标题带，下方按日期、时间、科目等分栏排列课程。",
+     "position": "表格占据近乎整个画面，顶部横向排标题与表头，多行内容向下延伸，留白很少。",
+     "at": "",
+     "from": 161.9,
+     "to": 162.2,
+     "role": "从复习风险的情绪表达切入可见的课程安排，接续下一段。",
+     "motion": {
+      "edgeMotion": 14.884,
+      "edgeChanged": 0.2748,
+      "solidShare": 0.522
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "二次元探头小女孩贴纸",
+     "position": "按框",
+     "box": {
+      "x": 695,
+      "y": 90,
+      "w": 175,
+      "h": 305
+     },
+     "at": "学姐当时",
+     "from": 161.9,
+     "to": 162.2,
+     "sound": false,
+     "source": "code",
+     "role": "小女孩从课表右上角探头，在密集的表格上给观众一个先落眼的位置。"
+    }
+   ]
+  },
+  "s063": {
+   "shotId": "s063",
+   "paragraph": "p07",
+   "start": 162.2,
+   "end": 166.4,
+   "asr": "姐当时就帮我搜刮到了北大清华各个名师的提分精讲课。各个学科一",
+   "effect": "蓝白课表向上滚过，观众能看到各科的上课时间、课程内容和对应分值，把口播里的提分精讲课落到一份具体清单上。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "满屏清晰的课名、科目与分值占比本身就是最具说服力的产品清单。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "数字凭证截图与资料卡片",
+     "content": "蓝色表头下排列星期、时间、科目、课程内容和分值，课表持续向上滚动，逐行露出后续课程。",
+     "position": "课表铺满画面，左侧是星期和时间，中间是科目和课程内容，右侧是分值，画面上下裁切表格。",
+     "at": "",
+     "from": 162.2,
+     "to": 166.4,
+     "role": "用具体的课程安排支撑口播对提分精讲课的介绍。",
+     "motion": {
+      "edgeMotion": 13.27,
+      "edgeChanged": 0.2454,
+      "solidShare": 0.699
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "二次元探头小女孩贴纸",
+     "position": "按框",
+     "box": {
+      "x": 695,
+      "y": 90,
+      "w": 175,
+      "h": 305
+     },
+     "at": "姐当时就",
+     "from": 162.2,
+     "to": 166.4,
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "小女孩从右上角探头，延续上一镜轻松的分享语气。"
+    }
+   ]
+  },
+  "s064": {
+   "shotId": "s064",
+   "paragraph": "p07",
+   "start": 166.4,
+   "end": 167.2,
+   "asr": "共十四节，",
+   "effect": "课表继续滚到末几行，周末课程和表格底边露出，给“一共十四节”一个看得见的收尾。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "滚至文理末科的完整课表直观兑现“各个学科一共十四节”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "数字凭证截图与资料卡片",
+     "content": "蓝白课表继续上滚，露出周六、周日的课程行，底部蓝色边缘逐渐进入画面。",
+     "position": "课表横向撑满画面，上缘裁掉已滚过的部分，末几行和蓝色底边位于画面下部。",
+     "at": "",
+     "from": 166.4,
+     "to": 167.2,
+     "role": "展示课程清单的末段，承接口播报出的总节数。",
+     "motion": {
+      "edgeMotion": 13.979,
+      "edgeChanged": 0.2349,
+      "solidShare": 0.628
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "二次元探头小女孩贴纸",
+     "position": "按框",
+     "box": {
+      "x": 695,
+      "y": 90,
+      "w": 175,
+      "h": 305
+     },
+     "at": "一共十四",
+     "from": 166.4,
+     "to": 167.2,
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "右上角的探头贴纸维持前后构图的连续感。"
+    }
+   ]
+  },
+  "s065": {
+   "shotId": "s065",
+   "paragraph": "p07",
+   "start": 167.2,
+   "end": 170,
+   "asr": "有五三副主编的老师，有北大的状元主角，",
+   "effect": "两张蓝白履历卡依次出现，观众能随着口播看到两位老师的肖像和资历条目。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "两张清晰的名师履历卡片直接展示硬核学历与教学战绩。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "数字凭证截图与资料卡片",
+     "content": "黑色画幅中央先显示一张左侧为深色上衣男老师肖像的蓝白介绍卡，随后同一位置显示另一张左侧为浅色上衣男老师肖像的介绍卡，两张卡的右侧均有履历条目。",
+     "position": "横版卡片居中，约占画幅宽度的六成，人物在卡内左侧，履历在右侧，卡片四周留黑。",
+     "at": "",
+     "from": 167.2,
+     "to": 170,
+     "role": "按口播顺序给出两位老师的肖像和书面资历。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.704
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "3D红衣卡通小猪贴纸",
+     "position": "按框",
+     "box": {
+      "x": 720,
+      "y": 550,
+      "w": 120,
+      "h": 215
+     },
+     "at": "有五三副",
+     "from": 167.2,
+     "to": 169.9,
+     "sound": false,
+     "source": "code",
+     "role": "卡通小猪贴在卡片右下角，让履历展示保留轻松的口播语气。"
+    }
+   ]
+  },
+  "s066": {
+   "shotId": "s066",
+   "paragraph": "p07",
+   "start": 170,
+   "end": 171.6,
+   "asr": "关键这些都是不要钱的。",
+   "effect": "黑底中央的坏笑熊猫头配上“给我”“白嫖怪”，把课程免费的卖点变成一句伸手讨要的玩笑。",
+   "device": "夸张",
+   "weight": "visual",
+   "weightReason": "“给我白嫖怪”表情包自带强烈免费狂欢与薅羊毛语义。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑底中央是一张白底熊猫头梗图，熊猫头带笑，左侧有“给我”，人物下方有“白嫖怪”。",
+     "position": "白底小图居中略偏上，熊猫头占图内大半，四周大面积留黑。",
+     "at": "",
+     "from": 170,
+     "to": 171.6,
+     "role": "借伸手讨要的梗图放大听到课程免费的兴奋。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.844
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s067": {
+   "shotId": "s067",
+   "paragraph": "p07",
+   "start": 171.6,
+   "end": 174.6,
+   "asr": "同学们要知道，人无横财不富，马无夜草不肥。",
+   "effect": "戴帽叼烟斗的企鹅配着“高雅人士分析”，让两句谈占便宜的俗语听起来像一本正经的分析。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "装酷分析企鹅演活一本正经讲道理，字幕点透信息差弯道超车逻辑。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑底中央是一张白底企鹅梗图，企鹅戴侦探帽、叼烟斗，图底有红底白字“高雅人士分析”。",
+     "position": "近方形小图居中略偏上，企鹅占图内大半，红色字条贴近图底，四周大面积留黑。",
+     "at": "",
+     "from": 171.6,
+     "to": 174.6,
+     "role": "让装作认真分析的企鹅替口播摆出讲道理的架势。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.837
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s068": {
+   "shotId": "s068",
+   "paragraph": "p07",
+   "start": 174.6,
+   "end": 177,
+   "asr": "看完我才知道这些好学生的嘴是真严。",
+   "effect": "货架旁的男子从弯身到抬头张嘴，把刚发现“好学生嘴严”的惊讶和不服演了出来。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "激动吐槽嘶吼给足震惊气愤情绪，字幕点出好学生藏私信息差。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "影视电竞与热点视频切片",
+     "content": "黑底中央是商店货架画面，黑色短袖男子从右侧弯身入画，随后直起身，抬头张嘴。",
+     "position": "实拍小窗居中略偏上，货架占左侧和背景，男子上半身在小窗右侧，画幅四周留黑。",
+     "at": "",
+     "from": 174.6,
+     "to": 177,
+     "role": "用男子夸张的肢体和表情替口播者表达发现这门课后的惊讶。",
+     "motion": {
+      "edgeMotion": 0.238,
+      "edgeChanged": 0.0047,
+      "solidShare": 0.705
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s069": {
+   "shotId": "s069",
+   "paragraph": "p08",
+   "start": 177,
+   "end": 180.2,
+   "asr": "当然我一会也会把这些课程的链接传递到评论区，",
+   "effect": "抱箱小动物的循环动作把发课程链接演成了一次轻松可爱的送件。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "白熊抱箱送货给足热心分享温度，字幕指明领取入口在评论区。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑底中央是一张米白色方形梗图，白色卡通小动物抱着棕色纸箱，在立起和伏低的姿势之间循环。",
+     "position": "方图居中略偏上，小动物和纸箱位于图内中下部，四周留有大片黑底。",
+     "at": "",
+     "from": 177,
+     "to": 180.2,
+     "role": "用抱箱送件的动作对应把课程链接发到评论区。",
+     "motion": {
+      "edgeMotion": 0.046,
+      "edgeChanged": 0.0013,
+      "solidShare": 0.811
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s070": {
+   "shotId": "s070",
+   "paragraph": "p08",
+   "start": 180.2,
+   "end": 182.2,
+   "asr": "包括大机构的那些名师助教，",
+   "effect": "西装群像和图内的“专业团队”把名师助教介绍成一支煞有介事的队伍，带出熟梗的笑点。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "“专业团队”熟梗一眼建立靠谱又好玩的观感，字幕点明是指大机构名师助教。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "主体是七位深色西装男子并排站立的横图，图内中下方有白字“专业团队”。末格可见红衣卡通小猪特写。",
+     "position": "群像横图居中略偏上，人物沿横向排开，四周留黑。",
+     "at": "",
+     "from": 180.2,
+     "to": 182.2,
+     "role": "用西装群像给口播提到的机构名师助教配上一张夸张的团队照。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.671
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s071": {
+   "shotId": "s071",
+   "paragraph": "p08",
+   "start": 182.2,
+   "end": 186.4,
+   "asr": "想提分，千万不要太老实，大胆张嘴直接加微信去问他们，他",
+   "effect": "委屈的小猪接上捧手机的卡通角色，把“别太老实”转成主动开口询问的具体动作。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "老实小猪与玩手机萌兔拆解前后两半句，字幕下达加微信具体动作。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "前半是歪着头、抿着嘴的红衣卡通小猪特写，后半是侧躺着捧蓝色手机的白色简笔角色。末格可见伏案看平板的实拍。",
+     "position": "两张梗图先后占据画面中央的小方形区域，周围留有大片黑底。",
+     "at": "",
+     "from": 182.2,
+     "to": 186.4,
+     "role": "用小猪的委屈神情和捧手机的动作分别接住劝告和行动指令。",
+     "motion": {
+      "edgeMotion": 0.002,
+      "edgeChanged": 0,
+      "solidShare": 0.832
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s072": {
+   "shotId": "s072",
+   "paragraph": "p08",
+   "start": 186.4,
+   "end": 188.2,
+   "asr": "们能直接帮你规划好。现阶段",
+   "effect": "观众从人物肩后看到桌上的平板和屏内长文字，把口播里的提分规划与具体的查看场景联系起来。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "真实书桌过肩看平板规划画面直观呈现服务交付实况。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "室内书桌实拍，一人俯身看平板，桌上散放着纸张和书本，平板上可见深色界面和一块浅色长文字区。",
+     "position": "全屏过肩斜拍，人物头肩占左侧前景，平板斜放在中右部，纸张和书本围在周边。",
+     "at": "",
+     "from": 186.4,
+     "to": 188.2,
+     "role": "交代规划内容是在怎样的学习场景中被查看的。",
+     "motion": {
+      "edgeMotion": 8.171,
+      "edgeChanged": 0.1609,
+      "solidShare": 0.33
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s073": {
+   "shotId": "s073",
+   "paragraph": "p08",
+   "start": 188.2,
+   "end": 190,
+   "asr": "最容易聚焦的提分方向，",
+   "effect": "平板近景让成段的文字成为视觉焦点，给口播所说的提分方向配上可见的资料。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "近景可见的分点长文规划本身就是极硬的服务交付实证。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "斜拍平板屏幕特写，屏内可见深色界面和排有多行文字的浅色区域，具体文字在截图条上难以辨认。",
+     "position": "平板沿对角线占据画面大部，浅色文字区落在中央偏右下，桌面只在边缘露出。",
+     "at": "",
+     "from": 188.2,
+     "to": 190,
+     "role": "把上一镜里的平板拉近，让观众看见口播所指的文字内容及其篇幅。",
+     "motion": {
+      "edgeMotion": 10.06,
+      "edgeChanged": 0.1949,
+      "solidShare": 0.234
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s074": {
+   "shotId": "s074",
+   "paragraph": "p08",
+   "start": 190,
+   "end": 191.8,
+   "asr": "这才是正确的版本上分答案。",
+   "effect": "张嘴挥臂的红衣小猪带着夸张的兴奋劲，给“版本上分答案”收出一个俏皮的重音。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "狂奔小猪释放上头爽感，字幕给出游戏化定调金句。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑底中央是一张略模糊的卡通小猪梗图，小猪穿红衣、张大嘴，手臂向外抬起。",
+     "position": "近方形小图居中略偏上，小猪的脸和上身占据图内大部，四周留黑。",
+     "at": "",
+     "from": 190,
+     "to": 191.8,
+     "role": "借小猪兴奋的神态给口播的结论加重语气。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.832
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s075": {
+   "shotId": "s075",
+   "paragraph": "p08",
+   "start": 191.8,
+   "end": 195,
+   "asr": "所有高一高二的同学抓紧给我麻溜小考去看。",
+   "effect": "圆眼猫正对观众，前景手指朝镜头伸来，让高一高二的同学感到被当面点名催促。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "伸指戳镜头强力破壁催促，字幕精准点名高一高二去行动。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "主体是一张浅色圆眼猫的近照，一根手指从图内下方伸向镜头。末格可见浅绿色底的歪头黑白奶牛梗图。",
+     "position": "猫图居中略偏上，猫脸占据图内大部，手指靠图内右下前景，四周留有大片黑底。",
+     "at": "",
+     "from": 191.8,
+     "to": 195,
+     "role": "用猫的直视和伸向镜头的手指配合口播点名。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.788
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s076": {
+   "shotId": "s076",
+   "paragraph": "p09",
+   "start": 195,
+   "end": 196.8,
+   "asr": "然后老子再告诉你，点更邪门",
+   "effect": "歪头坏笑的奶牛配上小灯泡，让“再告诉你点更邪门的”听起来像要分享一个鬼点子。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "奶牛亮灯泡给出神秘鬼点子感，字幕抛出“告诉你点更邪门的”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "草地背景里的卡通奶牛歪头眯眼笑，头旁有一颗黄色小灯泡，图内写着“鬼点子生成中”。",
+     "position": "奶牛头部近景置于画布中央的小方图内，四周大面积留黑。",
+     "at": "",
+     "from": 195,
+     "to": 196.8,
+     "role": "用奶牛的坏笑和灯泡把口播转成要抖出鬼点子的预告。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.816
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s077": {
+   "shotId": "s077",
+   "paragraph": "p09",
+   "start": 196.8,
+   "end": 200.8,
+   "asr": "的跟你剧透下，这些清北的名师能教会你什么，有什么不一样的",
+   "effect": "两个女孩凑近捂嘴的样子，让观众像在听一段悄悄透露的内幕。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "捂嘴说悄悄话给出剧透偷听感，字幕点明要剧透清北名师的独特教法。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "两个黑发卡通女孩并肩凑近，抬手掩嘴，像在说悄悄话。",
+     "position": "双人头像近景放在中央的小幅浅底图内，四周留黑。",
+     "at": "",
+     "from": 196.8,
+     "to": 200.8,
+     "role": "把口播中的“剧透”变成观众一眼能认出的说悄悄话姿态。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.817
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s078": {
+   "shotId": "s078",
+   "paragraph": "p09",
+   "start": 200.8,
+   "end": 202.4,
+   "asr": "英语。从三千五百近义词",
+   "effect": "标题里的“3500个”和满页密排小字，让观众直观看到原词表的分量。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "清晰的3500词表标题和密麻排版本身就直击英语背词痛点。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "数字凭证截图与资料卡片",
+     "content": "竖版白底高中英语词汇表，顶部标题突出“3500个”，下方多栏密排小字。",
+     "position": "整张资料卡居中，红黑标题位于卡片上沿，左右留下大片黑色空间。",
+     "at": "",
+     "from": 200.8,
+     "to": 202.4,
+     "role": "用可见的词表和标题交代缩减前的数量基准。",
+     "motion": {
+      "edgeMotion": 0.002,
+      "edgeChanged": 0,
+      "solidShare": 0.74
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s079": {
+   "shotId": "s079",
+   "paragraph": "p09",
+   "start": 202.4,
+   "end": 203.8,
+   "asr": "直接砍到八百个，",
+   "effect": "中央词表从拖影到清晰，标题里的“800个”与上一镜的“3500个”形成直接对照。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "与上镜同构图对照的800高频词表直观证明“砍到800个”有据可依。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "数字凭证截图与资料卡片",
+     "content": "开头中央白色竖幅带纵向拖影，随后可见高中英语核心高频词表，红字标题突出“800个”，下方密排列词。末帧已出现蓝衣小人读纸的图。",
+     "position": "主要画面沿用整张竖版词表居中、左右大面积留黑的构图。",
+     "at": "",
+     "from": 202.4,
+     "to": 203.8,
+     "role": "沿用上一镜的词表样式，让观众迅速认出数量从3500变为800。",
+     "motion": {
+      "edgeMotion": 0.019,
+      "edgeChanged": 0,
+      "solidShare": 0.74
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s080": {
+   "shotId": "s080",
+   "paragraph": "p09",
+   "start": 203.8,
+   "end": 205.8,
+   "asr": "再用联想记忆法八小时记完",
+   "effect": "蓝衣小人把大页资料举到眼前，配上“将知识装进脑子”，让背词有了一个直白的动作形象。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "埋头装知识梗图演活高效背词，字幕给出“联想记忆法8小时记完”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "白底插画中，蓝衣小人背向观众，双手举着一大页资料贴近脸读，图上写着“将知识装进脑子”。",
+     "position": "人物上半身和纸页同处中央近方形小图内，四周留黑。",
+     "at": "",
+     "from": 203.8,
+     "to": 205.8,
+     "role": "给口播中的记忆过程配上一个容易看懂的形象。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.833
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s081": {
+   "shotId": "s081",
+   "paragraph": "p09",
+   "start": 205.8,
+   "end": 209,
+   "asr": "数学，学会出题人思维选择题，通过简单代入，",
+   "effect": "持教鞭的小老鼠带出讲法，随后橘白猫的淡定直视让“简单代入”显得轻松。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "小老鼠执鞭演名师思维、淡定猫演轻松拿捏，字幕讲明数学代入法。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "前半可见灰色卡通小老鼠手持教鞭站在板前，后半可见一只橘白猫正面端坐看向镜头。",
+     "position": "两幅图依次占据画布中央的近方形区域，先见卡通角色全身，后见猫的头胸近景，四周留黑。",
+     "at": "",
+     "from": 205.8,
+     "to": 209,
+     "role": "用讲课姿态承接“出题人思维”，用猫的神情承接“简单代入”。",
+     "motion": {
+      "edgeMotion": 0.004,
+      "edgeChanged": 0,
+      "solidShare": 0.82
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s082": {
+   "shotId": "s082",
+   "paragraph": "p09",
+   "start": 209,
+   "end": 210.8,
+   "asr": "无需计算，直接秒杀出答案。",
+   "effect": "印刷题目和手写痕迹同框，把口播里的答题结果落到一张具体的数学卷上。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "满页利落勾出答案的高三数学真卷本身就是极硬的实战凭证。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "俯拍一页略斜的数学试卷，可见成行的印刷题目、手写算式和圈画痕迹。",
+     "position": "试卷特写占据中央竖幅的大部分并延伸到画布上下沿，两侧为黑边。",
+     "at": "",
+     "from": 209,
+     "to": 210.8,
+     "role": "用写过的试卷把口播方法落到具体的做题场景。",
+     "motion": {
+      "edgeMotion": 0.016,
+      "edgeChanged": 0,
+      "solidShare": 0.512
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s083": {
+   "shotId": "s083",
+   "paragraph": "p09",
+   "start": 210.8,
+   "end": 213.4,
+   "asr": "语文作文让你的套路比绿茶表还深，直",
+   "effect": "香蕉装小猫的委屈脸和“作文套路很深”的口播并置，形成装乖的反差笑点。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "委屈香蕉猫给出装乖反差喜感，字幕抛“语文作文套路比绿茶还深”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "灰猫的脸从黄色香蕉造型的衣帽中露出，眼睛半眯，额角附近有加载转圈图案。",
+     "position": "猫脸近景位于画布中央的小幅竖图里，四周留黑。",
+     "at": "",
+     "from": 210.8,
+     "to": 213.4,
+     "role": "用一脸无辜的猫给“套路很深”加上一层调侃。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.832
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s084": {
+   "shotId": "s084",
+   "paragraph": "p09",
+   "start": 213.4,
+   "end": 214.6,
+   "asr": "接批量生产。文采",
+   "effect": "小熊伏案写字，旁边的纸页一会儿出现一会儿退开，把“批量生产文采”演成夸张的连写带甩。",
+   "device": "夸张",
+   "weight": "visual",
+   "weightReason": "飞速狂写并成叠甩纸的循环动画直观演活“批量生产”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "白底简笔画里，小白熊趴在桌前写字，连续截图里能看到纸页在它右侧扬起。",
+     "position": "小熊和桌面收在画布中央的小方图内，纸页出现在小熊右侧，四周留黑。",
+     "at": "",
+     "from": 213.4,
+     "to": 214.6,
+     "role": "用连续写字和扬纸的动作把“批量生产”画出来。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.835
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s085": {
+   "shotId": "s085",
+   "paragraph": "p09",
+   "start": 214.6,
+   "end": 216,
+   "asr": "阅卷，老师跪着给高分，",
+   "effect": "密排手写字填在作文方格里，让观众看到口播所说文采对应的卷面样子。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "工整大气的真实手写作文纸直观呈现高分卷面与文采质感。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "斜着放置的作文答题纸俯拍特写，印刷标题下方可见成行的方格和手写字，右侧还露出一列方格。",
+     "position": "纸面占据画布中部的大幅区域并延伸到上下沿，左右留有黑边。",
+     "at": "",
+     "from": 214.6,
+     "to": 216,
+     "role": "用具体的手写答题纸呈现作文样例的卷面。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.173
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s086": {
+   "shotId": "s086",
+   "paragraph": "p09",
+   "start": 216,
+   "end": 218.6,
+   "asr": "你告诉我这些东西，你在学校里学得到吗？",
+   "effect": "白衣男子瞪眼凑近镜头，让反问听起来像直接冲着观众发出。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "贴脸激昂质问切片给足压迫互动感，字幕直问“学校里学得到吗？”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "影视电竞与热点视频切片",
+     "content": "室内一名穿白色上衣的男子直视镜头，瞪大双眼张嘴说话，过程中一度把脸凑得更近。",
+     "position": "横向画幅居中，男子面部近景居于其中，画幅四周留黑。",
+     "at": "",
+     "from": 216,
+     "to": 218.6,
+     "role": "用正眼看镜头和前倾动作强化“你在学校里学得到吗”的当面质问感。",
+     "motion": {
+      "edgeMotion": 0.186,
+      "edgeChanged": 0.0034,
+      "solidShare": 0.573
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s087": {
+   "shotId": "s087",
+   "paragraph": "p09",
+   "start": 218.6,
+   "end": 219.8,
+   "asr": "这才叫提分，",
+   "effect": "简笔小人的笑脸和甩臂姿势，把“这才叫提分”落成一个得意的表情。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "得瑟甩臂小人输出骄傲爽感，字幕砸下肯定句“这才叫提分”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "主要画面是白底黑线的圆头小人，眯眼带笑，两臂摆向一侧。末帧已出现男子与斜跨画面的长炮状道具。",
+     "position": "小人的头和上半身占据中央小方图，四周大面积留黑。",
+     "at": "",
+     "from": 218.6,
+     "to": 219.8,
+     "role": "用得意的小人给“这才叫提分”一个肯定的情绪落点。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.828
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s088": {
+   "shotId": "s088",
+   "paragraph": "p09",
+   "start": 219.8,
+   "end": 221.6,
+   "asr": "相当于用激光炮轰蚂蚁窝",
+   "effect": "男子认真端着尺寸夸张的长炮状道具，让“激光炮轰蚂蚁窝”的大材小用有了画面。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "离谱巨炮直给降维碾压武器意象，字幕补全“激光炮轰蚂蚁窝”妙喻。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "室内一名穿深色外套的男子端着一件很长的炮状道具，道具从人物身前斜伸到照片右上角。",
+     "position": "中央小幅照片中人物偏左下，道具沿对角线延伸，照片四周留黑。",
+     "at": "",
+     "from": 219.8,
+     "to": 221.6,
+     "role": "以道具醒目的体量承接口播中的大材小用比喻。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.764
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s089": {
+   "shotId": "s089",
+   "paragraph": "p09",
+   "start": 221.6,
+   "end": 223.4,
+   "asr": "效率直接干到别人的十六倍。",
+   "effect": "游戏角色连摆几次手臂并扭身，给“16倍”配上夸张的提速感。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "高频鬼畜甩舞给足“开挂提速”疯爽感，字幕给出“16倍”冲击数字。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "影视电竞与热点视频切片",
+     "content": "游戏角色站在户外草地上，连续截图中可见他张开和收拢双臂，身体朝向随之变化。",
+     "position": "角色的近全身置于中央小幅竖图内，草地和远景留在图内，画布四周留黑。",
+     "at": "",
+     "from": 221.6,
+     "to": 223.4,
+     "role": "用反复摆动的姿态放大口播数字的情绪冲击。",
+     "motion": {
+      "edgeMotion": 0.005,
+      "edgeChanged": 0,
+      "solidShare": 0.805
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s090": {
+   "shotId": "s090",
+   "paragraph": "p10",
+   "start": 223.4,
+   "end": 231.6,
+   "asr": "有些科目甚至能三连套娃效率炸穿地心。最后说句掏心窝的努力，不带脑子，等于在水里呼吸，找准七寸往死里打，这",
+   "effect": "观众先看到发光大书、对麦发言的猫和挥手的红衣卡通角色依次接力，语气从夸效率转到认真劝告，再由全屏红色通知书接住话头。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "三张自带配文梗图精准承接节奏切换与出发气氛，字幕落定走心金句。",
+   "cuts": [
+    {
+     "second": 231.37,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑画面中央先是白色卡通角色捧着蓝光大书，随后换成对着黑色话筒的橘白猫，最后换成举手迈步的红衣卡通角色。",
+     "position": "三张图都缩小放在画面正中，四周大片留黑，字幕居中压在贴片下方。",
+     "at": "",
+     "from": 223.4,
+     "to": 231.37,
+     "role": "三张梗图依次接住夸效率、说真心话和催行动的语气。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.842
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "室内一名长发女生顶着大眼卡通滤镜，朝镜头举起红色录取通知书。",
+     "position": "全屏中近景，红色通知书占左半，女生的脸在右半，几乎没有留白。",
+     "at": "",
+     "from": 231.37,
+     "to": 231.6,
+     "role": "把抽象的学习成效落到一张看得见的录取通知书上。",
+     "motion": {
+      "edgeMotion": 12.849,
+      "edgeChanged": 0.2623,
+      "solidShare": 0.065
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s091": {
+   "shotId": "s091",
+   "paragraph": "p10",
+   "start": 231.6,
+   "end": 233,
+   "asr": "才是二幺幺的入场券。",
+   "effect": "观众看到笑着展示红色录取通知书的女生，口播里的「入场券」有了具体的样子。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "大红烫金录取通知书与EMS袋本身就是最高含金量的上岸象征。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "生活化实拍与纸质物证特写",
+     "content": "室内长发女生带着大眼卡通滤镜，笑着举起红色录取通知书，画面下沿露出红色EMS袋。末张采样已见黑底秋千角色。",
+     "position": "女生与通知书占满全屏中近景，通知书在左、脸在右，快递袋沿下缘横向露出。",
+     "at": "",
+     "from": 231.6,
+     "to": 233,
+     "role": "用朝镜头展示的纸质通知书把「入场券」落到可见的录取结果上。",
+     "motion": {
+      "edgeMotion": 4.383,
+      "edgeChanged": 0.0936,
+      "solidShare": 0.074
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s092": {
+   "shotId": "s092",
+   "paragraph": "p10",
+   "start": 233,
+   "end": 234.2,
+   "asr": "用最精准的角度来",
+   "effect": "黑底中央的小猫左右荡过不同角度，把「精准的角度」接成一个轻松可见的动作。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "荡秋千小猫传递轻松拿捏的松弛感，字幕引出精准解析主张。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "纯色底",
+     "layer": "底",
+     "genre": "纯黑底",
+     "content": "全屏纯黑。",
+     "position": "黑色铺满全屏，给居中小图和下方字幕留出大面积空白。",
+     "at": "",
+     "from": 233,
+     "to": 234.2,
+     "role": "让秋千细绳和小猫的摆动在黑底上清楚可见。",
+     "color": "#000000",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.929
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑白简笔小猫坐在两根细绳吊起的秋千上，随秋千左右摆动。",
+     "position": "小幅全身图居中，框取绳索和角色在采样帧中的摆动范围。",
+     "box": {
+      "x": 370,
+      "y": 230,
+      "w": 235,
+      "h": 510
+     },
+     "at": "",
+     "from": 233,
+     "to": 234.2,
+     "role": "用秋千的倾斜和回摆呼应口播里的「角度」。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s093": {
+   "shotId": "s093",
+   "paragraph": "p10",
+   "start": 234.2,
+   "end": 235.2,
+   "asr": "解析高考黑幕，",
+   "effect": "轻松荡秋千的小猫配上严肃的「解析高考黑幕」，形成反差，末张采样里的企鹅把注意力转向学习效率。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "荡秋千小猫维持轻松从容基调，字幕点明“解析高考黑幕”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "纯色底",
+     "layer": "底",
+     "genre": "纯黑底",
+     "content": "全屏纯黑。",
+     "position": "黑色铺满全屏，小幅主体所在的中央之外留出大片空白。",
+     "at": "",
+     "from": 234.2,
+     "to": 235.2,
+     "role": "为秋千动图和末尾的企鹅图提供连续的黑色背景。",
+     "color": "#000000",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.927
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑白简笔小猫继续坐在细绳秋千上左右摆动。",
+     "position": "小幅全身图居中，绳索从角色上方向上伸出。",
+     "box": {
+      "x": 370,
+      "y": 230,
+      "w": 235,
+      "h": 510
+     },
+     "at": "",
+     "from": 234.2,
+     "to": 235.07,
+     "role": "延续轻松的动作，与「解析高考黑幕」的严肃语气形成反差。",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o2",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "黑底居中梗图贴片",
+     "content": "白底图里的墨镜企鹅抱着一摞蓝色文件夹，图中带红色标签。",
+     "position": "方形小图居中，下方留给字幕。",
+     "box": {
+      "x": 355,
+      "y": 185,
+      "w": 290,
+      "h": 515
+     },
+     "at": "",
+     "from": 235.07,
+     "to": 235.2,
+     "role": "以截图条首次可见企鹅的时刻估记入点，把画面接向下一句的效率话题。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s094": {
+   "shotId": "s094",
+   "paragraph": "p10",
+   "start": 235.2,
+   "end": 239.8,
+   "asr": "别再为效率流泪。每天在学校里下学十四个小时，真把自己当机器了。",
+   "effect": "观众先看到文件夹堆得很高的企鹅，再看到暖暗光里低头读书的男生，从没背完的单词联想到长时间苦学的疲惫。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "词量悬殊与挑灯苦读精准唤醒委屈共情，字幕痛批傻学14小时。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑画面中央先是抱着一摞蓝色文件夹的墨镜企鹅，随后是暖暗光里低头读红皮书的男生，末张采样出现坐在书桌前的戴眼镜白色卡通角色。",
+     "position": "主体均为中央小图，四周大片留黑。读书画面是男生面部、上身和书本的近景。",
+     "at": "",
+     "from": 235.2,
+     "to": 239.8,
+     "role": "先用文件夹的体量表现待背的单词，再用伏案读书的画面让观众联想到一天学十四个小时。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.815
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s095": {
+   "shotId": "s095",
+   "paragraph": "p10",
+   "start": 239.8,
+   "end": 241.4,
+   "asr": "想一夜重造学习系统，",
+   "effect": "戴圆眼镜的白色卡通角色安静坐在书桌前，让「重造学习系统」落到伏案整理的具体情境。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "白熊轻松专注学习呼应崭新状态，字幕给出“一夜重造学习系统”愿景。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "纯色底",
+     "layer": "底",
+     "genre": "纯黑底",
+     "content": "全屏纯黑。",
+     "position": "黑色铺满全屏，桌前角色周围保留大片空白。",
+     "at": "",
+     "from": 239.8,
+     "to": 241.4,
+     "role": "把观众视线集中到桌前角色和摊开的书页上。",
+     "color": "#000000",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.903
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "黑底居中梗图贴片",
+     "content": "戴圆框眼镜的白色卡通角色坐在棕色书桌后，桌上摊着书页，截图间姿态基本稳定。",
+     "position": "角色和整张小书桌居中，字幕位于贴片下方。",
+     "box": {
+      "x": 365,
+      "y": 220,
+      "w": 275,
+      "h": 460
+     },
+     "at": "",
+     "from": 239.8,
+     "to": 241.4,
+     "role": "把重整学习方法的愿望画成坐在桌前专注学习的样子。",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s096": {
+   "shotId": "s096",
+   "paragraph": "p10",
+   "start": 241.4,
+   "end": 243.6,
+   "asr": "文学已经教给你了，我们评论区见，",
+   "effect": "一本正经的白兔抬手比心，让「评论区见」像一句带着玩笑的招呼。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "搞怪比心白兔给足亲切收尾人情味，字幕给出明确评论区转化口令。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑画面中央是一张白底方图，长耳白兔抬起一只手比心，手旁有小小的粉色爱心。",
+     "position": "方图居中，兔子和爱心都在图框内，四周大面积留黑，字幕位于图下。",
+     "at": "",
+     "from": 241.4,
+     "to": 243.6,
+     "role": "以比心动作给评论区邀约加上一点亲近感。",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.842
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s097": {
+   "shotId": "s097",
+   "paragraph": "p10",
+   "start": 243.6,
+   "end": 245.5,
+   "asr": "这次你们都通通给我上岸。",
+   "effect": "微笑的毛绒小狗朝镜头伸指，配合「指到的上岸」，让观众有被当面点到并祝福的感觉。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "破壁指人小狗叠加“指到的上岸”自身就是最具号召力的收官仪式感。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "黑底居中梗图贴片",
+     "content": "黑画面中央是一张白底梗图，棕色毛绒小狗微笑着把黄色手指伸向镜头，图顶印着「指到的上岸」。",
+     "position": "方形小图居中，小狗脸在图内中央，伸出的手指位于图内右下前景，四周大面积留黑。",
+     "at": "",
+     "from": 243.6,
+     "to": 245.5,
+     "role": "用直指镜头的动作把最后一句祝福送给屏幕前的观众。",
+     "motion": {
+      "edgeMotion": 0.003,
+      "edgeChanged": 0,
+      "solidShare": 0.845
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  }
+ }
+}

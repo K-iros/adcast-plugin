@@ -1,0 +1,3605 @@
+{
+ "打包时间": "2026-12-02T07:08:28.615Z",
+ "线上版本": "v3.3.2-素材搜索补齐后修三处",
+ "文件数": 695,
+ "大小": "28.4 MB",
+ "写死的本机路径": [
+  {
+   "at": "brain.binary",
+   "value": "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex"
+  },
+  {
+   "at": "brains.antigravity.binary",
+   "value": "/Users/fengbailing/.local/bin/agy"
+  },
+  {
+   "at": "chrome",
+   "value": "/Users/fengbailing/Library/Caches/ms-playwright/chromium-1223/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing"
+  }
+ ],
+ "指到包外的位置": [
+  {
+   "at": "studio.root",
+   "value": "../case-driven-studio"
+  },
+  {
+   "at": "cases.40247430291.dir",
+   "value": "../case-driven-studio/pipeline-studio/data/full-cases/40247430291"
+  },
+  {
+   "at": "cases.40247430291.blueprint",
+   "value": "../case-spine-validation-20261116/library/40247430291/case-blueprint.json"
+  },
+  {
+   "at": "cases.40247430291.source",
+   "value": "../shot-style-library-20261112/full-case-fewshot/40247430291/source/source.mp4"
+  },
+  {
+   "at": "cases.40247430291.frames10fps",
+   "value": "../case-driven-studio/.runtime/case-frames/40247430291"
+  },
+  {
+   "at": "cases.40247430291.asr",
+   "value": "../shot-style-library-20261112/full-case-fewshot/40247430291/source/asr.json"
+  },
+  {
+   "at": "cases.40247430291.packagingRefs",
+   "value": "../case-driven-studio/demo/packaging-taxonomy-20261114"
+  },
+  {
+   "at": "cases.38687475689.dir",
+   "value": "../case-driven-studio/pipeline-studio/data/full-cases/38687475689"
+  },
+  {
+   "at": "cases.38687475689.blueprint",
+   "value": "../case-spine-validation-20261116/library/38687475689/case-blueprint.json"
+  },
+  {
+   "at": "cases.38687475689.source",
+   "value": "../shot-style-library-20261112/full-case-fewshot/38687475689/source/source.mp4"
+  },
+  {
+   "at": "cases.38687475689.frames10fps",
+   "value": "../case-driven-studio/.runtime/case-frames/38687475689"
+  },
+  {
+   "at": "cases.38687475689.asr",
+   "value": "../shot-style-library-20261112/full-case-fewshot/38687475689/source/asr.json"
+  },
+  {
+   "at": "cases.38687475689.packagingRefs",
+   "value": "../case-driven-studio/demo/packaging-taxonomy-20261114/cases/38687475689"
+  },
+  {
+   "at": "cases.35098068220.dir",
+   "value": "../case-driven-studio/pipeline-studio/data/full-cases/35098068220"
+  },
+  {
+   "at": "cases.35098068220.blueprint",
+   "value": "../case-spine-validation-20261116/library/35098068220/case-blueprint.json"
+  },
+  {
+   "at": "cases.35098068220.source",
+   "value": "../shot-style-library-20261112/full-case-fewshot/35098068220/source/source.mp4"
+  },
+  {
+   "at": "cases.35098068220.frames10fps",
+   "value": "../case-driven-studio/.runtime/case-frames/35098068220"
+  },
+  {
+   "at": "cases.35098068220.asr",
+   "value": "../shot-style-library-20261112/full-case-fewshot/35098068220/source/asr.json"
+  },
+  {
+   "at": "cases.35098068220.packagingRefs",
+   "value": "../case-driven-studio/demo/packaging-taxonomy-20261114/cases/35098068220"
+  },
+  {
+   "at": "cases.38326502356.dir",
+   "value": "../case-driven-studio/pipeline-studio/data/full-cases/38326502356"
+  },
+  {
+   "at": "cases.38326502356.blueprint",
+   "value": "../case-spine-validation-20261116/library/38326502356/case-blueprint.json"
+  },
+  {
+   "at": "cases.38326502356.source",
+   "value": "../shot-style-library-20261112/full-case-fewshot/38326502356/source/source.mp4"
+  },
+  {
+   "at": "cases.38326502356.frames10fps",
+   "value": "../case-driven-studio/.runtime/case-frames/38326502356"
+  },
+  {
+   "at": "cases.38326502356.asr",
+   "value": "../shot-style-library-20261112/full-case-fewshot/38326502356/source/asr.json"
+  },
+  {
+   "at": "cases.38326502356.packagingRefs",
+   "value": "../case-driven-studio/demo/packaging-taxonomy-20261114/cases/38326502356"
+  }
+ ],
+ "敏感信息扫描": {
+  "secret": [],
+  "homePath": [
+   "experiments/film-agent-20261116/environment.json"
+  ]
+ },
+ "文件": [
+  {
+   "path": "experiments/film-agent-20261116/README.md",
+   "bytes": 16217,
+   "sha256": "2749884a3316470791b47b9ba174991978a0e47ac692e18287ff4b80a76c7439"
+  },
+  {
+   "path": "experiments/film-agent-20261116/environment.json",
+   "bytes": 25856,
+   "sha256": "7f6bb3d4e67172cf1a1972173b2d80fe1ad4b6b3136b1407cce6b72660901058"
+  },
+  {
+   "path": "experiments/film-agent-20261116/brains/agy-gate.mjs",
+   "bytes": 5207,
+   "sha256": "7b61b228860050a4ad572a1346aba5722b0691bb167baaa3d40c89af09c91954"
+  },
+  {
+   "path": "experiments/film-agent-20261116/brains/agy-malformed.mjs",
+   "bytes": 5099,
+   "sha256": "bcaf0a8bb56eecc360bdffa9c4b69679705a99d03e1c23fe04c965fc3c3be3c6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/brains/agy-mcp-proxy.mjs",
+   "bytes": 10035,
+   "sha256": "c309b5d441d420637876488b508dde48d9b17b6624d7d6e6062d5ad4fb9d10cf"
+  },
+  {
+   "path": "experiments/film-agent-20261116/brains/agy-tools.mjs",
+   "bytes": 2526,
+   "sha256": "bcf8cf7cbfaece1f1f0d6e1fb5a3dddf9740b41363747820c95e0db95e4cfb67"
+  },
+  {
+   "path": "experiments/film-agent-20261116/brains/antigravity.mjs",
+   "bytes": 44184,
+   "sha256": "3654c1fa87fc0ece0f7f90f6630be0d03dcd60ed7b71163f83d240e55d3a37f4"
+  },
+  {
+   "path": "experiments/film-agent-20261116/brains/codex.mjs",
+   "bytes": 7614,
+   "sha256": "4e386aa6af6d0f47d95f2dc5d3cf15f23ac2ec8ecce57ffb09c5d79cac5525eb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/brains/net-probe.mjs",
+   "bytes": 5843,
+   "sha256": "a3be0d374b81fc3ba8e1419f48e83c0ec4b0eb0034ceccb6a2c5eea7288cc7e0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/roles/base.md",
+   "bytes": 2924,
+   "sha256": "083404b502cde3103998f1a9c17fa14840e7b7823abe0b8baf706b3660466aa1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/roles/director.md",
+   "bytes": 3212,
+   "sha256": "c7ce278f10fe1055c94830bc121d8b29238f9d53e16d8faa194c861d8a28aad2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/roles/subagents/film-reviewer.md",
+   "bytes": 2738,
+   "sha256": "b629432845b8ca5c6e3d2b904fe83354f59d666432e03645665b7c6580c69bc8"
+  },
+  {
+   "path": "experiments/film-agent-20261116/roles/subagents/packaging-artist.md",
+   "bytes": 1487,
+   "sha256": "da039d3af2fc60766f366ac7339e5c9788a254038d9ac0e8d824e3535d95dac3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/roles/subagents/script-writer.md",
+   "bytes": 5409,
+   "sha256": "83d16240bfc93d5a00e07f344a256d3e597a7b24096cceff454826efb29d9ba7"
+  },
+  {
+   "path": "experiments/film-agent-20261116/roles/subagents/storyboard-artist.md",
+   "bytes": 1058,
+   "sha256": "3df8a3dbbf4171f839ac83225880f227ee5a5b150262b41569aeed31762794c6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/runtime/assemble.mjs",
+   "bytes": 5400,
+   "sha256": "84bed895008c8ae1c47c544f6afa4d5ef8ddeb1e1d9b3a642fde3c93694fbb48"
+  },
+  {
+   "path": "experiments/film-agent-20261116/runtime/batch.mjs",
+   "bytes": 1483,
+   "sha256": "a3c4ed6c5d464723611752a3007488bbff317c970fb1941ffde31e5baa4f9e8e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/runtime/carry-over.mjs",
+   "bytes": 4841,
+   "sha256": "4fc82a77c35fc211dfa0a9a6f0b65550d94ec680c83eb4f7b5d39d760c804373"
+  },
+  {
+   "path": "experiments/film-agent-20261116/runtime/data-map.mjs",
+   "bytes": 2837,
+   "sha256": "66070741705b17f08f5b9bcb51bd90d4a52c177d00bdd4be680fb95f80392fe7"
+  },
+  {
+   "path": "experiments/film-agent-20261116/runtime/film-schema.mjs",
+   "bytes": 1056,
+   "sha256": "2a9c671983317cd0c1515d3ea376941250a1021fcd10d898869bc7768948c7da"
+  },
+  {
+   "path": "experiments/film-agent-20261116/runtime/repack-prepare.mjs",
+   "bytes": 9422,
+   "sha256": "2246eeb1390bedf73575319afd4e5258c299094c73dc860a0ffa1a66ddfcb21d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/runtime/report-repack.mjs",
+   "bytes": 8506,
+   "sha256": "9a19a82089bae6793975c1ec7b8b54f0c56749369e20d110fbce2446fe92ed27"
+  },
+  {
+   "path": "experiments/film-agent-20261116/runtime/report-steps.mjs",
+   "bytes": 27622,
+   "sha256": "d062516d153b417f030ef44f55b96da1e5ea37bb8db8b8addb2115e1de223f34"
+  },
+  {
+   "path": "experiments/film-agent-20261116/runtime/report-storyboard.mjs",
+   "bytes": 10000,
+   "sha256": "814885195f0ba058a1d68daafff8a50c19a741ca5fbdaa6085c187832423c163"
+  },
+  {
+   "path": "experiments/film-agent-20261116/runtime/report.mjs",
+   "bytes": 14768,
+   "sha256": "acfc45fd3f8261e2b1ac18ca4f8fed2705e80a78216539a4ded620100e6d554a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/runtime/run.mjs",
+   "bytes": 35535,
+   "sha256": "bb9d1ea589ad9f199941c9e945730d570335d9bd5fdc6e6e6dfaa0786bb8d899"
+  },
+  {
+   "path": "experiments/film-agent-20261116/runtime/voice-prepare.mjs",
+   "bytes": 2901,
+   "sha256": "03d17a432d0ca25daf19ada32a7280d12508d81c2fad7a748bd82137ea891d28"
+  },
+  {
+   "path": "experiments/film-agent-20261116/skills/case-0to1/SKILL.md",
+   "bytes": 18690,
+   "sha256": "d87b0ddae2b4f2e75c6ded79c31c3909d37db1c51e402f2b42165989ff0df121"
+  },
+  {
+   "path": "experiments/film-agent-20261116/skills/case-0to1/finish.md",
+   "bytes": 4934,
+   "sha256": "8023bab74884a621facfe10df108bbefcdd21b488ae5a81b9e28475033c6ab82"
+  },
+  {
+   "path": "experiments/film-agent-20261116/skills/case-0to1/packaging.md",
+   "bytes": 18127,
+   "sha256": "fe30ea586b7a6861de44d1c7b55ea4c0fab5fe05aac071575ebd003c39da4e71"
+  },
+  {
+   "path": "experiments/film-agent-20261116/skills/case-0to1/script.md",
+   "bytes": 7747,
+   "sha256": "e12365881fde288f1a6955f98270df7b8010550b2653ec8a24b7f9f420cd01ef"
+  },
+  {
+   "path": "experiments/film-agent-20261116/skills/case-0to1/storyboard.md",
+   "bytes": 23859,
+   "sha256": "41903a7f5b08528141bd576f9714dea4e523f59a9dc26d90953dd09cd8cd953d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/skills/case-0to1/visuals.md",
+   "bytes": 11992,
+   "sha256": "091c0b4cb0c053032ff9eac0f788d7b502427352169f98c3894cad350f065c46"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/card.mjs",
+   "bytes": 11288,
+   "sha256": "45e63ca507720d30bb64540ef0b660247f613f152f156f8bb256929851ebfa09"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/case.mjs",
+   "bytes": 48244,
+   "sha256": "5cf64548da3cc82bb6bbc44071abaa644799b7c6f07d430f86258c0efab79b9d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/compare.mjs",
+   "bytes": 46031,
+   "sha256": "c9b77974b31c27c75e1e15a5bccc59e4e9e49565a10b1f9c45682bd5cd738ef0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/compose.mjs",
+   "bytes": 42683,
+   "sha256": "ef9976d26128cfec2d138936455ec7471cf31a16216d042f379ea86c799b3baa"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/footage.mjs",
+   "bytes": 31562,
+   "sha256": "231a0f310ae9d82544c827db75e1a9645c5d3c633cc209d057391c9286bd1a66"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/generate.mjs",
+   "bytes": 54845,
+   "sha256": "13cc53be7f9fe6ab0fa39f1a46a1e71a06cb7182ca3531b0e19b127734bd84ae"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/images.mjs",
+   "bytes": 20721,
+   "sha256": "351391e911d401e552c74b5eb44f223019d800f9fec182f5b62ea5f3eabd71c6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/knowledge.mjs",
+   "bytes": 7201,
+   "sha256": "a4bf3949430eb808090625b4ac3226807fb5f5b4ba7d237066a393cbce9ae6be"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/ledger.mjs",
+   "bytes": 1474,
+   "sha256": "7b4d5b146780677809271310e6cf6a5a9e5bbcf8b057712238d96e0e663dec4f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/anchor.mjs",
+   "bytes": 5847,
+   "sha256": "63fae468c8e93c5ec8e69e54a3149947c6efa3785a76f33493fe37f5550a280b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/appearance.mjs",
+   "bytes": 7059,
+   "sha256": "554a122e2188d7bb7ab8d3adbc77ad9f6bd25f9c5fcbaef505a334c6c3498b31"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/assembly.mjs",
+   "bytes": 6124,
+   "sha256": "83d59da346026abe080e0aed26f0f1ad2298a82e4545caae41961580e7aec98e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/auto-generate.mjs",
+   "bytes": 4564,
+   "sha256": "84ef292802be4ac5c242bee86da7486fe6341ad7c2e2696dc6995053d4ddfb74"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/auto-place.mjs",
+   "bytes": 1908,
+   "sha256": "9ef96186385513ad5726e2bc6e08f1b0951bc9d5175621cbde006fa2061a4a81"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/bin/face-detect-49b41ac9280c",
+   "bytes": 68760,
+   "sha256": "dee353b3b6bb1aa084973e0cfc0edfa3f017e806b28c9116092c90e07b65baa6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/case-composition.mjs",
+   "bytes": 26244,
+   "sha256": "8791f5cfea23779a09a259a95d666e136fb3c2e2cf4ec87d509d251a97068d2d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/case-facts.mjs",
+   "bytes": 19282,
+   "sha256": "c6666c851f502fc6386ce4f2d1ad7d9d28849f3ed4d9c8aafcce16befa14dbdd"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/case-rate.mjs",
+   "bytes": 896,
+   "sha256": "ad91ca3c1e47ef856771010cfa2756ba3f0569b9ab7fd8582be5e8ef6d715edc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/case-studies.mjs",
+   "bytes": 1782,
+   "sha256": "27a8fd2fd6d033a35dcf4094bc1a00f7a9d406dbe719d5eb1362b2829f53ec2f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/case_frames_stats.py",
+   "bytes": 2885,
+   "sha256": "14e0901edcae410ee31db82700a95d6b4f10e81cff78af218c9df5f8e25971ba"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/composition.mjs",
+   "bytes": 18647,
+   "sha256": "a7ef490133ddc38ceaba1dd889b8274b7bd6f89c43969c48c2897e793a194ae8"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/contact_sheet.py",
+   "bytes": 2092,
+   "sha256": "74a93172e449eadaa964fdbe15b4ab8a212bb9fb21317a76c44322960c09b92b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/cosyvoice-voices.json",
+   "bytes": 17768,
+   "sha256": "9deb7b9e754b9023f2b18482a56d11cf9d707d16be86594ecf5dda179d0ee6eb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/delivery.mjs",
+   "bytes": 12097,
+   "sha256": "a7526cadfc60470067316ffba44bd0ea86627bdf451495da3d0b3db24befca5a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/env.mjs",
+   "bytes": 4537,
+   "sha256": "86b4ff58e7bcee286f73098b6d46a1a1cab19581ee8cfa6e614d8bb239545a6c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/face-detect.swift",
+   "bytes": 1464,
+   "sha256": "49b41ac9280c57c1f13177e9d62f1a723c8d34d054b53db3b259a4ad057f2ef3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/family.mjs",
+   "bytes": 5913,
+   "sha256": "787bea0820c8c4851c3a39158b6eff653b62c5ab6de1b83b0c2fee0f21c935e1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/field-limits.mjs",
+   "bytes": 3174,
+   "sha256": "b6c25ce3f4c633ed7f1b311343c8c88ef2da52b68c72b172e95cd14045d99ea1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/film-render.mjs",
+   "bytes": 11531,
+   "sha256": "52f9d062afcb23b9bce85dcfcb1626b475c11a6952c972c3d939e051979eb0c0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/footage-lib.mjs",
+   "bytes": 1307,
+   "sha256": "d1ffc7548a1e560092741ac65e469e253b4a4d80ba84e37bfb3b9543778bf80e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/footage-search.mjs",
+   "bytes": 40278,
+   "sha256": "d9f2f130d242ffc2705c746b6239dd0e081a2dc93740cfdc25f35dc1619417bc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/frame_tone.py",
+   "bytes": 2013,
+   "sha256": "bb1d0c1807fd4ea1110262bb4b74ee94c4213f7447cf926ed91c08b7c6200c22"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/from-base.mjs",
+   "bytes": 8909,
+   "sha256": "0b487b59d6c9943a4a66fd2cbd6978a49a01cb0084322df6305e65db0657037f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/frontal_faces.py",
+   "bytes": 1044,
+   "sha256": "499f530c8a82ecc62a2ff2bab49a795598b5284cad6d27310569b7972bccb109"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/generic-words.mjs",
+   "bytes": 3094,
+   "sha256": "b443b8ab0832bcab8a29bcffecb54b3b73e6ba36b079482ebfbf0e5c13cf2e48"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/image-gen.mjs",
+   "bytes": 4541,
+   "sha256": "4491b464d2b56ef00768d6c7093516a959f66908612809412c8ad3ba8c046e2b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/inbox.mjs",
+   "bytes": 5372,
+   "sha256": "5d7beca0090eeca93948556159b47037163689d86e97940a862fe9b77e3985f7"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/jitter.py",
+   "bytes": 2271,
+   "sha256": "cd5bb991cc8754d323f4d739f229f316163b9f9b72974828d2ce5891789bf1ce"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/key-text-dwell.mjs",
+   "bytes": 1855,
+   "sha256": "81ca99251c8e9707e70b80947bc44b2affbacdc8e3c7db8cb0b461f32cc67424"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/kickoff-case.mjs",
+   "bytes": 3481,
+   "sha256": "075f1e35129da48a89663d6bc2ebd70c491a6f572e37c1828411e73921e6d835"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/kickoff.mjs",
+   "bytes": 7925,
+   "sha256": "69525f04953fd8fae494d35afd8020a3aa6eeee45321cda7fdb610a64eda9afe"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/ledger.mjs",
+   "bytes": 4277,
+   "sha256": "dcd2cd1d202a235e3db9d5fc9f9b920db130c8fe3e51c839dda578ebfbe0aac9"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/mcp.mjs",
+   "bytes": 5486,
+   "sha256": "3a7ab01f10a4c2829f3ce63f6db1ea8d43d8325f980eeec2c8538bd889fdb467"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/media.mjs",
+   "bytes": 9231,
+   "sha256": "bd3b16fb5682ca484bf24462b4b66ccfc8622b41f11c23ad6c2afd8a1e5aceed"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/outline-blocks.mjs",
+   "bytes": 15256,
+   "sha256": "08c86bce0aa779b80d44eb816cea3e9fb5ae636545b566aa1e20eb2c3fc18157"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/outline-draft.mjs",
+   "bytes": 4599,
+   "sha256": "be70f18829568816ffc220b8f089beaf5b3578870dadb0816cfb79a48079c556"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/outline.mjs",
+   "bytes": 6933,
+   "sha256": "8268999b147abe60a2255f67b7294cca4045c4f3ddf765dbca7d6a0c6c88bcdc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/overlay.py",
+   "bytes": 2064,
+   "sha256": "72a98f2732134a8c745b4104a4aa670d565f26180cbe993109a22d02fdf63768"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/packaging-density.mjs",
+   "bytes": 12469,
+   "sha256": "3fb0c6d33b4c2f6aa762811a701b8aaad496a2d818f50d93792ad297748ccdec"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/packaging-refs.mjs",
+   "bytes": 2827,
+   "sha256": "948923f7233af9a6b4dd803190ba779f1e1b331ade37bfd087deb23a0005ab69"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/picture-mix.mjs",
+   "bytes": 6784,
+   "sha256": "9f266aff4d17ae4b6aaa632578bfcd71ea975fb79f1dc21472cf2a634d68036e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/picture.mjs",
+   "bytes": 15528,
+   "sha256": "9aaeb0e67e383e8486b83bc8e23a32f357a467e4582a3a972425544a6d73b513"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/prerender.mjs",
+   "bytes": 4655,
+   "sha256": "fe194f0c97c6aa557cb323b5ead9d2fe4dc726d4e624e9680d6aa3ccd575ddcc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/preview.mjs",
+   "bytes": 5387,
+   "sha256": "8dc665510d6035489934e76f623a9491cc0f715694a5ee0fba1398c708f80169"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/product-facts.mjs",
+   "bytes": 3791,
+   "sha256": "589266fa8e5bfd0f401b209fd0eb450f7692dbed0c55fb05d78a230fc2a9ae62"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/redo.mjs",
+   "bytes": 1176,
+   "sha256": "bc0e112aa84f2ab775d214767b0d95a2ddc38ebd3dee825e5df7cd9000d72b03"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/ref-check.mjs",
+   "bytes": 10180,
+   "sha256": "1f7ba2f0ff2bcdf8f78edbd69af8ad27172bdae1ac61b7b5bae3066ed0df8369"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/ref-trim.mjs",
+   "bytes": 16084,
+   "sha256": "74f700db353b6f6a3bd0d707b2307f99c5215cb43898d575615cda48fb6901d1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/script-check.mjs",
+   "bytes": 5744,
+   "sha256": "365d77f880393b2ea13fe75815099979d855a7fc7eb7916f3538bd683379a3fb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/seedance-rescue.mjs",
+   "bytes": 7418,
+   "sha256": "3b3a24659f262b074d6c5338e8a5379ef8a3b1f914150c8e4aae494c1a288880"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/sfx-review.mjs",
+   "bytes": 1963,
+   "sha256": "a9cfd6e7ab4a65b8dc7c5acb97f0a1f3ba40e0c93552e6eb671dacbc5bf91b88"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/sfx-rule.mjs",
+   "bytes": 9643,
+   "sha256": "e5cad1812fdd250f47a034ba35105dc687600cebcf6030364ee1122c8c5eb7a2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/sfx_candidates.py",
+   "bytes": 12138,
+   "sha256": "b3a0e71e342da78fd09e1ba212e3058847eca4d8e253d1bce7815d53d2bb9bbc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/skills.mjs",
+   "bytes": 1647,
+   "sha256": "293d7ba8ff9d3e56d68e0b8bbb6f678a5c9a13480fc7e170db9023e413ea99c8"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/spoken.mjs",
+   "bytes": 16959,
+   "sha256": "83e8599ab739a28a09cf138135e7438e130f3a3738cdf853af2a45ee2cf61a54"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/sticker_alpha.py",
+   "bytes": 978,
+   "sha256": "c49955d6ff7afee7be4a5c48d82fc059f1f0e3d94d50f4b352179feb879315bd"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/storyboard.mjs",
+   "bytes": 11700,
+   "sha256": "357123b7910117d533b4cf16ea1d686505b188f61bf5acb061e5b0a5cb29f5e4"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/studio-check.mjs",
+   "bytes": 13063,
+   "sha256": "d50b7776dcd5422d6bcb8d43c7ee4021866014dea1b95506dcfbc1fc8983f4d5"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/studio-film.mjs",
+   "bytes": 10739,
+   "sha256": "e56e17da67a4667fda49c6ac33b427b0d20b30c31bee21a69da1f7280bc4d2e7"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/style-ref.mjs",
+   "bytes": 8963,
+   "sha256": "643c3b3f60dc6fecbe0e7443e2018b23a60a2ce1aa2a0d1443d4f8f0fd32cf35"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/style_ref.py",
+   "bytes": 28466,
+   "sha256": "b35773e3466f8129cf9b01cbffc3706965213bdef14a1425345aa7650b442008"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/text-judge.mjs",
+   "bytes": 7772,
+   "sha256": "4a49fb4e6ed2633b3974e3a0c46f45a34032a22283f3809b8f49b93c3bb8487e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/video-model.mjs",
+   "bytes": 2940,
+   "sha256": "5a434aa0b7697fbf1a5fd6a8c830b13dff2e9610c65f9cbe749e8aa20e64f5dd"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/viewed.mjs",
+   "bytes": 2089,
+   "sha256": "2a803fc93251f92b5e19a3fa36d4f618e85b425444e02a68a77fe5924f2780db"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/visual-types.mjs",
+   "bytes": 2480,
+   "sha256": "1366bac4d8cf1dfa45d55aeddccbf699c9f62a26c90dfec4d0c96cceda5b7255"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/voice-align.mjs",
+   "bytes": 24716,
+   "sha256": "f67d3bb542a890180f2b671bd7477c44a1190fee726e9d7a40fd19791c5bac64"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/lib/voice-cache.mjs",
+   "bytes": 7022,
+   "sha256": "d248e3684e0e02ba60c0c6550d8aaf173e7a1d376e1b0e225df7ea54cab1ac27"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/look.mjs",
+   "bytes": 9790,
+   "sha256": "c3cce885490479b53dfd4bcc79761b5bd5d27a8a87f0964a74f0cc66f581cd63"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/means.mjs",
+   "bytes": 7603,
+   "sha256": "4e3fa4360b044458b629875bca487023a8cde897c90b91435c9630c88750a81c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/packaging.mjs",
+   "bytes": 52554,
+   "sha256": "02049bbc8afc1d17a2a1668c9874ce1d2aec64c7fd4000f9c9541b57a421ffae"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/planner.mjs",
+   "bytes": 5143,
+   "sha256": "586ada0df851138073418e119eea272324dafbf91ee27c3a852d967787337938"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/product.mjs",
+   "bytes": 2350,
+   "sha256": "c3e14a17f5a380a26a1f6b99fff0a49a8b887ebcf23fe0903feb4b9418e140ce"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/repack.mjs",
+   "bytes": 4837,
+   "sha256": "449f9760185492d402c611cd3ca48e2f069e98c202f887612f14777d6aac161d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/shots.mjs",
+   "bytes": 21128,
+   "sha256": "fcf7c7c8c05d18c3036b3def39e1fd8c19fa347010e8af5c4222d9bd7bb40154"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/skills.mjs",
+   "bytes": 2281,
+   "sha256": "df04ff8c3a48c607b1e5465e368ee506dd81931c68e5b1412b92c673d611cefc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/subagents.mjs",
+   "bytes": 27882,
+   "sha256": "a4e75b9a4e36541f9678b755c5348527dde52b7e4556560644d00a384fe0d265"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/voice.mjs",
+   "bytes": 22668,
+   "sha256": "1f05aa81ce6b7cc933628e6e136e9b96f02005585c09c06f4ebafe80cbc73c83"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tools/workspace.mjs",
+   "bytes": 45587,
+   "sha256": "0b6551c9d45c9d038c6a186033da959138eb1ab724cce421715fab1acc2c1c95"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/agy-tool-check.mjs",
+   "bytes": 10855,
+   "sha256": "5c10a8238de8ad69fc8e7600e02696af894e271e65e5b9a603dcb4a4ecafabda"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/case-composition-card.py",
+   "bytes": 1363,
+   "sha256": "7923cf8821594d1374ba1b92633f5816026efcf002ef6b7a1ebbc66dd75a3986"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/case-composition.mjs",
+   "bytes": 13844,
+   "sha256": "17fa4aec1f4bd36927a900c45696574850d9293d2c5355c60be24733ac5b633f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/case-narrator.mjs",
+   "bytes": 18074,
+   "sha256": "b080fdb5535ff7a78c7d7fabea7b86622fd65e3137b62dce08d44dda13ebebe5"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/case-studies.mjs",
+   "bytes": 2444,
+   "sha256": "a8764c2ad3f821593ba62e1990fe3bc3f8015ddbe299b2102c882ecf9d0fc94c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/check-knowledge.mjs",
+   "bytes": 18557,
+   "sha256": "5b21a2e0cb98c60d41b91415953b05eddddfa69b1c75aa4654e10f0ad0c4a42d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/cosyvoice-probe.mjs",
+   "bytes": 3049,
+   "sha256": "794523cd33b6c7d4a2f32c76320e7829b5f047fb3aa10d4c9b13904d68db5f1e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/detach.py",
+   "bytes": 813,
+   "sha256": "fd20f3584e2c553c0ecd6a15afa1eddfb56b50b76a46d78f1ee3c866467d7c4a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/family-sweep.mjs",
+   "bytes": 25173,
+   "sha256": "4858a2dfe4f2b80f68c5382c4fdf564a86d69717e50fde096abd130ad56a1d05"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/film-agent-version.mjs",
+   "bytes": 23853,
+   "sha256": "c88feee96187aaf906b9a1c45d6bc088b0ca5404ce4af0568ab2f80dc80be13a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/film-regression-check.mjs",
+   "bytes": 7888,
+   "sha256": "f90e20b002a3a7a3479586b62d0508244e0469656541ce57603e87898dfef0c8"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/film-regression-frames.py",
+   "bytes": 7019,
+   "sha256": "fa2c148302745b95e488f69cb68258ffc077c94420f7114750391952f85592c9"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/launchd-once.mjs",
+   "bytes": 1674,
+   "sha256": "980d4bbb4556aaad8fc80ae230828ca6fc48c246a4edd56fc7df63ea0b03f09d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/mcp-call.mjs",
+   "bytes": 2542,
+   "sha256": "6c1151a7e9cacde0358cdd87ceb982f3089ad93615d1fabf98c8a79363a983fc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/measure-visual-cuts.mjs",
+   "bytes": 5010,
+   "sha256": "48bae635799540b1020d18e1e02517e65e7eb70ce56b60662ea15d858028d9ec"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/phase3.sh",
+   "bytes": 224,
+   "sha256": "88f1009c54eaea27c66f251a7c9f68f79cb01c43aeffd95fdf41e8e79dfc62d1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/preflight-v24.sh",
+   "bytes": 8946,
+   "sha256": "a4ae0636bc0f1ae329efe967faeab049cd579c565cb4729970686b33af429261"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/preflight-v25.sh",
+   "bytes": 5687,
+   "sha256": "e4640df356a956f2c44efa29d2342a6388786ebdf1183f7f1e467d405f2d9a11"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/selftest-align.mjs",
+   "bytes": 1597,
+   "sha256": "a9450d2f7710a393ebe7183cd11c7f9fd22ba625cd5ec0c91f072bd602a63973"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/selftest-v2.sh",
+   "bytes": 28688,
+   "sha256": "762ddc401331a2cdd342928d0cebed87106e8c451903e30dd927ed56501b5e9c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/sfx-review.mjs",
+   "bytes": 22053,
+   "sha256": "780a660626e74304566d6279abad1208a4b91032a7b545b7e4a09c0f0e9a30ad"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/sfx-rule-check.mjs",
+   "bytes": 1811,
+   "sha256": "ec032322e59016557f2db20ea6b69aa22fbb27506e48dfd7fdee6b2f0a5d4b11"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/start-v25b.sh",
+   "bytes": 3096,
+   "sha256": "724dc1f99b5e9a67533ef29505bd8de726b9ec4f62a7f994c45ccaf528c718db"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/start-v25c.sh",
+   "bytes": 4926,
+   "sha256": "a3a6b6ac2e635371c11724fa87c6a40c451ef6fb7003bdfd66f596fb90fbfb32"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/timing.mjs",
+   "bytes": 7693,
+   "sha256": "94bd7fc9940eaee03e0a542b29e0d3e47264c544e2cffe1b468b9e235024be5d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/scripts/tool-budget.mjs",
+   "bytes": 2109,
+   "sha256": "2b53f4f15b53291d6f96e1e5057d078d565e1eeb6cc495d87538cab378f77bf7"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/agy-brain.test.mjs",
+   "bytes": 29458,
+   "sha256": "4e2b2e7d48cd9f002a33ef387ab3714439894e33689a865d5981d4914b0f63fc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/agy-selective-compact.test.mjs",
+   "bytes": 5956,
+   "sha256": "b9a37f58057fcf45dcdab31a0408fd5088f35885706330077601ca7464ff15c5"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/anchor.test.mjs",
+   "bytes": 2755,
+   "sha256": "1c7c51686a6fa96bfc7d104b8d22553e150d5a16b5d4cfeb47ae082777f1ed1b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/brain-model.test.mjs",
+   "bytes": 4021,
+   "sha256": "350ee6dda765c8adf0c8a8d9992f6fe8c431b30e1eccf02cc6001d5978dee4f3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/case-composition.test.mjs",
+   "bytes": 9625,
+   "sha256": "8b3b37b6e9c215ff6ff47a3b1ea420b06d5a450f5e50b8ecf6ee3a16345795ab"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/codex-finish.test.mjs",
+   "bytes": 2022,
+   "sha256": "9652d7004d2a6348cf818153805365a9c17898e9882d0ac67d2a13fc479fc17f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/codex-tools.test.mjs",
+   "bytes": 5303,
+   "sha256": "14db2d57ae8edd1e2b118c0e39c7a938cde31c4944d8465feb00cc76d1d48ba2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/delivery-step4.test.mjs",
+   "bytes": 4339,
+   "sha256": "2fda7a04c07bf29c59e3b21d3f08bf1b2ad707372436bc148aa62c397588097a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/display-pairs.test.mjs",
+   "bytes": 5970,
+   "sha256": "4c94454f773148381d785fc8e8b0ad58b1e902d1497fd2522caeba3ab3f77509"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/field-limits.test.mjs",
+   "bytes": 1851,
+   "sha256": "63a26839824c452298adab9625d2df049a1b791c4e8e5e82fa6d3e0b46d909fc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/fixtures/crash-brain.mjs",
+   "bytes": 960,
+   "sha256": "bd857ecf56adaed039e6c932d557ffdec9d66a46c6750013ad8c53c7f7370766"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/fixtures/delay-brain.mjs",
+   "bytes": 487,
+   "sha256": "4ce9127b64342db829c77dd253768316792e1d814e2df229f20fc22cf165f24a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/fixtures/echo-brain.mjs",
+   "bytes": 347,
+   "sha256": "848287138f07acc00c799c7694c345849813496021111a8856da001b6a87e705"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/fixtures/fake-brain.mjs",
+   "bytes": 634,
+   "sha256": "6dcd06b1ef5c5a2ba56e4378f415525bb6d0a37a8524035387990adad2d60596"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/fixtures/image-mock-refs.mjs",
+   "bytes": 543,
+   "sha256": "4d0d1431e67bcc342c1345b53f486d6ff9409313d0d5ab9eb723b07d80a20d08"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/fixtures/image-mock.mjs",
+   "bytes": 1033,
+   "sha256": "83d30c11b19682846991f711361f9ff28aa98fa9b1502137c7993b0ef7c08fe3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/fixtures/industries.mjs",
+   "bytes": 2931,
+   "sha256": "103d507e7a67645f668e925a478f6bc8af9b6e6b1d7281b07af8bc663512d80c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/fixtures/judge-mock.mjs",
+   "bytes": 361,
+   "sha256": "843679c6f5600579448dad042fedaef7f593929d19584d6c6995b02b804cc619"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/fixtures/neutral-case.mjs",
+   "bytes": 6132,
+   "sha256": "f053ef33fb702d849b9eb50b17d0a38c690ea23ef85e77ee90bbaf626e5f7a7a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/fixtures/ref-check-mock.mjs",
+   "bytes": 907,
+   "sha256": "3360c06dec9829ff47f115dacbdae3ddf4b41222ada6bd820b0e0cbf4000e9bd"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/fixtures/seedance-mock.mjs",
+   "bytes": 1247,
+   "sha256": "08806b48257c02d24e4491a096b17c8f3ffd8535d0dc837d854e710094ab47d3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/fixtures/wan-fetch-mock.mjs",
+   "bytes": 2981,
+   "sha256": "823ef5c39fa3a41f5f370ebb6b952e1f290706afa86ce858f8e45f0c6d6ceb40"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/footage-search.test.mjs",
+   "bytes": 27961,
+   "sha256": "22b07f98187397881666fead4d0ec1feab5d5e5c3690a51831c10ad95f054fbd"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/generate-recover.test.mjs",
+   "bytes": 3482,
+   "sha256": "d3a0a6d25ae212ff7723bcfd3944d44100b3ae98a70abe8e895d37e2034a1dc4"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/judge-batch.test.mjs",
+   "bytes": 1874,
+   "sha256": "dad2c26f1203b833d839597ea391f62dd981b1d906dd21cdb9b5c4616e75ab71"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/kickoff.test.mjs",
+   "bytes": 3441,
+   "sha256": "e89ed669c277769123448375cec97526b02c8197c2bf74bf8189c7d0253743ef"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/net-resume.test.mjs",
+   "bytes": 16923,
+   "sha256": "293a5f70623c513c045a446087fb5f31f12885198795a0ca70b35b9463f123e4"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/outline-blocks.test.mjs",
+   "bytes": 10781,
+   "sha256": "214e87d1f635eb289b6b0b95cc7059970e71e3108159016d9a29f7ee7435f1a0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/packaging-density.test.mjs",
+   "bytes": 6921,
+   "sha256": "ad9435114d97da6e49f48449341d1e00f94391b752ee6a56216c8d3de43ea7fc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/picture-mix.test.mjs",
+   "bytes": 7034,
+   "sha256": "3a3a10bf1dba6b45d2141df4cc48f5f15aa7f12e4c4a6801f375d0de9fa7813e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/prerender.test.mjs",
+   "bytes": 4517,
+   "sha256": "926ab69c5e34727e73728bc893401d8101af7cdb0752a16f809f8f59829464a7"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/redo-limit.test.mjs",
+   "bytes": 1515,
+   "sha256": "d0d4fd689482bf75c8d4c726437f387394a09fc93985b64778d18f8f2a3302b5"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/run-stop.test.mjs",
+   "bytes": 2074,
+   "sha256": "bacf24eb4f2808dddbf0d8b66b832b160ab2d25ef2c898f6fe8c5f604e511fbc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/seedance-rescue.test.mjs",
+   "bytes": 2900,
+   "sha256": "824730071bdd5bb4f84da46964d91804f43cbbbbcd7c1cc9d51c47d2e356d850"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/sfx-rule.test.mjs",
+   "bytes": 4672,
+   "sha256": "0bb764b6c74e707429abc3adeddb4a73860c775f5cb392224ca6e1441ff74f7f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/storyboard-fields.test.mjs",
+   "bytes": 1503,
+   "sha256": "6236cdd035c5adddb785d7b88949a1fb1469cfeb123cd6427d7d22b77ace488b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/storyboard-stats.test.mjs",
+   "bytes": 5426,
+   "sha256": "7058bd376a86b726deca67819d2340141e82f7636949a06835499081f9462890"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/subagents-async.test.mjs",
+   "bytes": 3608,
+   "sha256": "6e33398902ec109c4a128b9602b01064c9b58ac21745b5db1337c4ec3b867394"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v28-composition.test.mjs",
+   "bytes": 15055,
+   "sha256": "909c70c74a7f19c1e9c0886911ba691a4284375f0b77472cf3bb5c0e8e6b2bc9"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v28-layers.test.mjs",
+   "bytes": 5161,
+   "sha256": "a873666dc928a78950db1d62b2aef341bf61d3bfa95d38691f740786bf12458c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v28-visuals.test.mjs",
+   "bytes": 13138,
+   "sha256": "8decff661431cb4e1facb8131c93d7cc0943a5cf71c1d2ee7ccdcfc7cd270d78"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v2931-replace.test.mjs",
+   "bytes": 9984,
+   "sha256": "0e76b77049e6a5236ab2fdc9740a5c861755b231cb10b106ceef794391e607ba"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v2932-packaging-outline.test.mjs",
+   "bytes": 2498,
+   "sha256": "46861e8ae71d5420a6024e054b9512886d90619434253e0f9ab4f713087b7f2d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v2934-step1.test.mjs",
+   "bytes": 9716,
+   "sha256": "d34b136419543b71235c0915bc95dfcd0ce59862614999edf2a3021d8b73a023"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v2938-auto-generate.test.mjs",
+   "bytes": 7525,
+   "sha256": "c8fca270beefb3b2db084eecd788d70e38803b00246541fdc279969bfb33efcb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v2939-key-text-dwell.test.mjs",
+   "bytes": 2573,
+   "sha256": "9975b74e299a5639ab083896d02c615de7cae47854c68f2433a2b1e007182a1b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v2940-case-reading.test.mjs",
+   "bytes": 14610,
+   "sha256": "8481da8bc09ff0d63cab551847f5560bf2866d34318faf396f14228efd9ac8fb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v2941-kickoff-case.test.mjs",
+   "bytes": 8745,
+   "sha256": "e00d1df3dd0afef5054d795751b9f229ed7fc89273b674196fed38c9cf507b41"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v2943-visual-types.test.mjs",
+   "bytes": 3736,
+   "sha256": "83503ad93f8fb3595962a8edee5849d5372546783c4e7bb15a8304cea1faecb6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v2945-packaging-film-practice.test.mjs",
+   "bytes": 5007,
+   "sha256": "7486ecd5bde147cc17748da375031fb4efcb46a83c099ea3a38f00044c559b8e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v2946-composition-attribution.test.mjs",
+   "bytes": 9235,
+   "sha256": "b0a52c6d35d5327ef31dbce216f430c977ba387ea01c6f123deecc43e00f2573"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v2948-writer-no-note.test.mjs",
+   "bytes": 1191,
+   "sha256": "8612371ab656e9a4a04a370e28b09fd9387dd73e429495da5bb1ec55bd1c97b5"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v2951-outline-chunks.test.mjs",
+   "bytes": 13136,
+   "sha256": "2dec3924250faf2693700e0f0bb06820e6161a13d14c8661bc35d72310d79dd1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v2952-malformed-recovery.test.mjs",
+   "bytes": 17370,
+   "sha256": "ec073b20f87f69ce6e7e5094f6c318a76cfa01f48e3538a73cfab25943e29a3e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v30-families.test.mjs",
+   "bytes": 14994,
+   "sha256": "4fb6fd9142bcf5b15fc96483af3cf875cd14588c9c8c5eac5c2a59c8dfe739c3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v30-steps.test.mjs",
+   "bytes": 4998,
+   "sha256": "d39342b8da19db36be98f56a58e9530d3532ea98e71d39ececc51b1b91927b60"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v305-dispatch-fixes.test.mjs",
+   "bytes": 8701,
+   "sha256": "9eecdbec0fb814c02bdac2acdf565ecfe1b94349bac80352bd5042d138cfb4ee"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v307-style-ref-crop.test.mjs",
+   "bytes": 5731,
+   "sha256": "d68924916cb8a87c0b7d89f79522229680b538b018123a7a20c9ae94d1833c63"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v309-resume-artifacts.test.mjs",
+   "bytes": 5966,
+   "sha256": "4bb4f47a64aa2a96e6458d54bae67f56c0dae28d490f60764c820674cc28b051"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v31-followups.test.mjs",
+   "bytes": 10163,
+   "sha256": "31580c076a17ddf15ebf4341a4d901da26f23bd1decf5b2ddc339215684aaf52"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v311-stickers.test.mjs",
+   "bytes": 8607,
+   "sha256": "5e2d4c6fb5e488e7f11aa9c996c1a79bf5036715ff14e7181ab3cc78cf79384c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v312-style-ref-no-black-rule.test.mjs",
+   "bytes": 4015,
+   "sha256": "17fcf586d80ae8f277336c8ad79160b0d011b5179f593822ba443293caf869b2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v313-no-footage-library.test.mjs",
+   "bytes": 3955,
+   "sha256": "1eff0b91efd7473045c2b5726993bf2547a6954b91bf2dfb0e055e59c36fe50b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v32-agy-refusal.test.mjs",
+   "bytes": 2989,
+   "sha256": "2e3e1a16cddc1b9e36e01c8cced8b6ffc8ab54e91af0359e1222e82ed5882203"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v32-build-error.test.mjs",
+   "bytes": 3049,
+   "sha256": "229171e8c29e8150e3e7c0679dff7af6372c64f93e0dd935281eaadd89234dd6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v32-case-narrator.test.mjs",
+   "bytes": 10532,
+   "sha256": "c23c450b70d03ea16e6e8ce5b6ee9574d4f2b73ee7ab1662d0a5f84b239d80a3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v32-concat-params.test.mjs",
+   "bytes": 12440,
+   "sha256": "cad054f2e9dbc14e7b998b7a3b954354c9e82ab15360451a33380a71038e8cf5"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v32-cross-industry-rules.test.mjs",
+   "bytes": 12605,
+   "sha256": "423efd91ebb79765858c4c620590733745f5a63d9f7d6fe4b2a8a12d32677304"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v32-five-industries.test.mjs",
+   "bytes": 3619,
+   "sha256": "c4c28e95eb66348b7ff33d1d58526171fea534eb149a2a8e0f4a84154b152470"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v32-from-base.test.mjs",
+   "bytes": 11304,
+   "sha256": "41d94891d3e6973c30c6176a9cd949c35cd9a36ba1360c612543e0da82bd19cd"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v32-generation-flow.test.mjs",
+   "bytes": 18822,
+   "sha256": "cb8b66922aa5016d2086f644051c093478c1cdff424e2bc74e90d70235462d37"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v32-generation-pack.test.mjs",
+   "bytes": 23932,
+   "sha256": "fdf86aa6dbf6042aaf06e72e4b605a08c6b96de71158085fcdc38a91728f4d07"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v32-product-packaging-rule.test.mjs",
+   "bytes": 1121,
+   "sha256": "97ce449762635ab59186a1bc3dcad2b2983a14628e586ae6206290918d0900e7"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v32-readings.test.mjs",
+   "bytes": 5037,
+   "sha256": "ecc252e4d491febeb9271876967854b040a8144fe7da906e9a5d92e002d536e1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v32-spoken.test.mjs",
+   "bytes": 9884,
+   "sha256": "0a773b2daa77dc5bd33f4bb72b698789caf43bf2487c0e04c4ced7bb33f4e186"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v32-style-ref-clean.test.mjs",
+   "bytes": 9801,
+   "sha256": "4882fd5754d72f06bec7dba4de3deae477d9a1295bf733a245923b402bc22f21"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v32-swap-rules.test.mjs",
+   "bytes": 3744,
+   "sha256": "9015ebff9fa4b6a67d8c7a5e66c6549d04f429e8948fef6521b90a28098e482f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v32-swap-shared.test.mjs",
+   "bytes": 3278,
+   "sha256": "9ce4e40a7c06c44607a5fc274e247a2fc9ea86820aa3f2aa7ea007d5bfd5488e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v33-codex-spawn-error.test.mjs",
+   "bytes": 1681,
+   "sha256": "3be18af91a5949f395f8aea59920a4dc40207dcc1416df10fa48a507985208fb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/v33-footage-composition.test.mjs",
+   "bytes": 1519,
+   "sha256": "92ca2d800f3f2333da80fff4a4cbc7572b4f73f01a59a33636230a66dfefac0a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/voice-align.test.mjs",
+   "bytes": 13328,
+   "sha256": "1f4fce3c72e8c7954017cd074f1f58c36ef314076b19ea05b3bf542edc7bd65c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/voice-cache.test.mjs",
+   "bytes": 4024,
+   "sha256": "6477a3d4212f70f221d5aeed3b8659e1a50f8dd2e9f7387d3c11f5a52b3df625"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tests/wan-video-path.test.mjs",
+   "bytes": 16881,
+   "sha256": "4d2e0ac3a50941543a9d70fefe298fb4ffe251a0eeb8b6b431ccd473515670c2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/case-facts.json",
+   "bytes": 58780,
+   "sha256": "47acb392e70362e20fe875609883aabe1b131be3173f19a7f4b02cb46382d4c1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s001.jpg",
+   "bytes": 99319,
+   "sha256": "631bbda079c6442549a7cac778a5e000b359132d386236aa5233f5d7cefdfb51"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s002.jpg",
+   "bytes": 101655,
+   "sha256": "122514d1ba7845e973c981ce552030d0dcce2d367c0de4890d2584e7a24ae73c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s003.jpg",
+   "bytes": 21660,
+   "sha256": "f9b5a9e68aee2f6e9e8fdfd898a03bad37f361961ff895ec88889394cdec8535"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s004.jpg",
+   "bytes": 67231,
+   "sha256": "36b5e5909d24e4f37f245328ebd37665f8769915a8fa38f1da4ba96e45ba2b25"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s005.jpg",
+   "bytes": 36686,
+   "sha256": "120325dba774d894dae627e1b28148a52813fb64b3f73802da9522d6a6d56cd3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s006.jpg",
+   "bytes": 79599,
+   "sha256": "73d6a9d4bdb38b6d61d3f839b9f3bbb5df7d6f927c006afcce2191c15821404e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s007.jpg",
+   "bytes": 107891,
+   "sha256": "8864235f5a63a214c4aef0f13dd88e49af94e895896ac6d71971a9bd6c4e9730"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s008.jpg",
+   "bytes": 51321,
+   "sha256": "f963c56de00a83e5070e0ec78425eac047dba6b4f64e513ef59c1ccf9db776cc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s009.jpg",
+   "bytes": 23007,
+   "sha256": "6f55eb789d97bf1724309dfe255d48bf4c1bfba719bc46931b955be8a2c914bb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s010.jpg",
+   "bytes": 59385,
+   "sha256": "b17819eeda20730ec855154dd2d9e8fca1b2976385b96a8494d6efbb2de24da4"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s011.jpg",
+   "bytes": 59678,
+   "sha256": "87bd262ab875006f35ad947847470daae28abf17b8d2360826fee7c0c67f952b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s012.jpg",
+   "bytes": 167120,
+   "sha256": "c275232f96a40aa36f63a1f4d58752c0eaee0ed6ad3ee0064ac3dd43144ee87d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s013.jpg",
+   "bytes": 50220,
+   "sha256": "25ac4edc9ff850aca4c9c1e821ce2d28c8aba12832fde59cefa1a74b82999598"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s014.jpg",
+   "bytes": 69844,
+   "sha256": "113c98c05f7261203c67b281600ecacecf918f15c4c7aae361daf55e4fc73e85"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s015.jpg",
+   "bytes": 123177,
+   "sha256": "25c42fedecccc339d827e2baab890ccf3ac497a478b816f0750d32f28c2ff977"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s016.jpg",
+   "bytes": 134190,
+   "sha256": "ce0addc122d44d9121fe878693372aed563e3c660ac85475b6e049a64ad3ccdc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s017.jpg",
+   "bytes": 55044,
+   "sha256": "135adc51602cd6ab56d0cb5435998d32de6cbec33a001cb02f3eb3cf7e651d0e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s018.jpg",
+   "bytes": 22517,
+   "sha256": "3e920ae09a0c9e513f7d1295ec967a24070d1ba8d5a2152417037d2f1c1f5736"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s019.jpg",
+   "bytes": 189206,
+   "sha256": "96d57d37e114b8f4e0a266da4e1424a8487f044dbb60e35397a4c6e9a65381b5"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s020.jpg",
+   "bytes": 107534,
+   "sha256": "13b98e5be73d67ae792db4040936305d8c075b335c1a7b22d2fae40470deb7aa"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s021.jpg",
+   "bytes": 19909,
+   "sha256": "ca7617834ad46ec973bfe7ac9ca37742a89c5816544c33c6fc415f86b515292b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s022.jpg",
+   "bytes": 45921,
+   "sha256": "ccf70c2de662f3444b805a0c571378a9b1c5f66a5718049278643f6c7a41c366"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s023.jpg",
+   "bytes": 79790,
+   "sha256": "3721d4267726a8af37b0f23f3350efec8eb6205919caa9904d3fdf2d959fee92"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s024.jpg",
+   "bytes": 35448,
+   "sha256": "7d6b7c29eeb48a612e02a260dc18036a736339882ddef4dc08bd18f60602abd2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s025.jpg",
+   "bytes": 37428,
+   "sha256": "40d87ed2df9c45d39f8e93888459786d58ee5a344fff996cfbbdd2a237c36616"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s026.jpg",
+   "bytes": 126028,
+   "sha256": "e92088119e7c3d1cd7773fbb014d6b2a62c65bb52250b8c973c9221a8ef2317a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s027.jpg",
+   "bytes": 40524,
+   "sha256": "721a0dcd649bfef38490cda8ca45ebc1d8e328bb1b22940fc97cf0d9dc8f84d2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s028.jpg",
+   "bytes": 38826,
+   "sha256": "cd15fbceaaf09f0549e2d8ef014be8a0ab96b0534aa16af98a3164ab92ac29f3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s029.jpg",
+   "bytes": 22174,
+   "sha256": "def4c9ebdb42ac63ba44d4a17fe20b0b823e5be5d5b313d61007a2595244f7e7"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s030.jpg",
+   "bytes": 65090,
+   "sha256": "25107157b9048937c8f13b23d81640d7bbda1b7b4e8da61f3b85fecea25cccd3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s031.jpg",
+   "bytes": 48196,
+   "sha256": "7573cdfd25db96d77c766c59a169076ec647777e318f850281e5abde667b843c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s032.jpg",
+   "bytes": 174847,
+   "sha256": "51d4245f5f12bc7fa7d3a74d99b211647f8b283d84556fa683c5ce31bb588bd3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s033.jpg",
+   "bytes": 18694,
+   "sha256": "f6d4b55fffb1db5b51ae1feb880064a1adb7923d2cccf01359b329e660166885"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s034.jpg",
+   "bytes": 52947,
+   "sha256": "dde4f388d251b46231bad3527d6d454bafbddd181f3d0de721944664178e03a5"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s035.jpg",
+   "bytes": 35632,
+   "sha256": "c504728b89b75217b1f72f67bea4bb2d7800721746b58dba9a25ecf9b29a2e51"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s036.jpg",
+   "bytes": 28594,
+   "sha256": "e77f38893e9909cea83f478521ddb823269d1e1e3367b49d1a53edbc797d7caf"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s037.jpg",
+   "bytes": 41578,
+   "sha256": "c0b739761469dfb50e4e97b5470c375ca24832d5c511c60b44c69cf3397889bb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s038.jpg",
+   "bytes": 17489,
+   "sha256": "d19a74d49044910fd0d4bb4fd6d401ae2255fb11ff6fe8b67dc81efea0a8b036"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s039.jpg",
+   "bytes": 124073,
+   "sha256": "be4feaa8f043b2280f212e4a72f38fa766327d481fd81dbf7ae0a7d68c0cbd2b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s040.jpg",
+   "bytes": 52613,
+   "sha256": "f493961b05bc3cf8d726fad36cfde8d23ae152a09e0b9f178f7c1d01f7d073cb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s041.jpg",
+   "bytes": 20984,
+   "sha256": "2fffcaa1a035c0072458449b39d133a8eaeb69468f5be0cc7bae78d726da2024"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s042.jpg",
+   "bytes": 47423,
+   "sha256": "28ea77155da3ad0a3b25c3072af213868a5662c527daa4351eed3771be3ed3df"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s043.jpg",
+   "bytes": 43292,
+   "sha256": "369ab200407d55aab61902793a4c01e71dc356958421a375f472894a4f410a0c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s044.jpg",
+   "bytes": 30289,
+   "sha256": "b303d33e1ebfd65960a163ea5c690708ec4c4a0230c4c80e16bdf7b83785ba9c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s045.jpg",
+   "bytes": 162775,
+   "sha256": "1a82168fcc8b4c66c53bc234fbf61a6ad125b2f87f03704150fe28251b118edc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s046.jpg",
+   "bytes": 112494,
+   "sha256": "eb53c3d6abfb1f3d8920ad292a1fefe83e9d40e29034f573b0ece805dfbf05e9"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s047.jpg",
+   "bytes": 16465,
+   "sha256": "1eeaf781ab748516097129cc9021ca2112a69cae41b0c972d26f73b31db917bb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s048.jpg",
+   "bytes": 100745,
+   "sha256": "7edb042f326c1d602870529dd2a0a7a4224484cce787acd7143ac6974ff4250b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s049.jpg",
+   "bytes": 18418,
+   "sha256": "6069ac4a59f7601b94b25e3d5c4355477782500387a65be1b9d61daebeb34d0a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s050.jpg",
+   "bytes": 45417,
+   "sha256": "e4f0f5702ea197f2f5634a63d4a72a4a5a81199de4d34697e3811235fed69f33"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s051.jpg",
+   "bytes": 75114,
+   "sha256": "52afb7788e75a0c5f14ffc8a8f4d0e97b93f7f40097127b99e0ad8a6129ba781"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s052.jpg",
+   "bytes": 119583,
+   "sha256": "037c3a7eef47fe8e98275a3132df8707bae505e0284e7c1d67d7afca6f71c2f0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s053.jpg",
+   "bytes": 39601,
+   "sha256": "630f35a91b8327430a4da6b00503ccd28abb9a267b23e1fa310639d03fb1ab03"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s054.jpg",
+   "bytes": 72603,
+   "sha256": "c9d7ee903f0a60b90cd6dc534e998b06951a26069f005a7736761600c17ab00f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s055.jpg",
+   "bytes": 94998,
+   "sha256": "fe5649308d7394d5e2f64e365005d29a13dac6628924170510a215a03d63ad73"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s056.jpg",
+   "bytes": 32104,
+   "sha256": "f7db718b9311cd30679cd13f6ab00f5ce7ead788c11031687fdb771bbec424ee"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s057.jpg",
+   "bytes": 34049,
+   "sha256": "d73125e366c7f300ef16a19f6ec5b0e078c23b1c8560f66a66dfb086226ba1d6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s058.jpg",
+   "bytes": 64738,
+   "sha256": "54ec191dcebea628b1c45d0229c54cd8fe66e5a8defbfc7e13a8a12504b99a75"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s059.jpg",
+   "bytes": 57573,
+   "sha256": "389208ae45652db8be73162488f896500174c46011fbdefc144459a35b9d05d3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s060.jpg",
+   "bytes": 182408,
+   "sha256": "d51872b212624af6e2e7dae81636ac9a8ee166b953cae0d7a6b713d9c5c29b17"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s061.jpg",
+   "bytes": 29585,
+   "sha256": "a38fb29882d6f7ca4dee1b38d5ecd1e34a6492b1a845a156892f388a30287e21"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s062.jpg",
+   "bytes": 28057,
+   "sha256": "00dfdd5c9f3c4e8118bd311c4bc9284f7a5324994848638ed6c1166c069cc0d2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s063.jpg",
+   "bytes": 32303,
+   "sha256": "78b1ead32a087a1c5a63f0bd857394867664b5fe6efcb78558811bd6352df255"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s064.jpg",
+   "bytes": 22583,
+   "sha256": "7e2d356e602fe6e17b7284cd621f2b4b875ff04ac926c470e63fd02d624b0011"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s065.jpg",
+   "bytes": 23313,
+   "sha256": "e561eb5142c5fe2b402506a0a66a2e676cb2a5d76083416b9dc51564d459c00c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s066.jpg",
+   "bytes": 54192,
+   "sha256": "fcd0a953ae61f28e65eb54fdb0c023ad8031225e34666d426677f1a768edf9ba"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s067.jpg",
+   "bytes": 64450,
+   "sha256": "01938cd7123592b247fba87b1aff5dce2a3ed31da4a1132a91433ba3f7b28882"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s068.jpg",
+   "bytes": 22443,
+   "sha256": "3d71a85171dbcef78a7a8f8b35c3912992001ea371685b782ee984b5c5daf290"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s069.jpg",
+   "bytes": 34819,
+   "sha256": "7ac2206b4e54a77ad3360da5e20e8ff81f61944bc218d0eef0c9a21bbf5b8467"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s070.jpg",
+   "bytes": 24117,
+   "sha256": "c84c54832916a6b5eb99ab2a0114560458037f8c28be015e52db43e5e452a95f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s071.jpg",
+   "bytes": 165941,
+   "sha256": "46e54bbdba35a9a6870c18000e534bcf71208a96692802a63a0a8a020e9e55e4"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s072.jpg",
+   "bytes": 121076,
+   "sha256": "8449f35828030ff4270680d537f0e78e6d17c6f97da70c1a27cab1c8516b962c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s073.jpg",
+   "bytes": 149564,
+   "sha256": "8e4f2fe3b1ddd4b28e9d9365d4e90598b7c2df27dde4b1814455dcfa2635cea1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s074.jpg",
+   "bytes": 147534,
+   "sha256": "5ecb9829e21e6b5065213744344c42f5a69b1b4f208c1dec1d61e96d8de61bbb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s075.jpg",
+   "bytes": 38578,
+   "sha256": "436e20a7d06b673ef791c4533980537d1e5d84739b1ffbe5a19c59a3813e13bb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s076.jpg",
+   "bytes": 41228,
+   "sha256": "c9cffdfc8416b5dd074d9e7aa9680d60a9d9400b1fe18f2ea2aac76d3de61c57"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s077.jpg",
+   "bytes": 95342,
+   "sha256": "228024fa0a2f57446249a222384a1e283e1dc65939a9769bf4b3a62ece2fbbe3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s078.jpg",
+   "bytes": 137780,
+   "sha256": "15ce3fb56d77007f00db835486984db97cae1a84367e5d0ca263c89b49c17ff3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s079.jpg",
+   "bytes": 153104,
+   "sha256": "f522f1fd85ddf89fcd90e3e5b7c666e4926fd3ba25e694bf4a8d14fd6d705fd8"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s080.jpg",
+   "bytes": 164408,
+   "sha256": "5fe6e741bbd00d9edfdeb464d1bc60765a477795e19f10aadce725e08f9c9564"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s081.jpg",
+   "bytes": 136629,
+   "sha256": "b9ab31d4148ddd28010480f06e3e22f2190fb5aa021928c9de25d911a03ca06e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s082.jpg",
+   "bytes": 81379,
+   "sha256": "5fda79411aab484b1a651b41bc6d14bf7c324f0b962a956da12295bba8d749fe"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s083.jpg",
+   "bytes": 163152,
+   "sha256": "e477c78f63903029da9fe8b9a7a1bb75bb450ddbfeb5168a8d1aec3b2097c25e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s084.jpg",
+   "bytes": 41231,
+   "sha256": "c8679b1d567922932157b5d4b6364c79fcf21e1376ad81a036f043154307aebe"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s085.jpg",
+   "bytes": 44400,
+   "sha256": "e439861d4d92cf73c1ae20ac01faf7f0ec807baec95ff83db6532da3f3673ba2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s086.jpg",
+   "bytes": 26966,
+   "sha256": "52aaafdb7f55a38fa0b6e7024e58459340f942d2f47906b5e9d7fae5f9ed2f2c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s087.jpg",
+   "bytes": 96861,
+   "sha256": "acc34e759df7a9520a1c5e590798496c73480bbb69a45a4de7a0b7b9b795f531"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s088.jpg",
+   "bytes": 20162,
+   "sha256": "151d3ce929ed0e0427a304abd45083f7cbd72f6b96ce4bf2196c7e9439db1e5d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s089.jpg",
+   "bytes": 123556,
+   "sha256": "79c0bed6b437ee17991873a4ef99be73a5ccf0fe9d49d74e3a8a0a3245db4998"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s090.jpg",
+   "bytes": 37524,
+   "sha256": "226c54fe61a9fc62753efd243923b68b48fa3dba98350497b1d1de4df712eaa9"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s091.jpg",
+   "bytes": 58661,
+   "sha256": "70b1a2cad6d3a085d3b6344319ec8521b6b8809e0c4b308d2e26fd60033017b4"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s092.jpg",
+   "bytes": 66067,
+   "sha256": "7941b9f3d357bedd7c4a526b2d7716630b7602f51095f7cec2c7877300a3b86d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s093.jpg",
+   "bytes": 123101,
+   "sha256": "7d4c962f123706d8bdba65b5a770cc8658a18acf7b502420caf738fbbaa7ddc6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s094.jpg",
+   "bytes": 67446,
+   "sha256": "44d66f680aac2b5afcc218a1ceba935a31298935c69ed89d2568aea996b160fe"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s095.jpg",
+   "bytes": 139807,
+   "sha256": "c977eb5bee5d633d7b12e382c1fd8bb6d4397affab27e73defb8d8ffad39e634"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s096.jpg",
+   "bytes": 89318,
+   "sha256": "eab4ca4cb15eaa71b2686885b3cc1b9884539790dd7a47d88a82c046d737328c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s097.jpg",
+   "bytes": 129419,
+   "sha256": "0048c55a3794e89141fe77ac6095932b3d7f176387d42e72977ff69a61382640"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s098.jpg",
+   "bytes": 122138,
+   "sha256": "eb2ccf8f4f78a6c99aeaa2dffd1388895862ab3058f2b8b18a15df0dccfeb1ee"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s099.jpg",
+   "bytes": 29238,
+   "sha256": "0cbdb9192010493c420649e733f7032a5b8fff270f3b4c647c3e0d040c8580a1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s100.jpg",
+   "bytes": 130643,
+   "sha256": "34e44f8b3774ca9da104ca1b6d3be8fbc5e866616845b2a138463420323f9ecc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s101.jpg",
+   "bytes": 21642,
+   "sha256": "1dba5e7c146ae9f8b0451bde802d4ea828ec6830597d965ac685390d70deb620"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s102.jpg",
+   "bytes": 21489,
+   "sha256": "7e458512bb6e3a145203ff41f257549483f1a2572cbec456f58ba416a73204d1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s103.jpg",
+   "bytes": 44981,
+   "sha256": "fb044d6866d86a17cf46f44d426bd0ae03787c1cf1e1b3e2e4f2688646ebc8f1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s104.jpg",
+   "bytes": 162676,
+   "sha256": "56a57f16b7e6219e76ed3e6d03467991ce8734036d0eeeb2deec70f3558bfdde"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition-work/strips/s105.jpg",
+   "bytes": 151487,
+   "sha256": "8860e76482d179e643df4f27e75ba7ab294f338be60f1dc92d867b2a3b285602"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/composition.json",
+   "bytes": 223329,
+   "sha256": "2081795ee13955106891f88181460098978c6a4e50fc679261fb0d02b5e897ed"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/narrator.json",
+   "bytes": 2236,
+   "sha256": "4d4c4cf505aba1ec544c5efedf50d6db461e4928cfd45f53fb5f48bd173946a0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/sfx-annotations.json",
+   "bytes": 3168,
+   "sha256": "8b81fdd22e27042b91f9a44f07fe8ed00a296dc3abf7096d3458194625684cc1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/35098068220/visual-cuts.json",
+   "bytes": 10418,
+   "sha256": "f1faac2afffbafc26b5f284485f657335f19a1efda27046f8760c38d787c3b44"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/case-facts.json",
+   "bytes": 57194,
+   "sha256": "e41b8868fcccbb10a26ceda638f73d5c80d8a4ae3f4f9a542729ed78def822ea"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s001.jpg",
+   "bytes": 34440,
+   "sha256": "002a7d288b1ff57109fc4359924305d0105a3cb7cfd70f3e728bc745dd255961"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s002.jpg",
+   "bytes": 46507,
+   "sha256": "ce6fdad3cf8fe88c2a3d1662db6c2bb540398248aff217c8bf10d0ad7b7af46a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s003.jpg",
+   "bytes": 45122,
+   "sha256": "73ef260c1710c569d02dd42e4f4a94f72d22eda99e128075bbc15e7c5e9b5401"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s004.jpg",
+   "bytes": 41095,
+   "sha256": "5f4bb540d1ab422f22d7b2d13b4ab928db8ee51a94b468a3f0054c1ad98b438d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s005.jpg",
+   "bytes": 51555,
+   "sha256": "3e92a5619defec5f9af0a00c97352389c2c1fc5f5fc7254e12043f273a4d8321"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s006.jpg",
+   "bytes": 46741,
+   "sha256": "afc35018c723bc95888e532c645356bf39eea6b855591574b92960a21f7b6360"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s007.jpg",
+   "bytes": 65186,
+   "sha256": "5a8a8620270ede14d8c3fdafb66ab36ff86fe3a96e853abf1b6b724ca6b524a5"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s008.jpg",
+   "bytes": 63530,
+   "sha256": "3129a5b5797d3f6a1cdc4b7652a81509713a3777ebf8f48dad121fcc5adddb66"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s009.jpg",
+   "bytes": 44095,
+   "sha256": "f0cad98659cce2b1e6e7622c06678395293bc6abad29749a6e336d39c478f818"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s010.jpg",
+   "bytes": 48398,
+   "sha256": "683a7392b4351e223cc51ff25f456c01bc3971e0538949687f304a3c56e493cf"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s011.jpg",
+   "bytes": 128867,
+   "sha256": "1c18c7647324be716d7ca231bc63d0bf95de919e4bdbbf8a90c4631b2622bde2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s012.jpg",
+   "bytes": 85118,
+   "sha256": "6db42ad920241dd2fc2ada613260a480f0ccfab06b7056b488990947d812e241"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s013.jpg",
+   "bytes": 33657,
+   "sha256": "7f226a264f28dca1575eede5987e86cb1269bb2eb696ff6c62d081f2a2878cf9"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s014.jpg",
+   "bytes": 47390,
+   "sha256": "13a078f77f26eed475026789eb715288bbb39b50f72d2823bbed3df97575071d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s015.jpg",
+   "bytes": 96019,
+   "sha256": "c4c7240c8e034b78cb78ce21857b326b8c052470a424ef7a9d6188a9460f5c16"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s016.jpg",
+   "bytes": 33322,
+   "sha256": "c2d0646d25edcd875bfb5bb8d891cd9aa66ac21a6c107154d310f11e5b004b83"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s017.jpg",
+   "bytes": 17490,
+   "sha256": "877dd3e584aa2480807c7cfd7c2b3b0a4e4120f9008c3f3c4334a8ba9f05c259"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s018.jpg",
+   "bytes": 34723,
+   "sha256": "4fba60f330953cb91876b4fe25ca5e92ac47dace453c68124ff4c81a4dc99606"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s019.jpg",
+   "bytes": 65599,
+   "sha256": "5f41feb480f184af758505bb48e5a302d03db9729f5f2a25fcd3541e7f68edc0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s020.jpg",
+   "bytes": 49337,
+   "sha256": "fee86800da9db98de1473c4ae11e2a947136a0df50715253398cb898b389313b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s021.jpg",
+   "bytes": 71453,
+   "sha256": "c6220f43385c436918110bd8acfa1a1deb7080f19aacdab1bd26b4ddccd0366a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s022.jpg",
+   "bytes": 24816,
+   "sha256": "cb50a75240741ae0094ac49816ae2d223173e062b4c970946bd0f348fd944a61"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s023.jpg",
+   "bytes": 46659,
+   "sha256": "2d8c87ba5c59a88144e86fbd456a08a094e537e0380514bfd8743d5bf370c5bd"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s024.jpg",
+   "bytes": 33384,
+   "sha256": "1b1a6c239ef7614efdecf0e63732d9e9802ac6fedaa66bcd1476eae2e7ed5ec9"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s025.jpg",
+   "bytes": 32816,
+   "sha256": "e13ce172247a4381a496a018d2ef07978ab080a031db6013ca558c64fc10156d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s026.jpg",
+   "bytes": 67323,
+   "sha256": "0706bd131243306ba8f5b95b770e2faa5325ec7b3a1aa535a23ad890a58ea715"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s027.jpg",
+   "bytes": 79821,
+   "sha256": "e314bb0e2cc892fa19ce3eb01a8d7dcb7db84fb6f22d0e02b43efb8985e6a653"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s028.jpg",
+   "bytes": 64092,
+   "sha256": "f55d691a48cb43294851155f3ead1648e7798945ae36c0e428b0147ae12f893a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s029.jpg",
+   "bytes": 43420,
+   "sha256": "880486e6a38e6e13da010e8bc3ed823026c4c21bc66808f40b52c2609956a187"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s030.jpg",
+   "bytes": 92567,
+   "sha256": "c44bbfd7905b16a4e0d8348bbd1219808a133941f6aebe70bc6589bb92c61ba3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s031.jpg",
+   "bytes": 46344,
+   "sha256": "12e71f5f30a5f77c7a429ec0402a625eca61553e4e7f4851572eb3771aed1ea8"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s032.jpg",
+   "bytes": 49775,
+   "sha256": "5ffc266d57b4dc8bcec4e2095b45fc22f799e14f78696190e7ea2534b32190f3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s033.jpg",
+   "bytes": 36257,
+   "sha256": "d675e30ba43d2977a49a09b4cc20b816b02cd1d0b8a200b4db245032f5a1a5b7"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s034.jpg",
+   "bytes": 54586,
+   "sha256": "016926ec088128d90979d77c31bf3b2280a9ca2e60d65e2c132e161ad9145732"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s035.jpg",
+   "bytes": 52269,
+   "sha256": "b0e32a1eb8f8b1c3af4ce3b48a29b5f59e1537b503850833ff22cad89db13cee"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s036.jpg",
+   "bytes": 93682,
+   "sha256": "c98028d515cbc1230368b5e5b3accb0a26f0f38bf14780ae2a5eae0f01050ca0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s037.jpg",
+   "bytes": 26140,
+   "sha256": "37969851b15de8fabf1f880ae608e34dfedc17987646198ec4c325952a2d004b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s038.jpg",
+   "bytes": 45494,
+   "sha256": "1520e52770a60ce6537737d846364ec5ecf18bb6e30b27ce0185c305153d4276"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s039.jpg",
+   "bytes": 35746,
+   "sha256": "ce4400d4d9c7b30d2cfc6b217915cb926b23400339392cef8254bf0d07274c43"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s040.jpg",
+   "bytes": 55743,
+   "sha256": "bec5fa76406c3a418fcf6d95eab66d884d45f14262fd4dae8e78f8c7183308f2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s041.jpg",
+   "bytes": 67434,
+   "sha256": "b235b7b0538302cbb9c2d22729932765911db1e984bb16b1f373fc063424e896"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s042.jpg",
+   "bytes": 58429,
+   "sha256": "4f7dc967e71f8f4d7a592d9883ecfd95d35d2ecbfa909e7100c93c2e2b38d8b1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s043.jpg",
+   "bytes": 45769,
+   "sha256": "8b4ba568585d6ab7a4b515948081ceb1410f62a8ebe4617d3d5f65377ee5ebbe"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s044.jpg",
+   "bytes": 38295,
+   "sha256": "7c05497a87685f53c856780434f1c1a6ade80d6e55d7efefae5fb05533691ba4"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s045.jpg",
+   "bytes": 87937,
+   "sha256": "83f08a1af5980f70c3569c4fbe0c55cb19227beed16b19e509a1f06bdc9032fb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s046.jpg",
+   "bytes": 108237,
+   "sha256": "99f6a8418daa2cfe1e30a0931383e5492e9a8d50eb7e436357de3533374c458c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s047.jpg",
+   "bytes": 113286,
+   "sha256": "a61922f1f4ed162d2aec620f650a16eccb7049abf8307e49f30d680b2d68fcca"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s048.jpg",
+   "bytes": 51922,
+   "sha256": "b2bb2ee3da30e44520d309044b560012339234515ebbee7bc2f2a9a438d8aaee"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s049.jpg",
+   "bytes": 80494,
+   "sha256": "72347ace681ad05283524f6f12c34bcfe0a0125106c2f1c1b9e067b56e3058c2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s050.jpg",
+   "bytes": 61363,
+   "sha256": "daeae8dbae01ea935d6b7ca4634fc97ac65b5deef598ae69a5736714430b273a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s051.jpg",
+   "bytes": 41272,
+   "sha256": "3a922953ef0b575147b8c58baa0134d8882cdaa7ca79ba3d2d5351d9fed97f38"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s052.jpg",
+   "bytes": 17369,
+   "sha256": "40424cf186202816a22c880a77dc11d3ab98565df3ad9f7371e11178749c0979"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s053.jpg",
+   "bytes": 36767,
+   "sha256": "73f2ca473495b67adb50a598c7f81826675c42b6414022bc7d35998fc0b3ac30"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s054.jpg",
+   "bytes": 28615,
+   "sha256": "a98636a351f4255a7ade7243a19deeb8fbd6d0c24eadf8beb8c1973dea71546f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s055.jpg",
+   "bytes": 58561,
+   "sha256": "867665716e3f4dffe132938acb16bdcf2516b0ba19a61aed9bd885e4f1918805"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s056.jpg",
+   "bytes": 133805,
+   "sha256": "6f0a94fec0257b7e028479d12db00f9e952c39c38fa688a1d50367c7c7337c68"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s057.jpg",
+   "bytes": 69181,
+   "sha256": "d3a7294a6be97188eecdf73b9c81dfd8e247fc610c58c04a5f58e8cc6630370c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s058.jpg",
+   "bytes": 57151,
+   "sha256": "c8096cd9baa8784cb83eb1328543890f64b9aef69998a23bd65e87c32cc02db2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s059.jpg",
+   "bytes": 50031,
+   "sha256": "fbc0da2b4bd288d53736919561d3c17aac2589fc82faa2effc2658bb5104edea"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s060.jpg",
+   "bytes": 45912,
+   "sha256": "16030fe9d26601a43f8f351e489346a454c7e95592ba99f650218c5b941f7c91"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s061.jpg",
+   "bytes": 40189,
+   "sha256": "609fb4d4d933e93b52a8654f92369f590be5e91d597f923f60e929e94abf2ff7"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s062.jpg",
+   "bytes": 63968,
+   "sha256": "536a89791b78d98fd4f8710356fa9c187c0859856292de5eb3ac6f68072a3b02"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s063.jpg",
+   "bytes": 56872,
+   "sha256": "5a7d1116c88c9de2e3ff349b96d4fbfa9501488fe6757922d748f56dc58860d0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s064.jpg",
+   "bytes": 26359,
+   "sha256": "de9c1bc8cfce7c6e70b5471c806069a79cf65d45e9fc29544beb4436c4b29765"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s065.jpg",
+   "bytes": 88428,
+   "sha256": "768ae05d57fa4d7a75eaed7dbc05b6002d238158ca0e36f0af08befc1cd839ec"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s066.jpg",
+   "bytes": 49868,
+   "sha256": "5fe9725595ff16cff8b19581c2623a09e65d174b5d48b09e8a95e42dcd81c6b6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s067.jpg",
+   "bytes": 55427,
+   "sha256": "c9b7659ad320af43ec6668b0c72587f93e6325a83aabe9ff4450643f2458bb1c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s068.jpg",
+   "bytes": 18997,
+   "sha256": "06a99ae9c399c12b396733196108ae0b187b6d61550c6427d53e998389c672cc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s069.jpg",
+   "bytes": 34937,
+   "sha256": "b03cb4687a37c767f731a5f6c5dc670d1b66c8ccae9e25ad213067d6b98aadd2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s070.jpg",
+   "bytes": 24224,
+   "sha256": "f4fe6c946421fb2ff92b53a3063b3b464cc6dbf8b0cf222ffd5500d622fd85e6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s071.jpg",
+   "bytes": 31536,
+   "sha256": "d5f592e09b1b7d3d10f0306dc1a318d560b30976dec288e9a12d549beda50732"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s072.jpg",
+   "bytes": 60841,
+   "sha256": "3c81f0ad7695780685abd18113949224709853bc18af573816261069bcfd917b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s073.jpg",
+   "bytes": 33857,
+   "sha256": "0bdca510ed3eadb46dcb1c6b53490f8762a2494949fbafc723548e2877ecfb8b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s074.jpg",
+   "bytes": 31146,
+   "sha256": "b5fdfdce4a69a7ab1ef5f6346772c45eac97ac2bd0a69d6a65e778ffbde9f375"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s075.jpg",
+   "bytes": 29319,
+   "sha256": "6ad8ec0cc84dff28783b04def4eaa9278f5c146f66d7bdda914e7b828cb1e595"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s076.jpg",
+   "bytes": 49047,
+   "sha256": "a17cdc52b1e803db54a8a0ba712b9811292d9f959cba6ac4d5cc95f6c8039565"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s077.jpg",
+   "bytes": 94061,
+   "sha256": "abc8e97867c1cbdbcd9282fa78e15b5b997194b158e4bb2dbc5fd5e201b048f6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s078.jpg",
+   "bytes": 68333,
+   "sha256": "3a12d657dffb660f806b20c989f3f958094c0ca0806f9a64dbbc347d28824a90"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s079.jpg",
+   "bytes": 51499,
+   "sha256": "6071450912e64fe6321bfeccb5e616a6944074c11e63ae37fa787c9bd367ae53"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s080.jpg",
+   "bytes": 73407,
+   "sha256": "74727f6fe0b800b0997540ae8925d34dad10d96eef0a1fcea42ec6e95c7beba3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s081.jpg",
+   "bytes": 36016,
+   "sha256": "2d6b50b711f4f5ce50d8b1589849e734cc8c9322c9254575211d143e29cac27a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s082.jpg",
+   "bytes": 29796,
+   "sha256": "a9fa979034cf45ac2f3c1e9c9f86769ab4c281ea90e91bbe31d9f9865c648afe"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s083.jpg",
+   "bytes": 81637,
+   "sha256": "f53babfcfe437f13d35a41d3cc4fe5dc01043eae8b46e17fa888f983ea8c8575"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s084.jpg",
+   "bytes": 133704,
+   "sha256": "a8f17eaa0a2530a108fca580d8e8e8e4b6af175d48f540c67ee79cfc363f7497"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s085.jpg",
+   "bytes": 23303,
+   "sha256": "171eca0d8d724229cb571e950790f5e391b452671ba60a3c18543f5ec08cecac"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s086.jpg",
+   "bytes": 55441,
+   "sha256": "2c7377c02a44b4656491cb0bce1b32cd9ab0ec47e6370d483b9a61b8bc182ba8"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s087.jpg",
+   "bytes": 85129,
+   "sha256": "4c0e85aa2d814f973ef0458fb016646fdd9d3681a3a729f5ca1b8f2fcabb1f2a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s088.jpg",
+   "bytes": 29220,
+   "sha256": "161dc65739be7e53ae4a4c7e943c0f85fb3e439f53ff6a0b99a67982d87c6850"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s089.jpg",
+   "bytes": 117295,
+   "sha256": "c59a8cc284e88cef38b1e7d1ad8922ac9d9c168df95405407dbef192fba87cfd"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s090.jpg",
+   "bytes": 29947,
+   "sha256": "62766ca0a552ea39f0f8ec688b256ff4c1ac7abb32604d58ed25e997fcd2a910"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s091.jpg",
+   "bytes": 58671,
+   "sha256": "f3a7a14514d79411531183cd6d6194f95a3a897313fdfd8c42610830f0ecc22f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s092.jpg",
+   "bytes": 101477,
+   "sha256": "436701a5b1b27b4152c7ef816205a68d9d0e5560457f0c4ab5c74f0fc7754440"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s093.jpg",
+   "bytes": 135217,
+   "sha256": "cb9aa3bce595b916c3ee6b0647184d43014d748cf77fe585ebb6508ac9515f46"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition-work/strips/s094.jpg",
+   "bytes": 128114,
+   "sha256": "7ae48ad1b83deafdb791f46e47ce66d919822fdad318fc3e32312914dc34b6b1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/composition.json",
+   "bytes": 165207,
+   "sha256": "b82139ebb664f319e2103bac7584e6f9a71e64fa3e7d04ff7f9feb69d6f1efbb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/narrator.json",
+   "bytes": 2445,
+   "sha256": "b85bcba8f97dd0a9bc2c950db42ce3de13a98d84b957c3d9f8303d56300e9cbc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/sfx-annotations.json",
+   "bytes": 16055,
+   "sha256": "92b63b4887fb160573cdb2a67aac26ba8e2bc69e18a455f5fefb1f5c74e19e0d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38326502356/visual-cuts.json",
+   "bytes": 11520,
+   "sha256": "ca5783ce7878bb00d41b2b5b9a421c29a9279f25a6b24a0a413fb795be29219b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/case-facts.json",
+   "bytes": 49662,
+   "sha256": "b1a4cb9d6b761c8d7f4c8ef8a0856ca3a4c73850d675c4dc3aeb555938204f56"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s001.jpg",
+   "bytes": 72015,
+   "sha256": "9ccb41b25d48876aac02a8eb8e06e017f897c5320bbc1d733b2a9d61428500d8"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s002.jpg",
+   "bytes": 41881,
+   "sha256": "9e8cb28844cef400933c786d00f7c279ceb9674161c6803cda85c3a6013c1de3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s003.jpg",
+   "bytes": 48319,
+   "sha256": "cd6daa97368135ac43195af9f1f57bf5a4029be3131195b271e71321e97b1683"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s004.jpg",
+   "bytes": 52997,
+   "sha256": "9ff69980e7fe2d598519234e4c15a65b812cd6849471ef7b7562084bdaa66fbc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s005.jpg",
+   "bytes": 65600,
+   "sha256": "032ba5eb2e9b24bb492ecb585106e72954b25bea8a2e8c24f252bee6c8699f05"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s006.jpg",
+   "bytes": 63282,
+   "sha256": "92811d55e87ebd5ec56b83adb6ebbd073f1834a1c6432cb83fad8c6fef265c81"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s007.jpg",
+   "bytes": 28870,
+   "sha256": "e90ead23bcc6b10b9511684356c0f5095ea7001c47e8be22e6e97ddc5dcb9040"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s008.jpg",
+   "bytes": 94048,
+   "sha256": "476c0f063bcb6987a62f47598862d4fa9972dd75e294308dea8ee06d2e003c4c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s009.jpg",
+   "bytes": 55016,
+   "sha256": "d39ed9bd0aa605edfacbd49cbab97d5cc39d86194dab047047c969bea96eace2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s010.jpg",
+   "bytes": 84547,
+   "sha256": "a1616e4cbeb73788af52c18772453e4b100b5063e0594be3c843551bf9e90498"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s011.jpg",
+   "bytes": 30896,
+   "sha256": "389978bc1d4d8d3684d04d5123471064e38eba9cc96941d154fbba941ea7d6d0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s012.jpg",
+   "bytes": 13571,
+   "sha256": "ace6d7cd097badbdb08f9fbf82a250bdaf6c98f4fee1743db3834e7f7da38ecf"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s013.jpg",
+   "bytes": 29722,
+   "sha256": "58742abc9077c6b9dd4e16fc9be5db8cc72df908200bd34bc810871819b1e5c1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s014.jpg",
+   "bytes": 84637,
+   "sha256": "1cb4c3675418d9b14c4abfa41321a93df94483ca1a21cf99b31684528882ddc7"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s015.jpg",
+   "bytes": 77474,
+   "sha256": "5c8781ed6193b1f906d175f780bcf1ff85f6d96d01b4e52cba39bb6559609712"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s016.jpg",
+   "bytes": 66530,
+   "sha256": "72a77aa118e4b0707e927423e58abe592093452da2a6059c2cf978f5db62d510"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s017.jpg",
+   "bytes": 72918,
+   "sha256": "ebf12fa3bbb702cbc25c2d29bcd548e621b959515332c4d2818e12f0da6fdbb7"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s018.jpg",
+   "bytes": 70431,
+   "sha256": "6aa07ff6e7dd791c554e2943531e4f17660ceaf0a40680830290f0fb34072081"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s019.jpg",
+   "bytes": 50980,
+   "sha256": "0ed7e0ef9ce29a9e889d49d4c120fe19c06af1516d1250c569e22110d2f7c02f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s020.jpg",
+   "bytes": 41225,
+   "sha256": "9d84f1e442450e157b41368c37f1e1bd1b45c6a0729a4a1631c5845a7956ea51"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s021.jpg",
+   "bytes": 120215,
+   "sha256": "d25498bc8cef9c33db74d77c4f36e486bfcbc3e6e2342ae0a8903e726378f318"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s022.jpg",
+   "bytes": 42714,
+   "sha256": "beeb8ebbb30ddc765e56ba3c81c91330f6dd446c95cf15ea4f73b47132d1fec1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s023.jpg",
+   "bytes": 35843,
+   "sha256": "5bf57b9fee67ef791235e11e10a76ea06e5c16bc0b43faa5621284d6c02ab4f8"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s024.jpg",
+   "bytes": 23788,
+   "sha256": "bb1bb79b8c29887fffa16667acd60c0486d08d99cc491c96f9e4c189fbe629d8"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s025.jpg",
+   "bytes": 67407,
+   "sha256": "9cef8ee3ae1c851e98a4e7b7fd07b7db4b0ffa426e795076ebedec13bd127203"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s026.jpg",
+   "bytes": 52974,
+   "sha256": "9a4357ca8df3ac0652d04857d3bd386236ee6a17e7b710c304dccf3efdd0e3e6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s027.jpg",
+   "bytes": 40076,
+   "sha256": "86040f62bc71c9f6796fb335077094c7b21c3fd59d7e8e70692c2c4a010b69ec"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s028.jpg",
+   "bytes": 93760,
+   "sha256": "1fc6ddae217c0a702eb68acddff285a2656af1cc018ab142c7a525816f17ec12"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s029.jpg",
+   "bytes": 18077,
+   "sha256": "19af1cc134d613ed7ae0e8c09feb1cb875cca9150536639bb87e807a4db7d753"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s030.jpg",
+   "bytes": 13188,
+   "sha256": "b891bd32973a30c3f57c6bed6d05ee6db35aaeeed4a520f9b70702e28f3b162f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s031.jpg",
+   "bytes": 13443,
+   "sha256": "78b75f2ffad7374849f3d7cea6514865097fdf0f5c338c8333fcbfdebe90c430"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s032.jpg",
+   "bytes": 90049,
+   "sha256": "9cacfa5a4de2a592b64b71905b0d427ff314815115e9caeaf0b999054533b210"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s033.jpg",
+   "bytes": 31055,
+   "sha256": "ddd4abd7486b737b69dc0df084399f77cf9cb99e5c7e32a291035dc48950d968"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s034.jpg",
+   "bytes": 23138,
+   "sha256": "71e01c7ea20292f3162798fa13c5aa232fd519fb595ee704d73b2e18690beed0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s035.jpg",
+   "bytes": 14150,
+   "sha256": "5f3b84a12a13f1664cc32cbc40d8bc17af1f31a4d88b1134d53e85351f594b7b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s036.jpg",
+   "bytes": 78371,
+   "sha256": "467e73b7e497a351610d6365a5134a794ff8c852a298d8dfefedc4e7b93d665d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s037.jpg",
+   "bytes": 79186,
+   "sha256": "f6469ac18e2e5f0911e0c29013a56a6c2217cd3400dfe752a86e844f18b0c2cf"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s038.jpg",
+   "bytes": 52722,
+   "sha256": "a6cce4eff09882a16f6bc8624e5565b501ef1b11a9c58f71341028849a7c0886"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s039.jpg",
+   "bytes": 38328,
+   "sha256": "ea93712f897fcd62dcc1bd5ad789dec915bfa5ae16d1889d1203c0a0de2fca4a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s040.jpg",
+   "bytes": 143812,
+   "sha256": "84a8b1f259716651562e8f4dbd08ec9fce218a6eb958e6f71d76eda58f33c7bf"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s041.jpg",
+   "bytes": 135124,
+   "sha256": "2324f1e382e4918a108983196bef8a6c67952841963373932db6e46b59d51e26"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s042.jpg",
+   "bytes": 32870,
+   "sha256": "3201f8fbc615bf898d31cdde442773dc84087f17c3a5af741dafad667515cd1b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s043.jpg",
+   "bytes": 58239,
+   "sha256": "2f1570c07f8849e29bfec2fdf1ab53a9d79d38bba6e3e1ae9d363ef2924834de"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s044.jpg",
+   "bytes": 40865,
+   "sha256": "767b70b3724887cbe773d31f8ecafdde52cb8e8a6773425b22c3d1f04fd1cea0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s045.jpg",
+   "bytes": 56870,
+   "sha256": "3b0da061a26427d046d3d752856eae63b685004210232f83219e6a0268230702"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s046.jpg",
+   "bytes": 23254,
+   "sha256": "0f27dba30d1a66799382534114c1e840e96e08205eb85d28012ad06df1351c60"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s047.jpg",
+   "bytes": 48239,
+   "sha256": "85e9684c1bcb4e5195cdd2b205a08a49e8f15d2efa92e2d2a8552885f3c29e05"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s048.jpg",
+   "bytes": 48697,
+   "sha256": "1965f908ee8f66744629825b516c5b22f583b2dff363dc3474619792fc38d509"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s049.jpg",
+   "bytes": 19874,
+   "sha256": "c56f7a72df771f6de89f1ecdb165ecbc76d2c2902b3563f43afb342654d85981"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s050.jpg",
+   "bytes": 63005,
+   "sha256": "fc0ab0efdb790c3e0973bd2d2531b0c26823188d28846981bd1d38b2d71f9607"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s051.jpg",
+   "bytes": 76095,
+   "sha256": "cfaad715ee1d87fd3da93aa69fe76fb94bd3bcf8625fbf51b36a3f30b0201232"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s052.jpg",
+   "bytes": 47615,
+   "sha256": "a76a62dcce53f76fdbd4f0e28b46b770161311fc8422d7fe1d5efee3d675719f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s053.jpg",
+   "bytes": 33528,
+   "sha256": "69105432c09885fa2bb633be0369ea548a211340948b8af716b119edbbbbc8ff"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s054.jpg",
+   "bytes": 87873,
+   "sha256": "c271b687b40295c95c7dbfa511a50258a10506b4e4565c769e925fe52a7d8145"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s055.jpg",
+   "bytes": 48944,
+   "sha256": "6dde8dd60010bbea2496d50d8911a14a66f3357e1348f695fdb5581182597bb0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s056.jpg",
+   "bytes": 85679,
+   "sha256": "8b7d7eccaf68295f336f22c0d266f5317a6dcbe1d9e292bf49ece862209b56df"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s057.jpg",
+   "bytes": 76863,
+   "sha256": "d37004e8a1dc5726e0fac126320e51f395514334ab05a537721a4041ab7133f1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s058.jpg",
+   "bytes": 80976,
+   "sha256": "7a878d707d85058a350aebd40dddfe86bb0e89f8c6c7e80cfa56d18e1bd1052c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s059.jpg",
+   "bytes": 70583,
+   "sha256": "318e7c4bce7b8ee5c53cf264a9c3a4c42e0703b5b5d91d78c36c459f7842d4fb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s060.jpg",
+   "bytes": 34974,
+   "sha256": "d9d8da4fee7b690497d624ad01f503b79d96df73e304420c89d8efa23bb6ed48"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s061.jpg",
+   "bytes": 40689,
+   "sha256": "4e74f0ef66a662303c18ce24c25ea525178aa0a39f8873968dfb0760073a2dac"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s062.jpg",
+   "bytes": 89317,
+   "sha256": "179f527b35e0dc722b39883d6854d226fe46e5ba6954cd896b5e7708cfdec50b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s063.jpg",
+   "bytes": 194322,
+   "sha256": "7a97214f7f0a893aa9b8cc2a601b4e9b9d9b99e57643dd6fa3d0a957bcc484a6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s064.jpg",
+   "bytes": 37263,
+   "sha256": "f41cc93925ced5a6bdf2d4829d9a0cd00e504699f2b3a474dbe1c03c7e6eb6ac"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s065.jpg",
+   "bytes": 75979,
+   "sha256": "89f6608465c3d1ff3963aacf1d71256bcf2e5c822e06c40e25e8df0b7208d9af"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s066.jpg",
+   "bytes": 35107,
+   "sha256": "1f8aaba43edc35d1c27abc77c8c74ce765d06bcddcfd24c068a24ec95da57d15"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s067.jpg",
+   "bytes": 61457,
+   "sha256": "aaddf4bfcc0d2e7b82fa9813d862a79563798d4618da19fdbc3237a8e3ac8fdd"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s068.jpg",
+   "bytes": 71688,
+   "sha256": "94867e8fc404b4e7fc1e324c792dac32140b26a475139a170528eb94eef8387c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s069.jpg",
+   "bytes": 69491,
+   "sha256": "8ba503e5d6787c889ee2cc4ce7d5727a458bfa396ead912a64da430fad378505"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s070.jpg",
+   "bytes": 56937,
+   "sha256": "93376388c9c37f266b14f78ef73130386fc1be9918164ccb6fd1378ad65718d7"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s071.jpg",
+   "bytes": 87034,
+   "sha256": "7fa6adb640a64a34b5e75d990029139d75c1e0371bb9315f1da344ecff3cc01d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s072.jpg",
+   "bytes": 61082,
+   "sha256": "275cd49975e6ff6fd1b37dd7db866806b4c666ec9e45db48a057bd308d8375bf"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s073.jpg",
+   "bytes": 68165,
+   "sha256": "f513a97383a8bedf8653fdfbcfcab77087bc0fbfa025607857e81beafff98596"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s074.jpg",
+   "bytes": 36679,
+   "sha256": "246ebf2332e772d77429da4062be71a3a72645c9e644158009ae5b7fe8731f63"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s075.jpg",
+   "bytes": 68195,
+   "sha256": "bdc28942268192af164659d9da005fa3f36d0befcdc533040eb143a7d17ef944"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s076.jpg",
+   "bytes": 39964,
+   "sha256": "8f8722da2d32cc0af8710ba604721df241f2f1551e385b6dbb1c835e847a9753"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s077.jpg",
+   "bytes": 88226,
+   "sha256": "87aa36a3a91696606159936013acd2f141871ed84a8dafdad5c9636d48000dc8"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s078.jpg",
+   "bytes": 41750,
+   "sha256": "719fe4cbd9c1384fac1897e3de7743116ae2b99b627b80d363f3f559cc64cb54"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s079.jpg",
+   "bytes": 37824,
+   "sha256": "71b52c795b7d389dfe391a730a60cda23a162928f6eaa21826c8adea03680d89"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s080.jpg",
+   "bytes": 44109,
+   "sha256": "13f60295db6745c0aba2950c11224cc8dcb48eb7b84e42440d73d2caf0ae8818"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s081.jpg",
+   "bytes": 63482,
+   "sha256": "510a018b63deb757e19005be3dbd909d327455cb8e8a873edb3fb8cd23206656"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s082.jpg",
+   "bytes": 47555,
+   "sha256": "a33d4f123c48f9461587572082988f9057affe89a83311441737471b6b470e90"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s083.jpg",
+   "bytes": 57204,
+   "sha256": "82c5171f0b92a6334de15ff1b1e2885f90a3ce207e5162ff105e4c7bb32a7fef"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s084.jpg",
+   "bytes": 26382,
+   "sha256": "c7677d5b19b22ebc4139d4954da892178a00d8b58744c63daf285ff42f15cef3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s085.jpg",
+   "bytes": 49604,
+   "sha256": "ccd6600d92d755b9ae4498f385d5cfa57344990e9fc227ceb0626f763237fc19"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s086.jpg",
+   "bytes": 65225,
+   "sha256": "8fecbfd94cfa31ca6166341224423dc90e1c8c7b507cfcd916024f2f606f306e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s087.jpg",
+   "bytes": 27313,
+   "sha256": "dab0cf7779ee767608e1b2403e7cabbb2547e19d95199a4e0528534d6e6e7b1c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s088.jpg",
+   "bytes": 43640,
+   "sha256": "d98feb588edb473169e1b38d2ed43a1be22ed7d026c4c9f6fac2329ea6c0cac5"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s089.jpg",
+   "bytes": 37094,
+   "sha256": "08fa76c8d358bea570ceb96b8b4655d0134c0d1a25290d2dceceffbf8c4bfdb5"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s090.jpg",
+   "bytes": 89707,
+   "sha256": "b4c28126da1b962713467de693cfe8aceb144e7757da0d2183a32fafdcd489c5"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s091.jpg",
+   "bytes": 47827,
+   "sha256": "4c1a851a2d53a48822dcfccf30d65c3b8ae6e50a5ceafb01509735945216594c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s092.jpg",
+   "bytes": 26272,
+   "sha256": "6bc439b3fceda4cb9c077c33dc9bb4171c86e76add0e00b9779b5e24b4163924"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s093.jpg",
+   "bytes": 22061,
+   "sha256": "216b45cbfab7bfa439642335ffc540052269b9dd7a3c3b5f0f5beea9156b8f6a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s094.jpg",
+   "bytes": 82660,
+   "sha256": "daa1a53cd52694cf292b6ed7fdacc38fd3a9dab1ea5525842b956c236eccf967"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s095.jpg",
+   "bytes": 32719,
+   "sha256": "e2ca595502d2741d7e9bac212dbf5e3481ed41af8f112827510e53504f7920a2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s096.jpg",
+   "bytes": 48043,
+   "sha256": "cfb0fae1dd3457850a80ea4ff17bd916e03cd371098228a42c625a5407b2efbe"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition-work/strips/s097.jpg",
+   "bytes": 38571,
+   "sha256": "b7efd8f52303363742820aa37d62a075f6bc640b9285cd9a2a621626b9a42723"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/composition.json",
+   "bytes": 138529,
+   "sha256": "d650cfcf836069020bd158f09872e66caf9b86211c63fe64f0a2ee6d74b535b9"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/narrator.json",
+   "bytes": 2986,
+   "sha256": "f51115d2348459e2a9d7158ed9bfe2a3c82b854958867ed92a1afd5be66bf803"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/sfx-annotations.json",
+   "bytes": 1704,
+   "sha256": "f22bf6e071229ab30928d4bbce68ab73f8907c5e3e00bc4e91f1983d25092ffd"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/38687475689/visual-cuts.json",
+   "bytes": 11374,
+   "sha256": "d1861483f7191cc1f1d4c75e2c52fcd8b4b8c9c063c70ba0923ea385882c6cd6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/case-facts.json",
+   "bytes": 92845,
+   "sha256": "531a460e114f075de0aa8db11204ec37fc074981e4c3aa30949a4ebdb567ca68"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s001.jpg",
+   "bytes": 53628,
+   "sha256": "dd151f1ab8294d0f9f4e160e4fc9fa02717c5b9e2623b6ed48397f37073e2e1d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s002.jpg",
+   "bytes": 30434,
+   "sha256": "bcdf6638e0179bb76130c921862282a0d0441a11cf3c4ac4e8b0dcbed95288a9"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s003.jpg",
+   "bytes": 46210,
+   "sha256": "1c74ce7cd62af54a6f1df36689478db7a39e59eddc1aa8b3825d3299a9cf073d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s004.jpg",
+   "bytes": 44819,
+   "sha256": "555982a2c640b92593ff801536376ad07543d159f4940ca56740309824dc0e72"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s005.jpg",
+   "bytes": 43983,
+   "sha256": "8fe38fc882ed56bbb0f57122b8c20cedb60bbfe6a41f8425c8129a323d073d31"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s006.jpg",
+   "bytes": 42502,
+   "sha256": "f7e5978fa84ca4b2776a1f23d63251a30d7867a72ebdc9d867fa315fc5a6e8ba"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s007.jpg",
+   "bytes": 16930,
+   "sha256": "cd88be028a0ccbe0adbc9e7da324a341be3a1019df6e77d12d058f1c5965e220"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s008.jpg",
+   "bytes": 44643,
+   "sha256": "9e3f63c3f5b40ec4419e31555b1b644f804eb4636166a93750a9c199891dcc76"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s009.jpg",
+   "bytes": 97602,
+   "sha256": "66df5d048fe9b0db44aad419bacb1190174588814631ceaa1a8300dc4f435b0c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s010.jpg",
+   "bytes": 38439,
+   "sha256": "6883b36d4935c412d45a4f452395a314e1bc0aa1041cba374875b144d577073c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s011.jpg",
+   "bytes": 19240,
+   "sha256": "427afa200e1acafdfcee2fc674e9e2026e9b8b32119d8dcda600b3235cdb932d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s012.jpg",
+   "bytes": 35996,
+   "sha256": "fa198d5b60acdb60cce34e1c284e9f34b47184d936674e3c7b428f9deee56767"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s013.jpg",
+   "bytes": 35532,
+   "sha256": "9ede445ac38e61a6f545746dc824b93e399cc314f69443132397365738d289e0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s014.jpg",
+   "bytes": 24318,
+   "sha256": "30ded9748b8da99d9206879a344af082d7358a6f4648570f6884cc7bb288b944"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s015.jpg",
+   "bytes": 19522,
+   "sha256": "86aec4afbcc1f7a71a7d2d10d1e80d2f6187812aa4edb5bdcfb98e2c300094c9"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s016.jpg",
+   "bytes": 124183,
+   "sha256": "9f696d0752a0f199c1ec0e25205452a44deaefe5edb69f1f5a2488301e490acc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s017.jpg",
+   "bytes": 94905,
+   "sha256": "15b766c5cc23984bb04af0c855bd7a267de11cfc81e10aea30592dd1455314d5"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s018.jpg",
+   "bytes": 27775,
+   "sha256": "e910adb9de69dc2b7306df43440a23f776dba77a14fbca94d176b2c932db5e63"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s019.jpg",
+   "bytes": 121329,
+   "sha256": "3b59f4885d97545f0ae01a283e4f433965ce3810dc144ea110902a5eba8fa4fc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s020.jpg",
+   "bytes": 88864,
+   "sha256": "32cb4eec15406e2dc964c7371e9a3dd94979160794e462b79316166094154090"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s021.jpg",
+   "bytes": 16414,
+   "sha256": "f0735a35e4904986a1eaacbd3cb2da7a4e795075d1be55bcbff44d01e1a45d72"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s022.jpg",
+   "bytes": 48808,
+   "sha256": "839e271aed0ae7b0e2806c9e38547892c5b9c7888870d34fedca593a05fd94af"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s023.jpg",
+   "bytes": 77319,
+   "sha256": "4062fc3334db95604376b93333dee3e02c28a62857679ef9c114bd6c5cc2076a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s024.jpg",
+   "bytes": 52162,
+   "sha256": "1f474a7eda5a5598086455f3c2b4017629d7769dc5fc76abf5358d09a46f95d6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s025.jpg",
+   "bytes": 28557,
+   "sha256": "8b4537a0fff762ed1c66f5be4bc5664676902e6bb7f1f4b233a5f1b3fcaa9e64"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s026.jpg",
+   "bytes": 49237,
+   "sha256": "1c120a759e2e4834a88920ab9179353765090baef899777e4cbba6c193973500"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s027.jpg",
+   "bytes": 50116,
+   "sha256": "f3ecfa7810d0580ec8ffec4d80770a5211d62b1662e876fa20dec0d8920ba4d9"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s028.jpg",
+   "bytes": 69804,
+   "sha256": "a0ac2bbc743ff6d7fb019f9bf765caac76f0d9dc3ba6737225b678ff75529c8d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s029.jpg",
+   "bytes": 160752,
+   "sha256": "bb111574150d81488611139647382a8b60b389468e1921239d0659a41403d6d9"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s030.jpg",
+   "bytes": 72389,
+   "sha256": "62aa375ecae4d97f34f8074e2e5933f9281df735281434d24ad68211237c2bf0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s031.jpg",
+   "bytes": 88012,
+   "sha256": "502c2f58c0bf7c63fc96b12549a54ad831315f08def380709e1f50905db10597"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s032.jpg",
+   "bytes": 78777,
+   "sha256": "103fd526721b38b8c55dcfb0eb4624029b284be476c5708c279ef0e52961ce48"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s033.jpg",
+   "bytes": 82988,
+   "sha256": "98605b7bbbe74364b1d4a60ad99f0148ac926fde565446a0be574955d9909784"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s034.jpg",
+   "bytes": 94107,
+   "sha256": "c54a3e6cc312113ca495b7d81f9453e11cab54bb57a0b33de8895c94c1bc4b7f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s035.jpg",
+   "bytes": 65046,
+   "sha256": "1ade257e557ddb092587585f989bd35acd6b23f36196aa37bfc0aa0e9671960d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s036.jpg",
+   "bytes": 96192,
+   "sha256": "e1e35ff790252c31db30508bf0c1b37134213642234209ad413b79a50e579c4a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s037.jpg",
+   "bytes": 32663,
+   "sha256": "7700acdd92fd4b7bd03c069bcabe61da6d7211294eb36787b6d3ad6abe1c261a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s038.jpg",
+   "bytes": 11949,
+   "sha256": "d8994f16a5f52a592465c5ca2f6ac16de74cc905198ca4486ed481b370c848b4"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s039.jpg",
+   "bytes": 46954,
+   "sha256": "07853512d1c797460b4c7cead0e182f9005d781094cb03be8b9c3c98ea589759"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s040.jpg",
+   "bytes": 58801,
+   "sha256": "e88afeb408e531980ad99d2c1c6a8474e2e2f6ae3395f12d1835d2a3fe0d2438"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s041.jpg",
+   "bytes": 89785,
+   "sha256": "354067e519868cd728f352f53af9b996b6939304bba98d5c0a8da41441ec2f0c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s042.jpg",
+   "bytes": 53182,
+   "sha256": "21a3230e63c61f3db7336fe7914480232035eb19e3316a57f0673e3a7cc6cb6c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s043.jpg",
+   "bytes": 66825,
+   "sha256": "bd97a72b8b141eeab32ddf6d8f61fabc2e9e6b2daf9b2249d99784d45f014121"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s044.jpg",
+   "bytes": 184171,
+   "sha256": "d19a3bcca48086599790129f269962cab6449a82a013519e4337feac332a01b9"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s045.jpg",
+   "bytes": 45984,
+   "sha256": "e9a089fe9b659ce3f36770726730348a9acda401769071b7a2620d6d17805dc8"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s046.jpg",
+   "bytes": 81078,
+   "sha256": "54dfba322fdb2add4546351f664ea02f008d0e3aba63b00be0530803dcb61270"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s047.jpg",
+   "bytes": 63044,
+   "sha256": "9fab480e2b12ab8fe144bdd17e7c33c5d2cefb9046dfe6c8db521866a49fc983"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s048.jpg",
+   "bytes": 40410,
+   "sha256": "196a7f3612ee273bd3f72b5ee5dbcaa0ee68ad615716d492a0b81175fccf4931"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s049.jpg",
+   "bytes": 77964,
+   "sha256": "d26b9022a807f6822c8983fbf370f3de12ce7bf841707cbd0be5c478d00aaaa2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s050.jpg",
+   "bytes": 65481,
+   "sha256": "07f9c366a0bf3138181c42a581097b95abe2f560f86a78fce010ab840b988b54"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s051.jpg",
+   "bytes": 45199,
+   "sha256": "419626813c5f874906a72c5d65a384331fdf477703f0ab05bba891f66d4c6cc6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s052.jpg",
+   "bytes": 61755,
+   "sha256": "90a510f7e84e5ecae244033c8267b4cfa812f1ae68c765e90b8922a9f891a19e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s053.jpg",
+   "bytes": 60148,
+   "sha256": "b29e8de6c963fc15c6bc876993704f70890c4c7e827ba95a457afffa85a51cda"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s054.jpg",
+   "bytes": 80164,
+   "sha256": "00f3b60b059c7d17c556fad7a5384994a63338cbc5316546f41f51b224f699c2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s055.jpg",
+   "bytes": 37798,
+   "sha256": "ba5b9654561cc412b55ab7eaf4e43d05d948b32fa2dcc0fbfd6c789fcb29d0dd"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s056.jpg",
+   "bytes": 80929,
+   "sha256": "61fa419bcf48411af7ef830fd466b1f60c8b447ccfb5ab4001f83b79bb104a68"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s057.jpg",
+   "bytes": 35459,
+   "sha256": "73db319478f3905619ea26c9d429dfc07678a6bb13a53243365bcb54c9af4947"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s058.jpg",
+   "bytes": 54586,
+   "sha256": "e657e2f0e3ef9bdf35e17c257eeae9dd24418e5d2eb550c522a432dc0bb36e11"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s059.jpg",
+   "bytes": 119406,
+   "sha256": "42cb9a1f245eaef617839dfecfe2c4c3165c0b14343a89fc64df7c0a6934c750"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s060.jpg",
+   "bytes": 20281,
+   "sha256": "e7f84a4282c446fa3a7cac57334532cea6de74f60ac8bf58283d9c24b9f032cd"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s061.jpg",
+   "bytes": 65903,
+   "sha256": "5605b365fd4245e34da36986ce6093877923f8f365b87235bf4823aa50f3195e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s062.jpg",
+   "bytes": 14622,
+   "sha256": "20e7e9e96a97dabfe6272c93461d16890b801789a6422a2fe5542817c8c3a9c0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s063.jpg",
+   "bytes": 20045,
+   "sha256": "e98600e1a511678a427fd369a32f25ed9e4e9f88e26136cc3fe7d9a3ee8ce466"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s064.jpg",
+   "bytes": 17727,
+   "sha256": "e003aa0d24767104b3dd467010c60af85072a421d7d2e8cd1044ea349701a318"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s065.jpg",
+   "bytes": 133847,
+   "sha256": "76502e716da298485d1e7d5b1d951db8e880ebd94441cee326117471c70be92f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s066.jpg",
+   "bytes": 137012,
+   "sha256": "8ac064875e2da4a5af448d05de7f7a457b6245050fecacc06bc891952a6a1fac"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s067.jpg",
+   "bytes": 88157,
+   "sha256": "26dcad44de5a0d28034303a154d422ef7d4f68f2f60bbe718732c6ebf41fa9fc"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s068.jpg",
+   "bytes": 127397,
+   "sha256": "61b07e94065283081f60671aae508c65a227bf4ebb6cc6351fd001c06992894e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s069.jpg",
+   "bytes": 42760,
+   "sha256": "da07697ce6fb5fb18a8f283b6786d42c5d0bbdcf6c7977c32ca907df8b551a81"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s070.jpg",
+   "bytes": 58601,
+   "sha256": "00651f5ab608dc7a7de0aecb7297334a897a3b93572fae0a9a3f33b63e3ce79b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s071.jpg",
+   "bytes": 34851,
+   "sha256": "1e6f03cd962952c3520b787c8eac54e359b75d62d6be27d59fe62d346fcb73b3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s072.jpg",
+   "bytes": 54497,
+   "sha256": "80f0008e13011805567983338c8a4c0a78332c0aa2f07145648fab0b04eb420a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s073.jpg",
+   "bytes": 18901,
+   "sha256": "83f8331b22733375ecfcab1cd59cbd817e7ba20ffe00ec7f0af23e2ac2b6f562"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s074.jpg",
+   "bytes": 18096,
+   "sha256": "4c450d0a3c46634759c9bf26d72442d2f0995164f3dd03e4b9a2c03e0409734d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s075.jpg",
+   "bytes": 66679,
+   "sha256": "944f83be1db7841e7e85feaca9032b353301d717c0ae485517d8ee44f0c1f850"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s076.jpg",
+   "bytes": 71400,
+   "sha256": "ff77614deb304f68d34fb7df51478542cd7ca9f227b746571124c04e0cbf9ea4"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s077.jpg",
+   "bytes": 48465,
+   "sha256": "41d408e3c8bfc73916405c5b2b4edd6928adf546e03a38af7e7163cc10565246"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s078.jpg",
+   "bytes": 17885,
+   "sha256": "27ff0e21a1363f135b648ea59c23790ca89e27f9bf1818d80cb7fa3c7dde7aa1"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s079.jpg",
+   "bytes": 92292,
+   "sha256": "3762f45b36f7cea41e3de009714872403522139a8e29514c96f90f92a996ef1b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s080.jpg",
+   "bytes": 145421,
+   "sha256": "c2133cf8b713b7b3541c1aa205ef383214ce1a27c6e0ca08f69c930979013fe3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s081.jpg",
+   "bytes": 52563,
+   "sha256": "b1c73f1da09dcb5ca16c609faceb01fb0eafae28aa8eae28ca506cac909dc79a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s082.jpg",
+   "bytes": 67235,
+   "sha256": "3a8a8221b67813d66fab081a0f132c219cbb457b8ea44fd90b51f269a91c0e75"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s083.jpg",
+   "bytes": 17975,
+   "sha256": "c5a66a498672008c2c9e35c4e8112090a9af3fe1b63f50b0cf429264e0168f69"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s084.jpg",
+   "bytes": 49600,
+   "sha256": "7759fd946b13ed9a9006ce33f0c605dd8ccca204eeb7c1ffc5bebba8badd3fea"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s085.jpg",
+   "bytes": 64318,
+   "sha256": "4997d6cc45c7b1f972c825f34985a174c3d8fd791412af1eddac6b547b4c5dfb"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s086.jpg",
+   "bytes": 64774,
+   "sha256": "f5ff1da348946a6a33b6ae12f8b06f1cf254682ff491060d9b7ea864393d8308"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s087.jpg",
+   "bytes": 131153,
+   "sha256": "fda24cf93d1c9ed265cf0e6cc16290b8950ca86ecad25e3979dc8531aba3e966"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s088.jpg",
+   "bytes": 169456,
+   "sha256": "053c7bc61054379089bf7839de9a9512a77c0b0f3996a327880f3be8f4df2c94"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s089.jpg",
+   "bytes": 173124,
+   "sha256": "6cbc8b3c2d610b35f429a011f2f99fa2517708cf57789254cb47679e91880552"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s090.jpg",
+   "bytes": 93778,
+   "sha256": "eefc09c56a65ef4890941892ba9069aa1fc95e2095f2894cb76d9a08b2d5bfa6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s091.jpg",
+   "bytes": 33455,
+   "sha256": "555c385b596330a1b79dc47d681049e791c38f334239e435480094813eb5cc39"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s092.jpg",
+   "bytes": 22749,
+   "sha256": "de735e398a9a508ba0eeb500941956e199d08425616e7979cf4092ae5873cd5d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s093.jpg",
+   "bytes": 43410,
+   "sha256": "a13bee9389a34d72771edaaa1c6a2a418f478d88495ae8f4fda6b3c96eef951e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s094.jpg",
+   "bytes": 42682,
+   "sha256": "74050632b3c09c65e2011f906ccccb00178902d9807605fb83b9aa524a832f84"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s095.jpg",
+   "bytes": 43518,
+   "sha256": "f4d7ad69bebdca4cf1f428837da037ace41954f2611e0865ea25f0b41202b7b8"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s096.jpg",
+   "bytes": 17602,
+   "sha256": "2f9223ba5d8c90987776f7dc4c6f399c4177cd7eb95ad0cf85c7efc866ce19fa"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s097.jpg",
+   "bytes": 55580,
+   "sha256": "8339b4608437d8a99dacd2b9452435e39f4c5b27b1dbec532861ad28c2f91cd4"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s098.jpg",
+   "bytes": 118112,
+   "sha256": "ed2d94d08cab22bf1aa07f9b717271da524311173944334871add092aac94a42"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s099.jpg",
+   "bytes": 45494,
+   "sha256": "d10cd8c56bfcbb4538f12ccf81ce7b8cb42b4f313210cf22b8319cd0d6fae255"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s100.jpg",
+   "bytes": 163381,
+   "sha256": "72e935e6566fc283b4a33faef63516e6292d367b869bd580a056452292a6476f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s101.jpg",
+   "bytes": 15069,
+   "sha256": "279e971a1810cf0f7f5221eb88749f86d8f18b56c54f30a9d356133cbd761184"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s102.jpg",
+   "bytes": 43707,
+   "sha256": "aaed511ceef2046b54b33e6a4728ded353ed212bcf2a052473352daa054df117"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s103.jpg",
+   "bytes": 44078,
+   "sha256": "dec871f8a3a00fe7a1b5ad42c25a8af93a5a2ff0dda08d30102256974cade2b5"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s104.jpg",
+   "bytes": 78895,
+   "sha256": "d2affbca7e534d43ddd712e22db22f9b293c28e8a59aa0ba0f25dba51f35375d"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s105.jpg",
+   "bytes": 62515,
+   "sha256": "c65abe598ed4c494a377396701402cc848b3a13e6384de41736963002433367a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s106.jpg",
+   "bytes": 49011,
+   "sha256": "ed8dcf47f6255b7c480d012c4fb5ca04eb5b46e411e9a5b58e55ba5bed66ef6f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s107.jpg",
+   "bytes": 55334,
+   "sha256": "d49ef0fd6a49bb32c6e31b8aae00fa413cb6ec8e703571d8074969f17ed573d3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s108.jpg",
+   "bytes": 166864,
+   "sha256": "a2c7ce5c1fa8fcd85029697a27de7653b251e97449a22b7455d969d65840e63e"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s109.jpg",
+   "bytes": 153929,
+   "sha256": "3bff1a1c10f3e3ad9d117f8d05e8783db6b11e8eedfa181eaf87788934951873"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s110.jpg",
+   "bytes": 61158,
+   "sha256": "15dc945c1ad0c0868d14f9fbc3edc48770e1a39e509ed085a86f839d4a6b16d6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s111.jpg",
+   "bytes": 58032,
+   "sha256": "cc0ee04784e1c548b9c6e5b7d3c938126a4b24839b9d8b3593fcf225817d2bbe"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s112.jpg",
+   "bytes": 22867,
+   "sha256": "702cd25d5d802da575b1a31b2068be40481977e4598711fe47b6300f8d1a5929"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s113.jpg",
+   "bytes": 45849,
+   "sha256": "d239728eb562340c514b3fc7728776e5f737e55d5c5f04e5a8db8abef68f8e0c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s114.jpg",
+   "bytes": 78980,
+   "sha256": "2115c2dc381a0d085b507caa7fb24f58fad5bb9e5dacb20d3ba3e8ed80bac058"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s115.jpg",
+   "bytes": 55057,
+   "sha256": "9aaca1c1d759e2086fa3f63e9ceec92923fd0ab05fba0e8ad08edd5a9a3d0602"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s116.jpg",
+   "bytes": 123039,
+   "sha256": "47e1958694ab73b5e02055a3ca76652c6c91dd1ed256984b97b6861fc76d2df7"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s117.jpg",
+   "bytes": 19074,
+   "sha256": "32a10ec79af9eb92673f4eb8ce8d2bc0485462a8558e329aaaa25878487663f4"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s118.jpg",
+   "bytes": 83628,
+   "sha256": "744d3cbce8d518bf5d05f575c7103b645b0a7202a16721c120f90ef88a6ac360"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition-work/strips/s119.jpg",
+   "bytes": 35542,
+   "sha256": "0a1d7957c0ff64206ef5e10502b25e8ac61797c17209c1cdaa8fb5377a4fa9b8"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/composition.json",
+   "bytes": 291642,
+   "sha256": "73d9fda5345dc2d0e50ca07c4bd43b8486eebd229cf268eca62d9549327ffa1f"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/narrator.json",
+   "bytes": 2670,
+   "sha256": "6fb335fadeb50f3ef20902d3ccda569ad31fc7cd2873f8ec71f5d93e4b41caf3"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/sfx-annotations.json",
+   "bytes": 13416,
+   "sha256": "7067587bc54c98a32ff415a0da4ecdd8497859ee11fce453920c66fa03794ec9"
+  },
+  {
+   "path": "experiments/film-agent-20261116/case-library/40247430291/visual-cuts.json",
+   "bytes": 13632,
+   "sha256": "a11821eee25998b188754d36470c936023acc489b9e9073ae12cb98b48771eb0"
+  },
+  {
+   "path": "experiments/film-agent-20261116/data/products/xes-math-01.json",
+   "bytes": 2323,
+   "sha256": "9feb1900decdc904c91a9cebd00bad6c13ba67317d3258e267151e82955b949a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/data/products/xhj-aloe-01.json",
+   "bytes": 3225,
+   "sha256": "289fba6b9f04eaaf1e6eefcf1a1414ddf0109cc7f5224a1f213de797285fcb46"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/README.md",
+   "bytes": 488,
+   "sha256": "6a44a587ce8abaf95bb07dc30071d84b0c3392d6c9f7fbaeffc3342b2b01d703"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/index.jsonl",
+   "bytes": 3413,
+   "sha256": "b60c724a1f9af0578077867b3dc39e3ad79de6a0229a699bf9b7d7e106fc402b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L01.md",
+   "bytes": 639,
+   "sha256": "39aeb6003e02ee965c5d40be29a4a2c913e81f6bc1939cdaef9a1ce009d35997"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L02.md",
+   "bytes": 535,
+   "sha256": "74149198e2c34dedfc20f46d8e41414534cff9da37256e1203ed1432ab22536c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L03.md",
+   "bytes": 526,
+   "sha256": "34109a620d7466fa8aec1400363195d4bd912828cb0129c08708af621806880a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L04.md",
+   "bytes": 344,
+   "sha256": "6ead6baa6093e5cfe0f6b74a1126e53859278f0a3f04f3b439da6b117303a3e6"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L05.md",
+   "bytes": 280,
+   "sha256": "dddce3e8a770193fc4cc2b6764cb25bbcdec8eb03cf2ed2fba19ff7f715ea1dd"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L06.md",
+   "bytes": 372,
+   "sha256": "7a5755384d828e13644f641e2e013685553cd8477f89da5f6ca92252278f4929"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L07.md",
+   "bytes": 338,
+   "sha256": "6b049bb51139599e392bd9c79585e5c684c44ab996f8faa44125e2446aba35fa"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L08.md",
+   "bytes": 254,
+   "sha256": "a97895c55d643849694cd08099ef1ec5917bda16afc21e2436c5d4d86c00094c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L09.md",
+   "bytes": 451,
+   "sha256": "91555f874efac70b4a619c58f7af9e4a6f7aa082d48199fa68bad04799d2d91c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L10.md",
+   "bytes": 420,
+   "sha256": "f4e9be4f25047ff43a82270a6d1049b57653f1465a3609773d89b1c77d7f7959"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L11.md",
+   "bytes": 379,
+   "sha256": "b5a57e7b50b9d5e041c6cf6ee9b6faaa6ca1b416d1c1de3ca4b6ed95a11125be"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L12.md",
+   "bytes": 369,
+   "sha256": "98cc6411b959684a5b4312415bba8a731a2ea37925d3a61884a8c57ed1e52ede"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L13.md",
+   "bytes": 328,
+   "sha256": "caca84fb0cf32d69bfbaef98a28862c601f0f25604829cf05c71fd9b1be7c8bd"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L14.md",
+   "bytes": 239,
+   "sha256": "91c6a0f79c939911dbee521835ee05c684d1a8d6ff31ba186b354fe4bf5d2b55"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L15.md",
+   "bytes": 324,
+   "sha256": "97e44df3f964ba4f9ea7e11093479048ea8cb94b83092ff5552da3af918d6baa"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L16.md",
+   "bytes": 236,
+   "sha256": "541de6288277dc18b82f297cf8c110b92273d9e91a19d70f0fa3494a2e63a90a"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L17.md",
+   "bytes": 317,
+   "sha256": "004729f74a63adcfcf2e6f45073535020fa7940b632863ec8bd37f67b2776c8c"
+  },
+  {
+   "path": "experiments/film-agent-20261116/memory/经验库/records/L18.md",
+   "bytes": 299,
+   "sha256": "77c413cc0427b6d0f52bdc0816d38044f76f9899270249b845a4035d8f181791"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tasks/pkg-v3b-v2.json",
+   "bytes": 701,
+   "sha256": "52f26f04d21fc8206a9530086c304ce02cff4907213712d506074e46e58ced05"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tasks/v29-smoke-step0.json",
+   "bytes": 588,
+   "sha256": "142ccac56f1d7ff033fc27b65c4894b4cef3f2e5633474a40b070782f7e15623"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tasks/xes-0to1-full-v24.json",
+   "bytes": 846,
+   "sha256": "2c7d720d0253c1190ab01e044d826eaffeb4d362e571e2e72cbf0bfd9ab5b8f4"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tasks/xes-0to1-full-v25.json",
+   "bytes": 816,
+   "sha256": "911e427b92690033f804b4c320f2e16fd8d67140df99a68dbe4f0f3ec9431337"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tasks/xes-0to1-full-v25c.json",
+   "bytes": 799,
+   "sha256": "78aa93a463b507d06710e32f77ab147378aae4bcdb27e6cb7de3c4cd1748a567"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tasks/xes-0to1-v2.json",
+   "bytes": 367,
+   "sha256": "753765cde21bdfd24cc99037764f8584a4ce713751a8bb9471358b87d8b5de3b"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tasks/xes-0to1-v281-neon-script.json",
+   "bytes": 661,
+   "sha256": "4728849cb2c570fe2ea028b24e8945a545fde691940b03cd386778bdefffc2a2"
+  },
+  {
+   "path": "experiments/film-agent-20261116/tasks/xes-0to2-v28-gemini.json",
+   "bytes": 619,
+   "sha256": "5ee3d764c27fbee544934cbd39c89f1ebbbc641c2f8a222b4a1767484720af54"
+  }
+ ]
+}

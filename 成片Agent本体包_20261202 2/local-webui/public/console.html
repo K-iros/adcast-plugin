@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>成片 Agent 任务台 · 3040</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <link rel="stylesheet" href="/static/adcast.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">🎬</div>
+        <div>
+          <b>成片 Agent</b>
+          <span>任务台 · 3040</span>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#/launch" data-nav="launch"><span class="ico">▶</span>启动任务</a>
+        <a href="#/adcast" data-nav="adcast"><span class="ico">✦</span>adcast 全流程</a>
+        <a href="#/digitalHumans" data-nav="digitalHumans"><span class="ico">◉</span>数字人模板</a>
+        <a href="#/runs" data-nav="runs"><span class="ico">▤</span>运行历史</a>
+        <a href="http://127.0.0.1:3050" target="_blank" rel="noreferrer"><span class="ico">▦</span>资源面板<span class="ext-mark">3050 ↗</span></a>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div>film-agent 探索版 · Windows 降级模式</div>
+        <div style="margin-top:6px">运行 <code>runtime/run.mjs</code>，日志与结果写入 <code>runs/</code>。</div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="crumb" id="crumb">启动任务</div>
+        <div class="right">
+          <span class="pill" id="statusPill">连接中…</span>
+          <a class="btn small ghost" href="http://127.0.0.1:3050" target="_blank" rel="noreferrer">资源面板 ↗</a>
+        </div>
+      </header>
+
+      <main class="content">
+        <section class="view" id="view-launch">
+          <div class="hero">
+            <div>
+              <h1>启动任务</h1>
+              <p class="sub">通过 <code>runtime/run.mjs</code> 运行任务单。Windows 降级模式使用 DeepSeek 大脑与 adcast 工具链；完整成片还需 3050 服务和案例数据。</p>
+            </div>
+            <div class="hero-actions">
+              <button class="ghost small" id="refreshTasksBtn">刷新任务单</button>
+            </div>
+          </div>
+
+          <div class="stats" id="stats">
+            <div class="stat"><div class="num" id="statStatus">—</div><div class="label">当前状态</div></div>
+            <div class="stat"><div class="num" id="statLast">—</div><div class="label">最近运行</div></div>
+            <div class="stat"><div class="num" id="statTasks">—</div><div class="label">任务单</div></div>
+            <div class="stat"><div class="num" id="statRuns">—</div><div class="label">运行记录</div></div>
+          </div>
+
+          <div class="grid-2">
+            <section class="panel">
+              <div class="panel-head">
+                <h2>任务单</h2>
+                <span class="hint">tasks/*.json</span>
+              </div>
+              <div class="task-list" id="taskList"><div class="empty">加载中…</div></div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-head">
+                <h2>运行配置</h2>
+                <span class="hint" id="selectedTaskName">未选择</span>
+              </div>
+              <div class="form">
+                <label class="field">环境档
+                  <select id="envSelect">
+                    <option value="environment.windows.json">environment.windows.json（DeepSeek · Windows 降级）</option>
+                    <option value="environment.json">environment.json（原装配表 · 需 3050/Codex）</option>
+                  </select>
+                </label>
+                <label class="check">
+                  <input type="checkbox" id="dryCheck">
+                  Dry run（只装配，不调用模型、不花钱）
+                </label>
+                <div class="warnbox hidden" id="taskWarn"></div>
+                <div class="actions">
+                  <button class="primary" id="startBtn" disabled>▶ 启动任务</button>
+                  <button class="danger" id="stopBtn" disabled>■ 停止</button>
+                </div>
+                <div class="meta" id="runMeta"></div>
+              </div>
+            </section>
+          </div>
+
+          <section class="panel term-panel">
+            <div class="panel-head">
+              <h2>实时日志</h2>
+              <div style="display:flex;align-items:center;gap:12px">
+                <label class="check small"><input type="checkbox" id="autoScroll" checked> 自动滚动</label>
+                <button class="ghost small" id="clearLogBtn">清空</button>
+              </div>
+            </div>
+            <div class="term" id="terminal"><div class="term-empty">等待任务…</div></div>
+          </section>
+        </section>
+
+        <section class="view hidden" id="view-adcast">
+          <div class="hero">
+            <div>
+              <h1>adcast 工作台</h1>
+              <p class="sub">自然语言输入 → 导演读 5 份 plugin skill → 选参考（图与标签绑定）→ 写 prompt（主视半身 + 三视图）→ 生图 → 预览/重生成 → 入角色库。素材库与角色库是全局的。</p>
+            </div>
+            <div class="hero-actions">
+              <select id="adSessionSelect" class="ad-session-select" title="最近会话"></select>
+              <a class="btn small ghost" href="#/digitalHumans">数字人模板 ↗</a>
+              <button class="primary small" id="adNewSessionBtn">＋ 新建会话</button>
+            </div>
+          </div>
+
+          <div class="subnav" id="adSubnav">
+            <button data-adtab="flow" class="active">工作流</button>
+            <button data-adtab="materials">素材库</button>
+            <button data-adtab="characters">角色库</button>
+            <button data-adtab="preferences">偏好设置</button>
+            <button data-adtab="settings">生图设置</button>
+          </div>
+
+          <div id="adPaneFlow" class="ad-pane"></div>
+          <div id="adPaneMaterials" class="ad-pane hidden"></div>
+          <div id="adPaneCharacters" class="ad-pane hidden"></div>
+          <div id="adPanePreferences" class="ad-pane hidden"></div>
+          <div id="adPaneSettings" class="ad-pane hidden"></div>
+        </section>
+
+        <section class="view hidden" id="view-digitalHumans">
+          <div class="hero">
+            <div>
+              <h1>数字人模板</h1>
+              <p class="sub">独立于 adcast 会话：模板可来自任意历史 adcast 成功视频，Seed-Audio 配音 → Wan 静音视频 → 按时长对齐音轨。</p>
+            </div>
+            <div class="hero-actions">
+              <button class="ghost small" data-act="dh-refresh">刷新</button>
+              <a class="btn small ghost" href="#/adcast">返回 adcast 工作流</a>
+            </div>
+          </div>
+          <div id="adPaneDigitalHumans" class="ad-pane"></div>
+        </section>
+
+        <section class="view hidden" id="view-runs">
+          <div class="hero">
+            <div>
+              <h1>运行历史</h1>
+              <p class="sub">每次运行一个目录：<code>run-status.json</code>、<code>result.json</code>、<code>orchestrator.log</code>、<code>adcast-workspace/</code>。</p>
+            </div>
+            <div class="hero-actions"><button class="ghost small" id="refreshRunsBtn">刷新</button></div>
+          </div>
+          <section class="panel">
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>运行目录</th><th>状态</th><th>任务单</th><th>开始</th><th>耗时</th><th>结果</th><th></th></tr>
+                </thead>
+                <tbody id="runsBody"><tr><td colspan="7"><div class="empty">加载中…</div></td></tr></tbody>
+              </table>
+            </div>
+          </section>
+        </section>
+
+        <section class="view hidden" id="view-run">
+          <div><button class="ghost small" id="backRunsBtn">← 返回运行历史</button></div>
+          <div id="runDetail"><div class="empty">加载中…</div></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <span id="lightboxTitle"></span>
+        <button class="ghost small close" id="lightboxClose">关闭</button>
+      </div>
+      <img id="lightboxImg" alt="">
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="/static/adcast-wizard.js"></script>
+  <script src="/static/console.js"></script>
+</body>
+</html>

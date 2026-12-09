@@ -1,0 +1,6276 @@
+{
+ "schemaVersion": "film-agent.case-composition.v1",
+ "caseId": "38326502356",
+ "version": 1,
+ "at": "2026-11-24T08:45:20.676Z",
+ "model": "gemini-4-neon-high",
+ "shots": {
+  "s001": {
+   "shotId": "s001",
+   "paragraph": "p01",
+   "start": 0,
+   "end": 1,
+   "asr": "我告诉你一个，你",
+   "effect": "建立虚拟猫主讲人设并靠大片留白突出开场红色悬念大字。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "猫咪托腮提供揭秘氛围与人设，大字点明开场话术，图文共同完成悬念引入。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底，左下角托腮思考的橘猫IP",
+     "position": "全屏底，猫居左下",
+     "at": "",
+     "from": 0,
+     "to": 1,
+     "role": "定下频道视觉基调并引出开场话头",
+     "motion": {
+      "edgeMotion": 0.012,
+      "edgeChanged": 0,
+      "solidShare": 0.227
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "我告诉你一个",
+     "position": "位置区上中",
+     "box": {
+      "x": 211,
+      "y": 143,
+      "w": 761,
+      "h": 320
+     },
+     "at": "我告诉你",
+     "from": 0.1,
+     "to": 1,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "以醒目红字强化“揭秘”开场悬念，抓住第一秒视线。"
+    }
+   ]
+  },
+  "s002": {
+   "shotId": "s002",
+   "paragraph": "p01",
+   "start": 1,
+   "end": 2.6,
+   "asr": "可能不愿意接受的真相，",
+   "effect": "借纯字卡抽空视觉干扰，将注意力集中砸在“不愿意接受的真相”上。",
+   "device": "夸张",
+   "weight": "packaging",
+   "weightReason": "底图仅作纯色承托，去掉大字画面几乎无实质信息。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底（纯字卡过渡）",
+     "position": "全屏",
+     "at": "",
+     "from": 1,
+     "to": 2.6,
+     "role": "以留白纯底放大核心悬念大字的视觉权重",
+     "motion": {
+      "edgeMotion": 0.005,
+      "edgeChanged": 0,
+      "solidShare": 0.271
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "不愿意接受的真相",
+     "position": "位置区中中",
+     "box": {
+      "x": 64,
+      "y": 314,
+      "w": 865,
+      "h": 204
+     },
+     "at": "可能不愿",
+     "from": 1,
+     "to": 2.4,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "占据画面绝对中心，以强对比橙字强化逆耳真相的心理挑衅。",
+     "sfx": "重击"
+    }
+   ]
+  },
+  "s003": {
+   "shotId": "s003",
+   "paragraph": "p01",
+   "start": 2.6,
+   "end": 3.8,
+   "asr": "你五官的好看程度",
+   "effect": "确立“颜值/五官好看程度”核心议题，并用萌系IP缓冲说教感。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "猫咪演惊讶情绪，顶部大字明确指出具体议题，缺字看不出在聊五官。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "灰白波点纯色底，正中背书包张嘴惊讶的橘猫",
+     "position": "全屏底，猫居中偏下",
+     "at": "",
+     "from": 2.6,
+     "to": 3.8,
+     "role": "以生动表情引出切身颜值议题",
+     "motion": {
+      "edgeMotion": 0.014,
+      "edgeChanged": 0,
+      "solidShare": 0.226
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "五官好看程度",
+     "position": "位置区上中",
+     "box": {
+      "x": 174,
+      "y": 58,
+      "w": 653,
+      "h": 220
+     },
+     "at": "你五官的",
+     "from": 2.6,
+     "to": 3.8,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "在顶部清晰标定全片核心议题“五官好看程度”。"
+    }
+   ]
+  },
+  "s004": {
+   "shotId": "s004",
+   "paragraph": "p01",
+   "start": 3.8,
+   "end": 5,
+   "asr": "跟你爹妈给你的底子关",
+   "effect": "用拟人双猫幽默具象化“爹妈底子”，左右超大字让核心靶点一目了然。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "双猫并排给出父母比喻，大字点明“底子”一词，合起来才完整表意。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "灰白波点纯色底，居中并排坐着深棕猫与橘猫",
+     "position": "全屏底，双猫居中",
+     "at": "",
+     "from": 3.8,
+     "to": 5,
+     "role": "以双猫比喻父母遗传的先天底子",
+     "motion": {
+      "edgeMotion": 0.006,
+      "edgeChanged": 0,
+      "solidShare": 0.209
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "底",
+     "position": "位置区上左",
+     "box": {
+      "x": 89,
+      "y": 88,
+      "w": 221,
+      "h": 434
+     },
+     "at": "的底子关",
+     "from": 4.6,
+     "to": 4.9,
+     "entrance": "直接出现",
+     "sound": true,
+     "source": "code",
+     "role": "与T005左右分列，点明双猫象征的“底子”概念。",
+     "sfx": "sfx.user-1c57d2ca4c366c78.v1"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "子",
+     "position": "位置区上右",
+     "box": {
+      "x": 695,
+      "y": 88,
+      "w": 209,
+      "h": 408
+     },
+     "at": "的底子关",
+     "from": 4.6,
+     "to": 4.9,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "与T004对称夹住双猫，强化“天生底子”记忆。"
+    }
+   ]
+  },
+  "s005": {
+   "shotId": "s005",
+   "paragraph": "p01",
+   "start": 5,
+   "end": 6.6,
+   "asr": "系没你想象的那么大。你",
+   "effect": "左字右猫形成清晰对角构图，两拍递进大字完成开篇反转重击。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "捂脸猫提供戏谑情绪，左侧两拍大字承担核心否定主张。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "灰白波点纯色底，右下角双手捂脸的橘猫",
+     "position": "全屏底，猫居右下",
+     "at": "",
+     "from": 5,
+     "to": 6.6,
+     "role": "以戏谑反应承托左侧反常识结论字",
+     "motion": {
+      "edgeMotion": 0.009,
+      "edgeChanged": 0,
+      "solidShare": 0.202
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "没你想象朋",
+     "position": "位置区上中",
+     "box": {
+      "x": 193,
+      "y": 139,
+      "w": 315,
+      "h": 127
+     },
+     "at": "关系没你",
+     "from": 5,
+     "to": 6.4,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "承接前镜“底子”，翻盘引出否定判断前半句。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "那么大",
+     "position": "位置区中中",
+     "box": {
+      "x": 118,
+      "y": 376,
+      "w": 451,
+      "h": 268
+     },
+     "at": "么大。你",
+     "from": 5.9,
+     "to": 6.4,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "放大字号二次砸出，强化“关系没那么大”的反转结论。",
+     "sfx": "叮"
+    }
+   ]
+  },
+  "s006": {
+   "shotId": "s006",
+   "paragraph": "p02",
+   "start": 6.6,
+   "end": 8,
+   "asr": "身边有没有这样的人？",
+   "effect": "用无字思考猫在开篇钩子与案例对照之间制造节奏喘息与提问代入感。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "本镜无后期大字，纯靠思考猫的拟人姿态传达设问氛围。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "灰白波点纯色底，居中戴黑框眼镜背蓝书包托腮思考的橘猫",
+     "position": "全屏底，猫居中",
+     "at": "",
+     "from": 6.6,
+     "to": 8,
+     "role": "以提问思考姿态承上启下引出正反人像案例",
+     "motion": {
+      "edgeMotion": 0.001,
+      "edgeChanged": 0,
+      "solidShare": 0.247
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s007": {
+   "shotId": "s007",
+   "paragraph": "p02",
+   "start": 8,
+   "end": 9.8,
+   "asr": "年轻时候看起来平平无奇，",
+   "effect": "用标准化波点底和圆角框将日常素颜照规整为案例卡，并点明“平平无奇”基线。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "照片呈现自然素颜状态，大字与贴纸将其明确定义为“平平无奇”的起点。",
+   "cuts": [
+    {
+     "second": 9.7,
+     "kind": "硬切",
+     "what": "叠层出现"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 8,
+     "to": 9.8,
+     "role": "统一画布承托居中人像卡与两侧包装",
+     "motion": {
+      "edgeMotion": 0.007,
+      "edgeChanged": 0,
+      "solidShare": 0.127
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "黄色圆角细框年轻女生素颜车内自拍照",
+     "position": "居中偏上",
+     "box": {
+      "x": 255,
+      "y": 60,
+      "w": 490,
+      "h": 720
+     },
+     "at": "",
+     "from": 8,
+     "to": 9.7,
+     "role": "直观呈现年轻时平平无奇的初始状态",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "单爪向上指点的橘猫表情包",
+     "position": "按框",
+     "box": {
+      "x": 750,
+      "y": 407,
+      "w": 250,
+      "h": 480
+     },
+     "at": "年轻时候",
+     "from": 8,
+     "to": 9.7,
+     "sound": false,
+     "source": "code",
+     "role": "以讲师指点手势把观众视线引向素颜样本，增添互动亲和感。"
+    },
+    {
+     "id": "o2",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "黄色圆角细框30+长发女生阳光自拍照（9.7秒切入）",
+     "position": "居中偏上",
+     "box": {
+      "x": 335,
+      "y": 60,
+      "w": 330,
+      "h": 720
+     },
+     "at": "",
+     "from": 9.7,
+     "to": 9.8,
+     "role": "提前0.1秒切入下镜逆袭后的30+形象",
+     "sound": true,
+     "source": "model",
+     "sfx": "叮"
+    }
+   ]
+  },
+  "s008": {
+   "shotId": "s008",
+   "paragraph": "p02",
+   "start": 9.8,
+   "end": 11.6,
+   "asr": "三十多岁之后越来越耐看，",
+   "effect": "用对角“30+”与“耐看”框住精致阳光照，直观传达越活越耐看的向往感。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "照片展现好状态，文字补足“30+”年龄信息并提炼出“耐看”结论。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 9.8,
+     "to": 11.6,
+     "role": "延续统一波点底板承托新照片与大字",
+     "motion": {
+      "edgeMotion": 0.003,
+      "edgeChanged": 0,
+      "solidShare": 0.199
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "黄色圆角细框30+精致长发女生阳光自拍照",
+     "position": "居中偏上",
+     "box": {
+      "x": 335,
+      "y": 60,
+      "w": 330,
+      "h": 720
+     },
+     "at": "",
+     "from": 9.8,
+     "to": 11.6,
+     "role": "具象化30岁后越来越耐看的正向样板",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "30+耐看",
+     "position": "位置区中左",
+     "box": {
+      "x": 64,
+      "y": 72,
+      "w": 288,
+      "h": 259
+     },
+     "at": "三十多岁",
+     "from": 9.9,
+     "to": 11.5,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "“30+”弹出初帧，提示年龄节点。",
+     "sfx": "叮"
+    }
+   ]
+  },
+  "s009": {
+   "shotId": "s009",
+   "paragraph": "p02",
+   "start": 11.6,
+   "end": 12.8,
+   "asr": "气质越来越好，整",
+   "effect": "采用左图右字的非对称版式刷新视觉节奏，用冷蓝白字渲染清爽气质感。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "照片提供气质形象，大字把画面质感提炼为“气质上升”。",
+   "cuts": [
+    {
+     "second": 12.7,
+     "kind": "硬切",
+     "what": "叠层出现"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 11.6,
+     "to": 12.8,
+     "role": "保持统一背景画布衔接多张人像卡",
+     "motion": {
+      "edgeMotion": 0.008,
+      "edgeChanged": 0,
+      "solidShare": 0.207
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "黄色圆角细框白丝带衬衫长发女生微笑照",
+     "position": "偏左居中",
+     "box": {
+      "x": 145,
+      "y": 60,
+      "w": 410,
+      "h": 720
+     },
+     "at": "",
+     "from": 11.6,
+     "to": 12.7,
+     "role": "展现成熟优雅的好气质状态",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "气质",
+     "position": "位置区上右",
+     "box": {
+      "x": 622,
+      "y": 187,
+      "w": 253,
+      "h": 239
+     },
+     "at": "气质越来",
+     "from": 11.6,
+     "to": 12.7,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "提炼照片呈现的优雅特质“气质”。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "上升",
+     "position": "位置区中右",
+     "box": {
+      "x": 620,
+      "y": 455,
+      "w": 257,
+      "h": 219
+     },
+     "at": "气质越来",
+     "from": 11.6,
+     "to": 12.7,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "与T011组合明确正向变化趋势“上升”。"
+    },
+    {
+     "id": "o2",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "黄色圆角细框粉衬衫珍珠耳环女生微笑照（12.7秒切入）",
+     "position": "居中偏上",
+     "box": {
+      "x": 255,
+      "y": 60,
+      "w": 490,
+      "h": 720
+     },
+     "at": "",
+     "from": 12.7,
+     "to": 12.8,
+     "role": "提前0.1秒切入下镜“整张脸往上走”照片",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s010": {
+   "shotId": "s010",
+   "paragraph": "p02",
+   "start": 12.8,
+   "end": 14.4,
+   "asr": "张脸都在往上走。反",
+   "effect": "用最精致的一张人像配极简红色向上箭头，把正向趋势推至高潮。",
+   "device": "夸张",
+   "weight": "visual",
+   "weightReason": "精致人像配合红色向上箭头已完整传达“整张脸往上走”，无需叠字。",
+   "cuts": [
+    {
+     "second": 14.1,
+     "kind": "硬切",
+     "what": "叠层出现"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 12.8,
+     "to": 14.4,
+     "role": "统一底板承托精致人像与红箭头",
+     "motion": {
+      "edgeMotion": 0.003,
+      "edgeChanged": 0,
+      "solidShare": 0.212
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "黄色圆角细框粉衬衫珍珠耳环女生微笑照",
+     "position": "居中偏上",
+     "box": {
+      "x": 255,
+      "y": 60,
+      "w": 490,
+      "h": 720
+     },
+     "at": "",
+     "from": 12.8,
+     "to": 14.1,
+     "role": "呈现正向逆袭的巅峰精致状态",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "手绘红色向上粗箭头",
+     "position": "按框",
+     "box": {
+      "x": 750,
+      "y": 240,
+      "w": 120,
+      "h": 320
+     },
+     "at": "整张脸都",
+     "from": 12.8,
+     "to": 14.1,
+     "sound": false,
+     "source": "code",
+     "role": "直译“整张脸都在往上走”，替代文字完成高光收束。"
+    },
+    {
+     "id": "o2",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框清秀长发女生近照（14.1秒切入）",
+     "position": "居中偏上",
+     "box": {
+      "x": 270,
+      "y": 60,
+      "w": 460,
+      "h": 720
+     },
+     "at": "",
+     "from": 14.1,
+     "to": 14.4,
+     "role": "提前0.3秒切入下镜反面案例“好底子”照片",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s011": {
+   "shotId": "s011",
+   "paragraph": "p02",
+   "start": 14.4,
+   "end": 21.2,
+   "asr": "过来，也有人明明生了一副好底子，二十多岁就开始卡油腻浮肿，见一次减一次分。这说明什么？",
+   "effect": "先扬“好底子”再切油腻脸连砸三红字加嫌弃猫制造强焦虑，最后切回思考猫发问收口。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "素颜照展现油光暗沉状态，三连红字与嫌弃猫贴纸把负面问题精准命名并放大情绪。",
+   "cuts": [
+    {
+     "second": 20.23,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "波点底框选人像卡片",
+     "content": "浅灰白波点纯色底（承托撕纸人像卡与连砸红字）",
+     "position": "全屏",
+     "at": "",
+     "from": 14.4,
+     "to": 20.2,
+     "role": "保持统一底板以凸显反面人像与红字压迫感",
+     "motion": {
+      "edgeMotion": 0.011,
+      "edgeChanged": 0,
+      "solidShare": 0.212
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框清秀长发女生近照",
+     "position": "居中偏上",
+     "box": {
+      "x": 270,
+      "y": 60,
+      "w": 460,
+      "h": 720
+     },
+     "at": "",
+     "from": 14.4,
+     "to": 16.7,
+     "role": "展示“明明生了一副好底子”的初始优势",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o2",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框出油显老素颜女生正面近照",
+     "position": "居中偏上",
+     "box": {
+      "x": 270,
+      "y": 60,
+      "w": 460,
+      "h": 720
+     },
+     "at": "",
+     "from": 16.7,
+     "to": 20.2,
+     "role": "具象化20多岁开始垮、油腻浮肿的反面结果",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "垮",
+     "position": "位置区中左",
+     "box": {
+      "x": 93,
+      "y": 299,
+      "w": 129,
+      "h": 234
+     },
+     "at": "开始卡油",
+     "from": 17.5,
+     "to": 18,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "砸出首个症状字“垮”，开启负面三连击。",
+     "sfx": "叮"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "油刺",
+     "position": "位置区上左",
+     "box": {
+      "x": 142,
+      "y": 142,
+      "w": 157,
+      "h": 155
+     },
+     "at": "油腻浮肿",
+     "from": 18,
+     "to": 20.2,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "左上红字标出“油腻”，叠加视觉压迫感。",
+     "sfx": "重击"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "浮种",
+     "position": "位置区中右",
+     "box": {
+      "x": 563,
+      "y": 390,
+      "w": 228,
+      "h": 252
+     },
+     "at": "浮肿，见",
+     "from": 18.6,
+     "to": 20.2,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "右下红字补齐“浮肿”，与T014对角锁死反面印象。",
+     "sfx": "重击"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "双手抱胸一脸嫌弃的橘猫表情包",
+     "position": "按框",
+     "box": {
+      "x": 740,
+      "y": 454,
+      "w": 260,
+      "h": 480
+     },
+     "at": "见一次减",
+     "from": 19.2,
+     "to": 20.2,
+     "sound": false,
+     "source": "code",
+     "role": "在“见一次减一次分”处充当情绪嘴替，强化吐槽嫌弃感。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点底居中戴眼镜背蓝书包托腮思考的橘猫",
+     "position": "全屏底，猫居中",
+     "at": "",
+     "from": 20.2,
+     "to": 21.2,
+     "role": "承接“这说明什么”设问，将情绪转入下段理性归因",
+     "motion": {
+      "edgeMotion": 0.011,
+      "edgeChanged": 0,
+      "solidShare": 0.212
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s012": {
+   "shotId": "s012",
+   "paragraph": "p03",
+   "start": 21.2,
+   "end": 23.6,
+   "asr": "说明五官的耐看程度不是天注定的，",
+   "effect": "用清透半脸特写卡与对称发光大字定下“耐看非天注定”的新认知。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "半脸特写示范什么是耐看好底子，左右大字点明“耐看程度”主题词。",
+   "cuts": [
+    {
+     "second": 23.43,
+     "kind": "硬切",
+     "what": "叠层出现"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 21.2,
+     "to": 23.6,
+     "role": "延续统一画布承托清透人像特写卡",
+     "motion": {
+      "edgeMotion": 1,
+      "edgeChanged": 0.0269,
+      "solidShare": 0.256
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框白皙清透女生半脸眼鼻特写照",
+     "position": "居中偏上",
+     "box": {
+      "x": 295,
+      "y": 60,
+      "w": 410,
+      "h": 720
+     },
+     "at": "",
+     "from": 21.2,
+     "to": 23.4,
+     "role": "具象化好肤质带来的五官耐看度",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "耐看",
+     "position": "位置区上左",
+     "box": {
+      "x": 677,
+      "y": 540,
+      "w": 268,
+      "h": 234
+     },
+     "at": "看程度不",
+     "from": 22.2,
+     "to": 23.4,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "与T017对称夹住清透面孔，锁定“耐看”核心词。",
+     "sfx": "sfx.user-1e8f8f75ffa7e945.v1"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "程度",
+     "position": "位置区上右",
+     "box": {
+      "x": 714,
+      "y": 170,
+      "w": 265,
+      "h": 237
+     },
+     "at": "看程度不",
+     "from": 22.2,
+     "to": 23.4,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "与T016成组点出“耐看程度”论题主语。"
+    },
+    {
+     "id": "o2",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框女生双手轻抚脸颊护肤画面（23.4秒切入）",
+     "position": "居中偏上",
+     "box": {
+      "x": 160,
+      "y": 60,
+      "w": 680,
+      "h": 720
+     },
+     "at": "",
+     "from": 23.4,
+     "to": 23.6,
+     "role": "提前0.2秒切入下镜“是养出来的”护肤动作画面",
+     "sound": true,
+     "source": "model",
+     "sfx": "叮"
+    }
+   ]
+  },
+  "s013": {
+   "shotId": "s013",
+   "paragraph": "p03",
+   "start": 23.6,
+   "end": 24.6,
+   "asr": "是养出来的，而",
+   "effect": "以温柔护肤画面配巨型单字“养”落定核心信念，随后无缝切换白大褂讲师猫。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "护肤动作对应保养行为，巨型“养”字点破核心观点。",
+   "cuts": [
+    {
+     "second": 24.4,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "波点底框选人像卡片",
+     "content": "浅灰白波点纯色底承托护肤人物卡片",
+     "position": "全屏",
+     "at": "",
+     "from": 23.6,
+     "to": 24.4,
+     "role": "延续波点画布呈现“养出来”的护理画面",
+     "motion": {
+      "edgeMotion": 0.39,
+      "edgeChanged": 0.0075,
+      "solidShare": 0.167
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框女生双手轻抚脸颊护肤近景",
+     "position": "居中偏上",
+     "box": {
+      "x": 160,
+      "y": 60,
+      "w": 680,
+      "h": 720
+     },
+     "at": "",
+     "from": 23.6,
+     "to": 24.4,
+     "role": "直观演绎“养出来”的日常保养动作",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "养",
+     "position": "位置区中右",
+     "box": {
+      "x": 614,
+      "y": 418,
+      "w": 144,
+      "h": 311
+     },
+     "at": "是养出来",
+     "from": 23.6,
+     "to": 24.2,
+     "entrance": "直接出现",
+     "sound": false,
+     "source": "code",
+     "role": "用超大橙色单字“养”一字定音，强化“后天可改善”记忆点。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点底居中偏右穿白大褂举木教鞭的橘猫",
+     "position": "全屏底，猫居中偏右",
+     "at": "",
+     "from": 24.4,
+     "to": 24.6,
+     "role": "提前0.2秒切入下镜白大褂讲师姿态，转入干货拆解",
+     "motion": {
+      "edgeMotion": 1.697,
+      "edgeChanged": 0.0395,
+      "solidShare": 0.332
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s014": {
+   "shotId": "s014",
+   "paragraph": "p03",
+   "start": 24.6,
+   "end": 26.2,
+   "asr": "影响五官耐看度的核心，",
+   "effect": "借白大褂教鞭造型完成从情绪铺垫到专业科普课堂的场景切换。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "白大褂持教鞭赋予专业讲师身份，大字点出“核心”二字抓牢注意力。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底，居中偏右穿白大褂举木教鞭讲解的橘猫",
+     "position": "全屏底，猫居中偏右",
+     "at": "",
+     "from": 24.6,
+     "to": 26.2,
+     "role": "以专业讲师形象拉高后文护肤诊断的可信度",
+     "motion": {
+      "edgeMotion": 0.018,
+      "edgeChanged": 0,
+      "solidShare": 0.324
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "核心",
+     "position": "位置区上左",
+     "box": {
+      "x": 24,
+      "y": 48,
+      "w": 246,
+      "h": 226
+     },
+     "at": "核心，往",
+     "from": 25.8,
+     "to": 26.2,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "在左上角标出“核心”二字，预告关键痛点即将揭晓。",
+     "sfx": "叮"
+    }
+   ]
+  },
+  "s015": {
+   "shotId": "s015",
+   "paragraph": "p03",
+   "start": 26.2,
+   "end": 29,
+   "asr": "往往就是脸上最常见的四个小问题。痘痘",
+   "effect": "先用讲师猫+顶部数字总纲定框架，再无缝硬切入首个痛点“痘痘”开启四连击。",
+   "device": "证据",
+   "weight": "shared",
+   "weightReason": "猫咪教鞭导引与爆痘圆图具象呈现问题，红字给出精准目录与首个痛点名。",
+   "cuts": [
+    {
+     "second": 28.57,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点底，左下角白大褂橘猫持教鞭指向右上方",
+     "position": "全屏底，猫居左下",
+     "at": "",
+     "from": 26.2,
+     "to": 28.6,
+     "role": "以教鞭导引视线读完顶部总纲红字",
+     "motion": {
+      "edgeMotion": 0.006,
+      "edgeChanged": 0,
+      "solidShare": 0.235
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "最常见的4个小问题",
+     "position": "位置区上中",
+     "box": {
+      "x": 147,
+      "y": 125,
+      "w": 832,
+      "h": 200
+     },
+     "at": "上最常见",
+     "from": 27,
+     "to": 28.6,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "以数字清单红字“最常见的4个小问题”把复杂焦虑结构化。",
+     "sfx": "叮"
+    },
+    {
+     "id": "b2",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "波点底框选人像卡片",
+     "content": "浅灰白波点纯色底承托居中圆形爆痘脸颊特写",
+     "position": "全屏",
+     "at": "",
+     "from": 28.6,
+     "to": 29,
+     "role": "开启四大皮肤痛点的快速轮播展示",
+     "motion": {
+      "edgeMotion": 0.005,
+      "edgeChanged": 0,
+      "solidShare": 0.18
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "柔和羽化圆形遮罩的脸颊反复爆痘实拍特写",
+     "position": "正中偏上",
+     "box": {
+      "x": 310,
+      "y": 110,
+      "w": 380,
+      "h": 620
+     },
+     "at": "",
+     "from": 28.6,
+     "to": 29,
+     "role": "直观呈现第一个常见小问题“痘痘”",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "垕",
+     "position": "位置区中左",
+     "box": {
+      "x": 110,
+      "y": 259,
+      "w": 160,
+      "h": 255
+     },
+     "at": "痘痘毛孔",
+     "from": 28.6,
+     "to": 29,
+     "entrance": "跟画面一起切进来",
+     "sound": true,
+     "source": "code",
+     "role": "居圆图左侧点名首个皮肤痛点“痘痘”。",
+     "sfx": "重击"
+    }
+   ]
+  },
+  "s016": {
+   "shotId": "s016",
+   "paragraph": "p03",
+   "start": 29,
+   "end": 30,
+   "asr": "毛孔粗大、",
+   "effect": "复用居中圆图+左右拆分红字模板，在不到1秒内精准钉牢“毛孔粗大”痛点。",
+   "device": "证据",
+   "weight": "shared",
+   "weightReason": "特写照片呈现真实毛孔形态，红箭头与左右红字瞬间锁定问题名称。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 29,
+     "to": 30,
+     "role": "保持固定底板让四连痛点切换零跳转感",
+     "motion": {
+      "edgeMotion": 0.003,
+      "edgeChanged": 0,
+      "solidShare": 0.181
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "柔和羽化圆形遮罩的手指按压粗大毛孔特写照",
+     "position": "正中偏上",
+     "box": {
+      "x": 310,
+      "y": 110,
+      "w": 380,
+      "h": 620
+     },
+     "at": "",
+     "from": 29.1,
+     "to": 29.9,
+     "role": "直观展示第二个皮肤小问题“毛孔粗大”",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "毛孔",
+     "position": "位置区中左",
+     "box": {
+      "x": 37,
+      "y": 281,
+      "w": 267,
+      "h": 218
+     },
+     "at": "毛孔粗大",
+     "from": 29.1,
+     "to": 29.9,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "圆图左侧砸出“毛孔”，与T023成组点名痛点二。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "粗大",
+     "position": "位置区中右",
+     "box": {
+      "x": 710,
+      "y": 274,
+      "w": 269,
+      "h": 222
+     },
+     "at": "毛孔粗大",
+     "from": 29.1,
+     "to": 29.9,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "圆图右侧补全“粗大”，强化问题直观冲击。"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "指向毛孔的红色小弯箭头",
+     "position": "按框",
+     "box": {
+      "x": 530,
+      "y": 380,
+      "w": 70,
+      "h": 120
+     },
+     "at": "毛孔粗大",
+     "from": 29.1,
+     "to": 29.9,
+     "sound": false,
+     "source": "code",
+     "role": "在微距皮肤中精准圈出粗大毛孔焦点区域。"
+    }
+   ]
+  },
+  "s017": {
+   "shotId": "s017",
+   "paragraph": "p03",
+   "start": 30,
+   "end": 30.6,
+   "asr": "黑头",
+   "effect": "在统一坐标内极速闪切鼻头黑头与红字，维持四连痛点的紧凑冲力。",
+   "device": "证据",
+   "weight": "shared",
+   "weightReason": "鼻头特写提供直观痛点图证，左右红字同步命名“黑头”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 30,
+     "to": 30.6,
+     "role": "延续统一波点画布承接极速轮播",
+     "motion": {
+      "edgeMotion": 0.006,
+      "edgeChanged": 0,
+      "solidShare": 0.195
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "柔和羽化圆形遮罩的鼻子黑头实拍特写照",
+     "position": "正中偏上",
+     "box": {
+      "x": 310,
+      "y": 110,
+      "w": 380,
+      "h": 620
+     },
+     "at": "",
+     "from": 30,
+     "to": 30.5,
+     "role": "直观展示第三个皮肤问题“黑头”",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "黑",
+     "position": "位置区中左",
+     "box": {
+      "x": 114,
+      "y": 277,
+      "w": 217,
+      "h": 260
+     },
+     "at": "黑头暗沉",
+     "from": 30,
+     "to": 30.5,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "左侧红字与T025分列圆图两旁，点名“黑头”。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "头",
+     "position": "位置区中右",
+     "box": {
+      "x": 693,
+      "y": 277,
+      "w": 179,
+      "h": 260
+     },
+     "at": "黑头暗沉",
+     "from": 30,
+     "to": 30.5,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "右侧红字补全“黑头”，保持四连击版式一致。"
+    }
+   ]
+  },
+  "s018": {
+   "shotId": "s018",
+   "paragraph": "p03",
+   "start": 30.6,
+   "end": 31.6,
+   "asr": "暗沉发黄。",
+   "effect": "用全脸偏黄素颜照配左右红字完成四痛点速列闭环。",
+   "device": "证据",
+   "weight": "shared",
+   "weightReason": "素颜照展现真实偏黄肤色，左右红字精准总结出“暗沉发黄”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 30.6,
+     "to": 31.6,
+     "role": "延续统一波点底板完成四项痛点展示",
+     "motion": {
+      "edgeMotion": 0.002,
+      "edgeChanged": 0,
+      "solidShare": 0.16
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "柔和羽化圆形遮罩的肤色暗沉发黄女生素颜半身照",
+     "position": "正中偏上",
+     "box": {
+      "x": 310,
+      "y": 110,
+      "w": 380,
+      "h": 620
+     },
+     "at": "",
+     "from": 30.6,
+     "to": 31.5,
+     "role": "直观展示第四个皮肤问题“暗沉发黄”",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "暗沉",
+     "position": "位置区中左",
+     "box": {
+      "x": 35,
+      "y": 278,
+      "w": 269,
+      "h": 220
+     },
+     "at": "暗沉发黄",
+     "from": 30.6,
+     "to": 31.5,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "圆图左侧砸出“暗沉”，与T027成组点名痛点四。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "发荑",
+     "position": "位置区中右",
+     "box": {
+      "x": 708,
+      "y": 275,
+      "w": 271,
+      "h": 223
+     },
+     "at": "暗沉发黄",
+     "from": 30.6,
+     "to": 31.5,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "圆图右侧补全“发黄”，收束四大痛点清单。"
+    }
+   ]
+  },
+  "s019": {
+   "shotId": "s019",
+   "paragraph": "p03",
+   "start": 31.6,
+   "end": 33.4,
+   "asr": "只要针对性解决这四个问题，",
+   "effect": "通过“讲师猫+四小圆图同框”完成痛点汇总，把焦虑转为条理清晰的解题清单。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "四张圆图同屏配执笔讲师猫已完全表意“针对性解决这四个问题”，无需再叠大字。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点底，中下方穿白大褂手拿蓝笔与螺旋笔记本的橘猫",
+     "position": "全屏底，猫居中偏下",
+     "at": "",
+     "from": 31.6,
+     "to": 33.4,
+     "role": "以记录方案的讲师姿态承托头顶四项问题总览",
+     "motion": {
+      "edgeMotion": 0,
+      "edgeChanged": 0,
+      "solidShare": 0.152
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "圆形痘痘脸颊特写小图",
+     "position": "左上",
+     "box": {
+      "x": 40,
+      "y": 30,
+      "w": 200,
+      "h": 310
+     },
+     "at": "",
+     "from": 31.6,
+     "to": 33.4,
+     "role": "汇总痛点一：痘痘",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o2",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "圆形毛孔粗大特写小图",
+     "position": "中左偏上",
+     "box": {
+      "x": 270,
+      "y": 30,
+      "w": 200,
+      "h": 310
+     },
+     "at": "",
+     "from": 31.6,
+     "to": 33.4,
+     "role": "汇总痛点二：毛孔粗大",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o3",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "圆形黑头鼻特写小图",
+     "position": "中右偏上",
+     "box": {
+      "x": 530,
+      "y": 30,
+      "w": 200,
+      "h": 310
+     },
+     "at": "",
+     "from": 31.6,
+     "to": 33.4,
+     "role": "汇总痛点三：黑头",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o4",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "圆形暗沉发黄素颜小图",
+     "position": "右上",
+     "box": {
+      "x": 760,
+      "y": 30,
+      "w": 200,
+      "h": 310
+     },
+     "at": "",
+     "from": 31.6,
+     "to": 33.4,
+     "role": "汇总痛点四：暗沉发黄",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s020": {
+   "shotId": "s020",
+   "paragraph": "p03",
+   "start": 33.4,
+   "end": 34.6,
+   "asr": "五官的精致度和亲",
+   "effect": "首次全屏切出真实好肤质动态微笑，用对角蓝光大字具象化变美愿景。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "女生微笑近景直观呈现好皮肤颜值，对角大字把美感精准命名为“精致度”和“亲和力”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "全屏手持自然光皮肤清透女生微笑近景视频",
+     "position": "全屏",
+     "at": "",
+     "from": 33.4,
+     "to": 34.6,
+     "role": "用全屏实拍好状态打破波点框架，给观众强视觉愉悦与期待",
+     "motion": {
+      "edgeMotion": 7.868,
+      "edgeChanged": 0.2004,
+      "solidShare": 0.135
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "精致度",
+     "position": "位置区上左",
+     "box": {
+      "x": 0,
+      "y": 14,
+      "w": 366,
+      "h": 241
+     },
+     "at": "致度和亲",
+     "from": 34,
+     "to": 34.6,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "左上角蓝光白字提炼五官好状态的“精致度”收益。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "亲和力",
+     "position": "位置区下右",
+     "box": {
+      "x": 685,
+      "y": 637,
+      "w": 264,
+      "h": 174
+     },
+     "at": "亲和力都",
+     "from": 34.4,
+     "to": 34.6,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "右下角对角弹出，补齐“亲和力”情绪收益。"
+    }
+   ]
+  },
+  "s021": {
+   "shotId": "s021",
+   "paragraph": "p03",
+   "start": 34.6,
+   "end": 36.4,
+   "asr": "和力都会肉眼可见的提升。",
+   "effect": "延展同一微笑镜头并稳住对角蓝光双字，让观众带着变美期待进入第一项解决方案。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "连续自然微笑提供真实好肤质证明，对角双字定格两大收益关键词。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "延续s020的全屏皮肤清透女生微笑近景视频",
+     "position": "全屏",
+     "at": "",
+     "from": 34.6,
+     "to": 36.4,
+     "role": "以连贯舒缓的美好画面收束痛点归因段",
+     "motion": {
+      "edgeMotion": 3.546,
+      "edgeChanged": 0.07,
+      "solidShare": 0.151
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "精致度",
+     "position": "位置区上左",
+     "box": {
+      "x": 0,
+      "y": 14,
+      "w": 366,
+      "h": 241
+     },
+     "at": "和力都会",
+     "from": 34.6,
+     "to": 36.4,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "持续留屏巩固“精致度”提升记忆。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "亲和力",
+     "position": "位置区下右",
+     "box": {
+      "x": 685,
+      "y": 637,
+      "w": 264,
+      "h": 174
+     },
+     "at": "和力都会",
+     "from": 34.6,
+     "to": 36.4,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": false,
+     "source": "code",
+     "role": "持续留屏巩固“亲和力”提升记忆。"
+    }
+   ]
+  },
+  "s022": {
+   "shotId": "s022",
+   "paragraph": "p04",
+   "start": 36.4,
+   "end": 37.2,
+   "asr": "针对痘痘，",
+   "effect": "以“撕纸爆痘特写+正中大字”利落拉开方案一序幕。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "照片呈现真实痘痘状态，大字醒目命名开启第一项解决方案。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 36.4,
+     "to": 37.2,
+     "role": "回归统一波点底开启分项科普模块",
+     "motion": {
+      "edgeMotion": 0.003,
+      "edgeChanged": 0,
+      "solidShare": 0.212
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框脸颊泛红长痘局部特写照",
+     "position": "居中偏上",
+     "box": {
+      "x": 250,
+      "y": 70,
+      "w": 500,
+      "h": 700
+     },
+     "at": "",
+     "from": 36.4,
+     "to": 37.2,
+     "role": "直给第一项要解决的皮肤问题“痘痘”",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "痘痘",
+     "position": "位置区中中",
+     "box": {
+      "x": 377,
+      "y": 311,
+      "w": 250,
+      "h": 222
+     },
+     "at": "痘痘，你",
+     "from": 36.8,
+     "to": 37.2,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "居中充当章节标题，钉死“针对痘痘”的模块靶点。",
+     "sfx": "叮"
+    }
+   ]
+  },
+  "s023": {
+   "shotId": "s023",
+   "paragraph": "p04",
+   "start": 37.2,
+   "end": 38.4,
+   "asr": "你就用胶态瘤被",
+   "effect": "先用分屏对比+重击大字亮明“胶态硫”，迅速抢占心智并转回痛点深挖。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "分屏实拍展现涂抹与结果对比，大字标明背后起效的成分名“胶态硫”。",
+   "cuts": [
+    {
+     "second": 38.23,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "全屏左右分屏同一女生祛痘前后涂抹对比视频",
+     "position": "全屏",
+     "at": "",
+     "from": 37.2,
+     "to": 38.2,
+     "role": "以直观前后对比托起首推祛痘成分名",
+     "motion": {
+      "edgeMotion": 8.073,
+      "edgeChanged": 0.1823,
+      "solidShare": 0.172
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "胶态硫",
+     "position": "位置区下中",
+     "box": {
+      "x": 326,
+      "y": 584,
+      "w": 351,
+      "h": 220
+     },
+     "at": "态瘤被反",
+     "from": 37.8,
+     "to": 38.2,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "以清晰白蓝大字防止“胶态硫”听错，牢牢植入核心成分名。",
+     "sfx": "重击"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "波点底框选人像卡片",
+     "content": "浅灰白波点底居中圆角框反复冒痘女生侧脸照",
+     "position": "全屏",
+     "at": "",
+     "from": 38.2,
+     "to": 38.4,
+     "role": "提前0.2秒切入下镜反复冒痘痛点",
+     "motion": {
+      "edgeMotion": 8.073,
+      "edgeChanged": 0.1823,
+      "solidShare": 0.172
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "细圆角边框脸颊多发红肿痘女生侧脸照（38.2秒切入）",
+     "position": "居中偏上",
+     "box": {
+      "x": 250,
+      "y": 60,
+      "w": 500,
+      "h": 720
+     },
+     "at": "",
+     "from": 38.2,
+     "to": 38.4,
+     "role": "衔接下镜展示反复冒痘困扰",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s024": {
+   "shotId": "s024",
+   "paragraph": "p04",
+   "start": 38.4,
+   "end": 39.4,
+   "asr": "反复冒痘困扰，",
+   "effect": "用居中原相机痘肌侧脸卡直击反复长痘焦虑，无文字遮挡皮肤细节。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "清晰红肿痘肌特写本身即具备极强冲击力，无需叠字解说。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 38.4,
+     "to": 39.4,
+     "role": "统一波点底框住痛点照片避免粗糙感",
+     "motion": {
+      "edgeMotion": 0.001,
+      "edgeChanged": 0,
+      "solidShare": 0.137
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "蓝灰细圆角框年轻女生侧脸红肿冒痘近照",
+     "position": "居中偏上",
+     "box": {
+      "x": 250,
+      "y": 60,
+      "w": 500,
+      "h": 720
+     },
+     "at": "",
+     "from": 38.4,
+     "to": 39.4,
+     "role": "具象化“被反复冒痘困扰”的焦虑痛点",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s025": {
+   "shotId": "s025",
+   "paragraph": "p04",
+   "start": 39.4,
+   "end": 40.4,
+   "asr": "不仅显粗糙，",
+   "effect": "用近距粗糙痘肌卡加右侧巨型单字“糙”强化第一层衍生痛点。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "特写呈现凹凸肤质，单字“糙”直接给观感定调放大焦虑。",
+   "cuts": [
+    {
+     "second": 39.87,
+     "kind": "渐变",
+     "what": "不是换画面"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 39.4,
+     "to": 40.4,
+     "role": "维持波点底板连贯推进痘肌痛点组图",
+     "motion": {
+      "edgeMotion": 0.009,
+      "edgeChanged": 0,
+      "solidShare": 0.188
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "细圆角框手扶下颌粗糙痘肌近距特写照",
+     "position": "居中偏上",
+     "box": {
+      "x": 265,
+      "y": 60,
+      "w": 470,
+      "h": 720
+     },
+     "at": "",
+     "from": 39.4,
+     "to": 40.4,
+     "role": "呈现长痘导致的皮肤粗糙不平质感",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "糙",
+     "position": "位置区中右",
+     "box": {
+      "x": 739,
+      "y": 225,
+      "w": 171,
+      "h": 304
+     },
+     "at": "显粗糙，",
+     "from": 39.9,
+     "to": 40.4,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "以超大单字“糙”精准放大触觉和视觉上的粗糙不适。",
+     "sfx": "叮、叮"
+    }
+   ]
+  },
+  "s026": {
+   "shotId": "s026",
+   "paragraph": "p04",
+   "start": 40.4,
+   "end": 42.4,
+   "asr": "还容易留下痘印拉低颜值。而",
+   "effect": "左字左猫配右痘印卡把痛点焦虑推至极点，随即硬切入权威白皮书形成强解脱反差。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "照片呈现暗沉痘印，大字点名“痘印”而捂脸猫代观众表达崩溃烦躁。",
+   "cuts": [
+    {
+     "second": 42.23,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "波点底框选人像卡片",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 40.4,
+     "to": 42.2,
+     "role": "承托偏右痘印卡、左上红字与左下抓狂猫",
+     "motion": {
+      "edgeMotion": 0.024,
+      "edgeChanged": 0,
+      "solidShare": 0.115
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框脸颊深色痘印近距特写照",
+     "position": "居中偏右",
+     "box": {
+      "x": 380,
+      "y": 60,
+      "w": 470,
+      "h": 720
+     },
+     "at": "",
+     "from": 40.4,
+     "to": 42.2,
+     "role": "直观呈现反复长痘留下的明显痘印",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "双手捂脸抓狂的橘猫表情包",
+     "position": "按框",
+     "box": {
+      "x": 20,
+      "y": 480,
+      "w": 240,
+      "h": 480
+     },
+     "at": "还容易留",
+     "from": 40.5,
+     "to": 42.2,
+     "sound": false,
+     "source": "code",
+     "role": "在左下角充当崩溃情绪嘴替，放大“拉低颜值”的心理痛感。"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "痘印",
+     "position": "位置区上左",
+     "box": {
+      "x": 43,
+      "y": 96,
+      "w": 292,
+      "h": 274
+     },
+     "at": "痘印拉低",
+     "from": 41.3,
+     "to": 42.2,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "左上红字砸出“痘印”，锁定最让观众焦虑的长期颜值杀手。",
+     "sfx": "叮"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "权威文献与检测报告展示",
+     "content": "浅灰白波点底居中《中国身体皮肤护理白皮书》封面（42.2秒切入）",
+     "position": "全屏底，白皮书居中",
+     "at": "",
+     "from": 42.2,
+     "to": 42.4,
+     "role": "提前0.2秒切入下镜指南背书，开启权威反转",
+     "motion": {
+      "edgeMotion": 0.024,
+      "edgeChanged": 0,
+      "solidShare": 0.115
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s027": {
+   "shotId": "s027",
+   "paragraph": "p04",
+   "start": 42.4,
+   "end": 44.8,
+   "asr": "胶态瘤是被国家皮肤护理指南认证的一",
+   "effect": "用居中白皮书封面卷页过渡到认证内页，正式建立医学指南级信任背书。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "白皮书封面及权威正文原件本身就是核心视觉证据，无需后期大字干扰。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "权威文献与检测报告展示",
+     "content": "浅灰白波点底居中《中国身体皮肤护理白皮书》封面翻页展开至正文内页",
+     "position": "全屏",
+     "at": "",
+     "from": 42.4,
+     "to": 44.8,
+     "role": "以真实白皮书出版物坐实临床认证来源",
+     "motion": {
+      "edgeMotion": 0.004,
+      "edgeChanged": 0,
+      "solidShare": 0.482
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s028": {
+   "shotId": "s028",
+   "paragraph": "p04",
+   "start": 44.8,
+   "end": 46.4,
+   "asr": "线临床祛痘成分百",
+   "effect": "推进白皮书正文并用红线标出核心认证句，随即硬切第三方检测报告接力量化举证。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "原文截图配红色下划线本身构成完整权威举证，无需后期大字。",
+   "cuts": [
+    {
+     "second": 46.07,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "权威文献与检测报告展示",
+     "content": "推进放大的白皮书“认定结论”与多靶点作用机制内页",
+     "position": "全屏",
+     "at": "",
+     "from": 44.8,
+     "to": 46.1,
+     "role": "以指南原文配红线直接坐实一线临床地位",
+     "motion": {
+      "edgeMotion": 0.016,
+      "edgeChanged": 0,
+      "solidShare": 0.671
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "白皮书结论动态红色下划线",
+     "position": "按框",
+     "box": {
+      "x": 80,
+      "y": 150,
+      "w": 830,
+      "h": 65
+     },
+     "at": "一线临床",
+     "from": 44.8,
+     "to": 46.1,
+     "sound": true,
+     "source": "code",
+     "role": "在满屏专业文字中瞬间把视线锁死在“一线临床祛痘成分”核心句上。",
+     "sfx": "其他"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "权威文献与检测报告展示",
+     "content": "第三方白色《检测报告 TEST REPORT》全表页（46.1秒切入）",
+     "position": "全屏",
+     "at": "",
+     "from": 46.1,
+     "to": 46.4,
+     "role": "衔接下镜展示3%浓度致痘菌抑菌率报告",
+     "motion": {
+      "edgeMotion": 2.584,
+      "edgeChanged": 0.0674,
+      "solidShare": 0.499
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s029": {
+   "shotId": "s029",
+   "paragraph": "p04",
+   "start": 46.4,
+   "end": 47.6,
+   "asr": "分之三，浓度下致痘菌",
+   "effect": "由完整检测报告推近核心抑菌率表格并用红框锁列，为下一秒量化大字引爆打底。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "正式检测报告全景与推近红框本身即为最强量化举证。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "权威文献与检测报告展示",
+     "content": "白色第三方《检测报告 TEST REPORT》全表推近至抑菌率测试表区",
+     "position": "全屏",
+     "at": "",
+     "from": 46.4,
+     "to": 47.6,
+     "role": "以真实检测数据表格坐实成分高抑菌率",
+     "motion": {
+      "edgeMotion": 0.002,
+      "edgeChanged": 0,
+      "solidShare": 0.481
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "检测报告抑菌率列动态红框",
+     "position": "按框",
+     "box": {
+      "x": 610,
+      "y": 420,
+      "w": 140,
+      "h": 380
+     },
+     "at": "分之三，",
+     "from": 46.4,
+     "to": 47.6,
+     "sound": false,
+     "source": "code",
+     "role": "圈定表格中满列>99.9%的抑菌率指标，帮观众一眼看懂核心证据。"
+    }
+   ]
+  },
+  "s030": {
+   "shotId": "s030",
+   "paragraph": "p04",
+   "start": 47.6,
+   "end": 49.8,
+   "asr": "消杀率高达百分之九十九，并且里",
+   "effect": "在红框报告表格上重砸巨型金字“99.99%”，完成胶态硫高消杀率的终极证据定格。",
+   "device": "证据",
+   "weight": "shared",
+   "weightReason": "检测报告表格提供底层真实凭证，居中金色大字将关键数字放大成核心记忆点。",
+   "cuts": [
+    {
+     "second": 49.43,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "权威文献与检测报告展示",
+     "content": "放大后的第三方检测报告抑菌率核心表格",
+     "position": "全屏",
+     "at": "",
+     "from": 47.6,
+     "to": 49.4,
+     "role": "以真实报告原件作高公信力底图",
+     "motion": {
+      "edgeMotion": 0.005,
+      "edgeChanged": 0,
+      "solidShare": 0.209
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "检测报告抑菌率与标准注动态红框",
+     "position": "按框",
+     "box": {
+      "x": 610,
+      "y": 180,
+      "w": 300,
+      "h": 630
+     },
+     "at": "菌消杀率",
+     "from": 47.6,
+     "to": 49.4,
+     "sound": false,
+     "source": "code",
+     "role": "同步锁定表格右侧抑菌率均值列与底部国标判断依据。"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "9999%",
+     "position": "位置区中中",
+     "box": {
+      "x": 270,
+      "y": 376,
+      "w": 436,
+      "h": 203
+     },
+     "at": "百分之九",
+     "from": 48.4,
+     "to": 49.4,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "将报告表格里的细小数据提炼为巨型金色“99.99%”，制造强记忆锚点。",
+     "sfx": "重击"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D蓝白透明分子球结构旋转动画（49.4秒切入）",
+     "position": "全屏",
+     "at": "",
+     "from": 49.4,
+     "to": 49.8,
+     "role": "提前0.4秒切入下镜复配PCA锌微观机理",
+     "motion": {
+      "edgeMotion": 0.005,
+      "edgeChanged": 0,
+      "solidShare": 0.209
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s031": {
+   "shotId": "s031",
+   "paragraph": "p04",
+   "start": 49.8,
+   "end": 51,
+   "asr": "面复配的PCAC能",
+   "effect": "用3D分子动画托起居中“PCA锌”大字，顺滑切入控油疏通机理讲解。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "分子动画营造科研复配氛围，大字明确标出具体成分名“PCA锌”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏蓝白光感3D化学分子结构与金色微球动画",
+     "position": "全屏",
+     "at": "",
+     "from": 49.8,
+     "to": 51,
+     "role": "营造配方科研感并承托复配成分名大字",
+     "motion": {
+      "edgeMotion": 2.455,
+      "edgeChanged": 0.064,
+      "solidShare": 0.215
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "PCA锌",
+     "position": "位置区中中",
+     "box": {
+      "x": 225,
+      "y": 282,
+      "w": 537,
+      "h": 285
+     },
+     "at": "AC能够",
+     "from": 50.7,
+     "to": 51,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "居中明示复配成分“PCA锌”，强化配方专业记忆。",
+     "sfx": "重击"
+    }
+   ]
+  },
+  "s032": {
+   "shotId": "s032",
+   "paragraph": "p04",
+   "start": 51,
+   "end": 52.4,
+   "asr": "够抑制油脂合成酶，",
+   "effect": "以清晰毛囊皮脂腺剖面动画直译晦涩控油术语，保持科普干净流畅。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "清晰的皮脂腺医学剖面图本身已直接解释控油源头。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏皮肤毛囊与两侧黄色皮脂腺解剖剖面动画",
+     "position": "全屏",
+     "at": "",
+     "from": 51,
+     "to": 52.4,
+     "role": "可视化演示PCA锌抑制油脂合成酶的源头控油过程",
+     "motion": {
+      "edgeMotion": 0.553,
+      "edgeChanged": 0.0031,
+      "solidShare": 0.162
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s033": {
+   "shotId": "s033",
+   "paragraph": "p04",
+   "start": 52.4,
+   "end": 53.6,
+   "asr": "疏通堵塞的毛孔，",
+   "effect": "借3D清孔解压画面直观落实“疏通堵塞毛孔”，并以末尾提示音无缝衔接下镜否定操作。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "黑垢被冲空变净的动态本身是最直观的功效呈现。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D毛孔断面清澈水流冲走黑褐色角栓动画",
+     "position": "全屏",
+     "at": "",
+     "from": 52.4,
+     "to": 53.6,
+     "role": "以解压视觉直观演示疏通堵塞毛孔效果",
+     "motion": {
+      "edgeMotion": 2.004,
+      "edgeChanged": 0.0353,
+      "solidShare": 0.488
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s034": {
+   "shotId": "s034",
+   "paragraph": "p04",
+   "start": 53.6,
+   "end": 55.2,
+   "asr": "不用叠加厚重护肤品，",
+   "effect": "借虚化满桌瓶罐与双臂打叉猫配大红叉，趣味化降低观众对护肤步骤繁琐的抵触。",
+   "device": "夸张",
+   "weight": "visual",
+   "weightReason": "瓶罐背景+双臂打叉猫+大红叉三者合体已把“不用叠加厚重护肤品”演得淋漓尽致。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "虚化梳妆台满桌护肤瓶罐背景前双臂交叉拒绝的拟人橘猫IP",
+     "position": "全屏底，猫居中偏左",
+     "at": "",
+     "from": 53.6,
+     "to": 55.2,
+     "role": "用拟人拒绝姿态演活“不用厚重叠加”的减负卖点",
+     "motion": {
+      "edgeMotion": 0.791,
+      "edgeChanged": 0,
+      "solidShare": 0.129
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "正红色粗体大叉号",
+     "position": "按框",
+     "box": {
+      "x": 520,
+      "y": 70,
+      "w": 320,
+      "h": 480
+     },
+     "at": "不用叠加",
+     "from": 53.6,
+     "to": 55.2,
+     "sound": false,
+     "source": "code",
+     "role": "叠加在右上角放大否定信号，一眼传达“拒绝厚重叠加”。"
+    }
+   ]
+  },
+  "s035": {
+   "shotId": "s035",
+   "paragraph": "p04",
+   "start": 55.2,
+   "end": 56.6,
+   "asr": "每晚薄涂在痘痘部位，",
+   "effect": "以零滤镜居家实拍直观演示“每晚薄涂”，打通从机理信任到上手使用的心理路径。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "清晰的上脸薄涂动作本身就是完整用法教学，无需叠字。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "全屏居家洗漱台戴发带痘肌女生单指薄涂额头痘痘实拍视频",
+     "position": "全屏",
+     "at": "",
+     "from": 55.2,
+     "to": 56.6,
+     "role": "还原真实睡前薄涂场景，示范极简用法",
+     "motion": {
+      "edgeMotion": 1.515,
+      "edgeChanged": 0.0268,
+      "solidShare": 0.282
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s036": {
+   "shotId": "s036",
+   "paragraph": "p04",
+   "start": 56.6,
+   "end": 59,
+   "asr": "坚持一段时间就能看到痘痘消退",
+   "effect": "以2.4秒全屏同人动态左右分屏无遮挡交付祛痘成果，收割第一波强信任。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "同人左右动态对比图本身就是最硬核的效果实证，叠字反而显刻意。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "全屏左右1:1分屏同一素人女生祛痘前后动态对比视频",
+     "position": "全屏",
+     "at": "",
+     "from": 56.6,
+     "to": 59,
+     "role": "用真实动态前后对照证明坚持薄涂可见痘痘消退",
+     "motion": {
+      "edgeMotion": 3.706,
+      "edgeChanged": 0.0741,
+      "solidShare": 0.11
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s037": {
+   "shotId": "s037",
+   "paragraph": "p04",
+   "start": 59,
+   "end": 60,
+   "asr": "还能减少反复。",
+   "effect": "由分屏落回全屏独幅干净素颜微笑，圆满收束胶态硫祛痘方案。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "整张干净透亮的素颜笑脸直接传达出“稳定少反复”的长期结果。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "全屏纯白背景同一女生穿灰T恤素颜干净微笑近景视频",
+     "position": "全屏",
+     "at": "",
+     "from": 59,
+     "to": 60,
+     "role": "将模块一最终记忆定格在稳定无反复的好皮肤状态",
+     "motion": {
+      "edgeMotion": 0.668,
+      "edgeChanged": 0.0082,
+      "solidShare": 0.501
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s038": {
+   "shotId": "s038",
+   "paragraph": "p05",
+   "start": 60,
+   "end": 61.6,
+   "asr": "而第二个困扰大家的问题就",
+   "effect": "复用白大褂讲师猫完成模块一到模块二的整洁换章过渡。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "白大褂猫居中讲课的固定视觉符号已足够交代新章节开启，无需叠字。",
+   "cuts": [
+    {
+     "second": 61.43,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点底居中穿白大褂举木教鞭讲解的橘猫",
+     "position": "全屏底，猫居中",
+     "at": "",
+     "from": 60,
+     "to": 61.4,
+     "role": "以固定讲师形象宣布第二个问题开始",
+     "motion": {
+      "edgeMotion": 0.01,
+      "edgeChanged": 0,
+      "solidShare": 0.332
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "波点底框选人像卡片",
+     "content": "浅灰白波点纯色底（61.4秒渐变转入偏左毛孔特写卡）",
+     "position": "全屏",
+     "at": "",
+     "from": 61.4,
+     "to": 61.6,
+     "role": "衔接下镜亮出毛孔粗大图文卡",
+     "motion": {
+      "edgeMotion": 0.01,
+      "edgeChanged": 0,
+      "solidShare": 0.332
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框鼻侧粗大毛孔特写照（61.4秒渐入）",
+     "position": "偏左居中",
+     "box": {
+      "x": 110,
+      "y": 60,
+      "w": 420,
+      "h": 720
+     },
+     "at": "",
+     "from": 61.4,
+     "to": 61.6,
+     "role": "提前0.2秒渐入下镜毛孔粗大特写",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s039": {
+   "shotId": "s039",
+   "paragraph": "p05",
+   "start": 61.6,
+   "end": 62.6,
+   "asr": "是毛孔粗大。",
+   "effect": "用左图右字的清晰海报排版钉死痛点二主题“毛孔粗大”。",
+   "device": "证据",
+   "weight": "shared",
+   "weightReason": "照片呈现明显毛孔纹理，右侧红光大字将其精准命名为“毛孔粗大”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 61.6,
+     "to": 62.6,
+     "role": "以干净留白承托左侧特写图与右侧两行大字",
+     "motion": {
+      "edgeMotion": 1.537,
+      "edgeChanged": 0.0155,
+      "solidShare": 0.212
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框鼻翼与脸颊粗大毛孔近照",
+     "position": "偏左居中",
+     "box": {
+      "x": 110,
+      "y": 60,
+      "w": 420,
+      "h": 720
+     },
+     "at": "",
+     "from": 61.6,
+     "to": 62.6,
+     "role": "直观展示毛孔粗大皮肤问题",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "毛孔",
+     "position": "位置区上右",
+     "box": {
+      "x": 37,
+      "y": 281,
+      "w": 267,
+      "h": 218
+     },
+     "at": "就是毛孔",
+     "from": 61.6,
+     "to": 62.5,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "右侧上行大字，与T209合标痛点二名称“毛孔”。"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "粗六",
+     "position": "位置区中右",
+     "box": {
+      "x": 604,
+      "y": 429,
+      "w": 254,
+      "h": 219
+     },
+     "at": "就是毛孔",
+     "from": 61.6,
+     "to": 62.5,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "右侧下行大字补全“粗大”，锁定本段主题。"
+    }
+   ]
+  },
+  "s040": {
+   "shotId": "s040",
+   "paragraph": "p05",
+   "start": 62.6,
+   "end": 64,
+   "asr": "很多人毛孔粗大的根源",
+   "effect": "将毛孔特写拉至全屏超近距，完成从表皮现象到皮下微观成因的景别过渡。",
+   "device": "夸张",
+   "weight": "visual",
+   "weightReason": "极具冲击力的全屏微距毛孔画面本身就承担了焦虑放大与空间推进作用。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "全屏超微距真人鼻翼与面颊密集粗大毛孔实拍特写",
+     "position": "全屏",
+     "at": "",
+     "from": 62.6,
+     "to": 64,
+     "role": "最大化呈现毛孔粗大细节并自然引出皮下成因",
+     "motion": {
+      "edgeMotion": 3.189,
+      "edgeChanged": 0.0273,
+      "solidShare": 0.498
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s041": {
+   "shotId": "s041",
+   "paragraph": "p05",
+   "start": 64,
+   "end": 65.4,
+   "asr": "就是皮肤出油。过多",
+   "effect": "钻入3D皮脂腺断面并正中砸出亮黄归因大字，清晰确立“出油过多”的源头认知。",
+   "device": "比喻",
+   "weight": "shared",
+   "weightReason": "3D皮脂腺断面图展示出油器官，居中黄字一语道破“皮肤出油过多”核心归因。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D皮肤毛囊与两侧鲜黄皮脂腺横切剖面动画",
+     "position": "全屏",
+     "at": "",
+     "from": 64,
+     "to": 65.4,
+     "role": "可视化揭示毛孔粗大的皮下出油根源",
+     "motion": {
+      "edgeMotion": 5.507,
+      "edgeChanged": 0.1377,
+      "solidShare": 0.089
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "皮肤出油过多",
+     "position": "位置区中中",
+     "box": {
+      "x": 164,
+      "y": 382,
+      "w": 667,
+      "h": 228
+     },
+     "at": "就是皮肤",
+     "from": 64.1,
+     "to": 65.4,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "居中砸出“皮肤出油过多”，把微观解剖图翻译成一句核心病因。"
+    }
+   ]
+  },
+  "s042": {
+   "shotId": "s042",
+   "paragraph": "p05",
+   "start": 65.4,
+   "end": 67.4,
+   "asr": "多余的油脂，长期堵塞毛孔，",
+   "effect": "以俯视3D群孔堵塞演变直观演绎“多余油脂长期堵塞毛孔”。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "毛孔从塞满油脂到泛红堵塞的过程完全由3D动画直给，无需文字解说。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D皮肤表层俯视多毛孔被油脂堵塞并泛红动画",
+     "position": "全屏",
+     "at": "",
+     "from": 65.4,
+     "to": 67.4,
+     "role": "可视化展示油脂堵塞毛孔的第一步恶化",
+     "motion": {
+      "edgeMotion": 1.764,
+      "edgeChanged": 0.0413,
+      "solidShare": 0.771
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s043": {
+   "shotId": "s043",
+   "paragraph": "p05",
+   "start": 67.4,
+   "end": 68.8,
+   "asr": "把毛孔慢慢变大，",
+   "effect": "用3D单毛囊胀大剖面直译“把毛孔慢慢变大”，强化物理因果说服力。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "囊壁逐渐被撑大的视觉形变直译了“把毛孔慢慢撑大”，不需额外叠字。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D单个毛囊纵切被积聚油脂逐渐撑大膨胀动画",
+     "position": "全屏",
+     "at": "",
+     "from": 67.4,
+     "to": 68.8,
+     "role": "直观演绎油脂把毛孔撑粗的物理过程",
+     "motion": {
+      "edgeMotion": 0.987,
+      "edgeChanged": 0.0099,
+      "solidShare": 0.503
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s044": {
+   "shotId": "s044",
+   "paragraph": "p05",
+   "start": 68.8,
+   "end": 70,
+   "asr": "让毛孔一旦变粗，",
+   "effect": "由单个毛孔断面拉回3D脸颊表皮群孔，让观众感知毛孔变粗后的面部视觉影响。",
+   "device": "夸张",
+   "weight": "visual",
+   "weightReason": "成片清晰扩大的CG毛孔视觉已直接给出“一旦变粗”的状态，无需叠字。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D仿真闭眼女性面颊密集粗大毛孔特写动画",
+     "position": "全屏",
+     "at": "",
+     "from": 68.8,
+     "to": 70,
+     "role": "将微观膨胀结果映射回面部直观状态",
+     "motion": {
+      "edgeMotion": 0.341,
+      "edgeChanged": 0,
+      "solidShare": 0.305
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s045": {
+   "shotId": "s045",
+   "paragraph": "p05",
+   "start": 70,
+   "end": 72.6,
+   "asr": "又会吸附空气中的灰尘和老废角质。久",
+   "effect": "用成群灰尘角质颗粒涌入毛孔完成恶性循环闭环，随即硬切回真实素颜恶果卡。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "杂质不断灌入敞开毛孔的微观动态直接说明了“吸附灰尘和老废角质”。",
+   "cuts": [
+    {
+     "second": 72.4,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D粗大毛孔持续吸附粉紫灰尘与老废角质颗粒动画",
+     "position": "全屏",
+     "at": "",
+     "from": 70,
+     "to": 72.4,
+     "role": "把粗大毛孔诱发暗沉发黄的因果机制讲透",
+     "motion": {
+      "edgeMotion": 0.736,
+      "edgeChanged": 0.0104,
+      "solidShare": 0.41
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "波点底框选人像卡片",
+     "content": "浅灰白波点纯色底，上方滑入两张圆角暗沉油腻皮肤特写卡（72.4秒切入）",
+     "position": "全屏",
+     "at": "",
+     "from": 72.4,
+     "to": 72.6,
+     "role": "提前0.2秒切回真实素颜图展示最终恶果",
+     "motion": {
+      "edgeMotion": 15.027,
+      "edgeChanged": 0.2553,
+      "solidShare": 0.192
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "左：暗沉无光素颜半脸卡；右：油腻粗糙反光脸颊卡（72.4秒滑入）",
+     "position": "中上部左右并排",
+     "box": {
+      "x": 80,
+      "y": 90,
+      "w": 840,
+      "h": 480
+     },
+     "at": "",
+     "from": 72.4,
+     "to": 72.6,
+     "role": "衔接下镜呈现暗沉无光与油腻粗糙的实拍恶果",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s046": {
+   "shotId": "s046",
+   "paragraph": "p05",
+   "start": 72.6,
+   "end": 75.6,
+   "asr": "而久之，皮肤就会变得暗沉，无光，柔密又粗糙，",
+   "effect": "用并排双局部卡、对角双红字和右下角流油瘫猫贴纸把油腻暗沉焦虑推到顶峰。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "两张皮肤卡展现真实质感，双红字精准定性恶果，流油瘫猫把油腻感夸张具象化。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 72.6,
+     "to": 75.6,
+     "role": "以整洁底板承托双局部对比卡、对角红字与流油猫梗图",
+     "motion": {
+      "edgeMotion": 0.021,
+      "edgeChanged": 0,
+      "solidShare": 0.161
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "左侧圆角细框暗沉无光女生素颜半脸照",
+     "position": "中上偏左",
+     "box": {
+      "x": 85,
+      "y": 140,
+      "w": 380,
+      "h": 450
+     },
+     "at": "",
+     "from": 72.6,
+     "to": 75.6,
+     "role": "对应呈现“暗沉无光”皮肤恶果",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o2",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "右侧圆角细框油光粗糙苹果肌近照",
+     "position": "中上偏右",
+     "box": {
+      "x": 525,
+      "y": 140,
+      "w": 380,
+      "h": 450
+     },
+     "at": "",
+     "from": 72.6,
+     "to": 75.6,
+     "role": "对应呈现“油腻粗糙”皮肤恶果",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "瘫在沙发上全身流油的橘猫表情包",
+     "position": "按框",
+     "box": {
+      "x": 670,
+      "y": 480,
+      "w": 330,
+      "h": 460
+     },
+     "at": "而久之，",
+     "from": 72.6,
+     "to": 75.6,
+     "sound": false,
+     "source": "code",
+     "role": "用拟人全身滴油的夸张画面制造强烈大油田视觉记忆与共鸣。"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "暗沉无光",
+     "position": "位置区中左",
+     "box": {
+      "x": 155,
+      "y": 541,
+      "w": 241,
+      "h": 124
+     },
+     "at": "暗沉，无",
+     "from": 73.9,
+     "to": 75.6,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "压于左图下方定性“暗沉无光”。",
+     "sfx": "叮"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "油腻柤糙",
+     "position": "位置区上右",
+     "box": {
+      "x": 549,
+      "y": 58,
+      "w": 313,
+      "h": 147
+     },
+     "at": "柔密又粗",
+     "from": 74.8,
+     "to": 75.6,
+     "entrance": "弹出放大",
+     "识别核对": {
+      "口播对不上": true,
+      "看截图": "还没确认"
+     },
+     "sound": true,
+     "source": "code",
+     "role": "压于右图上方定性“油腻粗糙”，与T211形成对角节奏。",
+     "sfx": "重击"
+    }
+   ]
+  },
+  "s047": {
+   "shotId": "s047",
+   "paragraph": "p05",
+   "start": 75.6,
+   "end": 78.8,
+   "asr": "大大拉低五官的精致感。而对付他们最有效的就是",
+   "effect": "借撕纸全脸素颜加三枚向下红箭头坐实“拉低精致感”，末拍硬切真人上脸开启方案二。",
+   "device": "夸张",
+   "weight": "visual",
+   "weightReason": "全脸油光暗沉素颜配合三枚醒目向下红箭头已完整传递“大大拉低五官精致感”。",
+   "cuts": [
+    {
+     "second": 78.47,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "波点底框选人像卡片",
+     "content": "浅灰白波点纯色底承托居中撕纸全脸油暗素颜视频",
+     "position": "全屏",
+     "at": "",
+     "from": 75.6,
+     "to": 78.5,
+     "role": "将局部毛孔暗沉拉回全脸颜值损伤收束痛点段",
+     "motion": {
+      "edgeMotion": 0.551,
+      "edgeChanged": 0.0059,
+      "solidShare": 0.149
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框暗沉泛油女生素颜正面视频",
+     "position": "居中偏上",
+     "box": {
+      "x": 200,
+      "y": 60,
+      "w": 600,
+      "h": 720
+     },
+     "at": "",
+     "from": 75.6,
+     "to": 78.5,
+     "role": "直观呈现油腻暗沉对全脸五官精致度的拖累",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "三枚并排向下的鲜红粗箭头",
+     "position": "按框",
+     "box": {
+      "x": 660,
+      "y": 420,
+      "w": 200,
+      "h": 360
+     },
+     "at": "官的精致",
+     "from": 76.4,
+     "to": 78.8,
+     "sound": false,
+     "source": "code",
+     "role": "以三倍重复的向下箭头图形化放大“大大拉低精致感”，与前段向上箭头形成强反差呼应。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "全屏洗漱台前素颜女生手持白管往脸上涂抹护肤品视频（78.5秒切入）",
+     "position": "全屏",
+     "at": "",
+     "from": 78.5,
+     "to": 78.8,
+     "role": "提前0.3秒切入方案二上脸实拍引出药用层孔菌",
+     "motion": {
+      "edgeMotion": 3.094,
+      "edgeChanged": 0.0614,
+      "solidShare": 0.264
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s048": {
+   "shotId": "s048",
+   "paragraph": "p06",
+   "start": 78.8,
+   "end": 80,
+   "asr": "使用药用层孔菌",
+   "effect": "借居家上脸实拍自然引出方案二，并以左上金黄大字锚定“药用层孔菌”成分认知。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "真人上脸动作给出护肤场景，左上大字明确标出“药用层孔菌”成分名。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "全屏洗漱台前穿白浴袍女生涂抹白色管状护肤品近景实拍",
+     "position": "全屏",
+     "at": "",
+     "from": 78.8,
+     "to": 80,
+     "role": "将新成分具象落到日常护肤涂抹动作上",
+     "motion": {
+      "edgeMotion": 4.665,
+      "edgeChanged": 0.09,
+      "solidShare": 0.175
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "药用层孔菌",
+     "position": "位置区上左",
+     "box": {
+      "x": 12,
+      "y": 29,
+      "w": 533,
+      "h": 200
+     },
+     "at": "药用层孔",
+     "from": 79.1,
+     "to": 79.9,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "左上角醒目亮出“药用层孔菌”，防止生僻词听混并确立方案二主角。",
+     "sfx": "叮"
+    }
+   ]
+  },
+  "s049": {
+   "shotId": "s049",
+   "paragraph": "p06",
+   "start": 80,
+   "end": 81.4,
+   "asr": "要用层孔菌，富含二十",
+   "effect": "先以林间野生层孔菌微距建立天然原料感，再于镜末叠出论文表格与量化大字转入科研背书。",
+   "device": "证据",
+   "weight": "shared",
+   "weightReason": "菌类微距与成分表展现天然科研来源，大字把密集成分表浓缩为“20多种活性三萜”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏林间树干苔藓上生长的野生药用层孔菌微距实拍",
+     "position": "全屏",
+     "at": "",
+     "from": 80,
+     "to": 81.4,
+     "role": "展示天然珍稀菌类原料本貌并作下秒成分表的自然底图",
+     "motion": {
+      "edgeMotion": 18.707,
+      "edgeChanged": 0.4682,
+      "solidShare": 0.23
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "权威文献与检测报告展示",
+     "content": "学术论文《表1 药用拟层孔菌中的三萜及甾体类成分》表格页",
+     "position": "居中偏上",
+     "box": {
+      "x": 210,
+      "y": 30,
+      "w": 580,
+      "h": 780
+     },
+     "at": "",
+     "from": 81.2,
+     "to": 81.4,
+     "role": "用24种化学成分表佐证“富含20多种活性三萜”",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "20多种活性三萜",
+     "position": "位置区中中",
+     "box": {
+      "x": 86,
+      "y": 279,
+      "w": 821,
+      "h": 249
+     },
+     "at": "二十多种",
+     "from": 81.2,
+     "to": 81.4,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "在密集论文成分表正中提炼出“20多种活性三萜”，帮观众零成本记牢卖点。"
+    }
+   ]
+  },
+  "s050": {
+   "shotId": "s050",
+   "paragraph": "p06",
+   "start": 81.4,
+   "end": 82.6,
+   "asr": "多种活性三贴，",
+   "effect": "用学术论文24种三萜成分表叠压居中大字，建立极强专业成分含金量背书。",
+   "device": "证据",
+   "weight": "shared",
+   "weightReason": "论文成分表提供硬核学术原件证明，居中大字将其凝练为易记量化亮点。",
+   "cuts": [
+    {
+     "second": 82.47,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "权威文献与检测报告展示",
+     "content": "林间层孔菌底图上居中悬浮《表1 药用拟层孔菌中的三萜及甾体类成分》论文表",
+     "position": "全屏",
+     "at": "",
+     "from": 81.4,
+     "to": 82.5,
+     "role": "以密集分子式学术表坐实高含量活性三萜",
+     "motion": {
+      "edgeMotion": 13.347,
+      "edgeChanged": 0.3471,
+      "solidShare": 0.02
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "20多种活性三萜",
+     "position": "位置区中中",
+     "box": {
+      "x": 86,
+      "y": 279,
+      "w": 821,
+      "h": 249
+     },
+     "at": "多种活性",
+     "from": 81.4,
+     "to": 82.5,
+     "entrance": "弹出放大",
+     "carried": true,
+     "sound": true,
+     "source": "code",
+     "role": "用大字“20多种活性三萜”把复杂化学清单翻译成一眼能记住的硬卖点。",
+     "sfx": "重击"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏清澈水花包裹金黄精华瓶动态画面（82.5秒切入）",
+     "position": "全屏",
+     "at": "",
+     "from": 82.5,
+     "to": 82.6,
+     "role": "提前0.1秒切入下镜“调节皮肤水油平衡”机理展示",
+     "motion": {
+      "edgeMotion": 47.712,
+      "edgeChanged": 0.8485,
+      "solidShare": 0.605
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s051": {
+   "shotId": "s051",
+   "paragraph": "p06",
+   "start": 82.6,
+   "end": 83.8,
+   "asr": "既能调节皮肤水油",
+   "effect": "以高亮清澈水花配金黄液体意象化表达“调节皮肤水油”，瞬间拉高高级感。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "水花与金黄液体的纯粹动态直接传达“水油调和”，无需文字干扰。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏纯白棚拍清澈水花包裹金黄精华液商业概念动画",
+     "position": "全屏",
+     "at": "",
+     "from": 82.6,
+     "to": 83.8,
+     "role": "具象演绎清爽水润的水油调节功效",
+     "motion": {
+      "edgeMotion": 2.067,
+      "edgeChanged": 0.0401,
+      "solidShare": 0.572
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s052": {
+   "shotId": "s052",
+   "paragraph": "p06",
+   "start": 83.8,
+   "end": 84.2,
+   "asr": "平衡，",
+   "effect": "以0.4秒微观水油交融渗透镜作为桥梁，顺滑过渡到下一镜毛孔收缩。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "水滴穿透油膜平衡渗透的微观画面已精准对应“平衡”。",
+   "cuts": [
+    {
+     "second": 84.07,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D清透水滴穿透表皮油膜渗透肌底微观动画",
+     "position": "全屏",
+     "at": "",
+     "from": 83.8,
+     "to": 84.1,
+     "role": "可视化演示皮肤水油达到平衡状态",
+     "motion": {
+      "edgeMotion": 5.284,
+      "edgeChanged": 0.0845,
+      "solidShare": 0.517
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D皮肤断面单个粗大毛孔排垢收缩动画（84.1秒渐变入）",
+     "position": "全屏",
+     "at": "",
+     "from": 84.1,
+     "to": 84.2,
+     "role": "渐变衔接下镜收缩毛孔过程",
+     "motion": {
+      "edgeMotion": 4.857,
+      "edgeChanged": 0.0663,
+      "solidShare": 0.527
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s053": {
+   "shotId": "s053",
+   "paragraph": "p06",
+   "start": 84.2,
+   "end": 85.2,
+   "asr": "收缩被油脂撑",
+   "effect": "以单毛孔断面排垢收窄回扣前段撑大动画，并用渐变平滑延展至群孔收缩。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "粗毛孔排垢收窄的微观动态直接兑现“收缩被油脂撑大的毛孔”。",
+   "cuts": [
+    {
+     "second": 85.07,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D粗大毛孔纵切排垢向内收缩与底层胶原显现动画",
+     "position": "全屏",
+     "at": "",
+     "from": 84.2,
+     "to": 85.1,
+     "role": "反向回应前段毛孔撑大，直观展示收毛孔机制",
+     "motion": {
+      "edgeMotion": 1.579,
+      "edgeChanged": 0.0455,
+      "solidShare": 0.462
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D一排多个毛孔同步收细变小断面动画（85.1秒渐变入）",
+     "position": "全屏",
+     "at": "",
+     "from": 85.1,
+     "to": 85.2,
+     "role": "渐变展开至整片皮肤毛孔齐缩效果",
+     "motion": {
+      "edgeMotion": 13.806,
+      "edgeChanged": 0.3413,
+      "solidShare": 0.345
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s054": {
+   "shotId": "s054",
+   "paragraph": "p06",
+   "start": 85.2,
+   "end": 86,
+   "asr": "大的毛孔，",
+   "effect": "借一排毛孔同步缩细的整齐画面，承上启下过渡到最终平滑紧致表皮。",
+   "device": "夸张",
+   "weight": "visual",
+   "weightReason": "整排毛孔同时收缩变细本身已清晰表达“收缩被油脂撑大的毛孔”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D皮肤纵切一排毛孔同步收缩变细、底层胶原致密排列动画",
+     "position": "全屏",
+     "at": "",
+     "from": 85.2,
+     "to": 86,
+     "role": "呈现整片区域毛孔同时缩小的整体修护感",
+     "motion": {
+      "edgeMotion": 2.244,
+      "edgeChanged": 0.0329,
+      "solidShare": 0.423
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s055": {
+   "shotId": "s055",
+   "paragraph": "p06",
+   "start": 86,
+   "end": 87.8,
+   "asr": "让皮肤变得细腻紧致，里",
+   "effect": "以细腻平滑柔光肌底完美收束控油缩毛孔线，随即硬切文献页开启抗氧化支线。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "丝滑无瑕的3D表皮与紧密细胞直接兑现“皮肤变得细腻紧致”。",
+   "cuts": [
+    {
+     "second": 87.5,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D光滑平滑表皮与紧致充盈胶原细胞层柔光动画",
+     "position": "全屏",
+     "at": "",
+     "from": 86,
+     "to": 87.5,
+     "role": "可视化兑现“让皮肤变得细腻紧致”功效结果",
+     "motion": {
+      "edgeMotion": 2.016,
+      "edgeChanged": 0.0362,
+      "solidShare": 0.205
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "权威文献与检测报告展示",
+     "content": "白底黑字“多酚抗氧化与抗衰老”科普文献段落页（87.5秒切入）",
+     "position": "全屏",
+     "at": "",
+     "from": 87.5,
+     "to": 87.8,
+     "role": "提前0.3秒切入下镜菌酚抗氧化权威依据",
+     "motion": {
+      "edgeMotion": 6.922,
+      "edgeChanged": 0.1479,
+      "solidShare": 0.268
+     },
+     "sound": true,
+     "source": "model+code",
+     "sfx": "sfx.user-be523823de9ec925.v1"
+    }
+   ]
+  },
+  "s056": {
+   "shotId": "s056",
+   "paragraph": "p06",
+   "start": 87.8,
+   "end": 91.4,
+   "asr": "面的菌分类物质还能起到抗氧化作用，清除皮肤自由基，",
+   "effect": "由红框抗氧化文献无缝切至3D清除自由基动画，一文一图坐实去黄提亮原理。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "红框文献原文加清除自由基动画已完整举证并解释抗氧化机制。",
+   "cuts": [
+    {
+     "second": 90.17,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "权威文献与检测报告展示",
+     "content": "白底黑字多酚抗氧化与清除自由基科普文献页",
+     "position": "全屏",
+     "at": "",
+     "from": 87.8,
+     "to": 90.2,
+     "role": "以权威科普文字背书菌酚抗氧化能力",
+     "motion": {
+      "edgeMotion": 0.004,
+      "edgeChanged": 0,
+      "solidShare": 0.142
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "抗氧化与抗衰老文献段落动态红框",
+     "position": "按框",
+     "box": {
+      "x": 10,
+      "y": 350,
+      "w": 970,
+      "h": 350
+     },
+     "at": "面的菌分",
+     "from": 87.8,
+     "to": 90.2,
+     "sound": false,
+     "source": "code",
+     "role": "框选锁定“抗氧化与抗衰老”核心段落，让观众一眼抓到重点原理。"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D皮肤表层发光白色抗氧球击散清除尖刺自由基动画",
+     "position": "全屏",
+     "at": "",
+     "from": 90.2,
+     "to": 91.4,
+     "role": "可视化演示“清除皮肤自由基”的微观动态",
+     "motion": {
+      "edgeMotion": 16.411,
+      "edgeChanged": 0.3251,
+      "solidShare": 0.272
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s057": {
+   "shotId": "s057",
+   "paragraph": "p06",
+   "start": 91.4,
+   "end": 93.8,
+   "asr": "改善肤色暗沉、发黄问题。美",
+   "effect": "以3D面庞焕亮动画收束双效机理拍，随即硬切国际皮肤医学期刊开启数据实证拍。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "面部肤色肉眼可见地去黄变亮已完整传达“改善暗沉发黄”。",
+   "cuts": [
+    {
+     "second": 93.53,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏深蓝科技背景3D闭眼女性面庞被白光扫过提亮去黄动画",
+     "position": "全屏",
+     "at": "",
+     "from": 91.4,
+     "to": 93.5,
+     "role": "具象呈现菌酚抗氧化改善暗沉发黄的提亮效果",
+     "motion": {
+      "edgeMotion": 0.851,
+      "edgeChanged": 0.0114,
+      "solidShare": 0.154
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "权威文献与检测报告展示",
+     "content": "灰白波点底居中《JAAD》英文皮肤病学期刊封面（93.5秒切入）",
+     "position": "全屏",
+     "at": "",
+     "from": 93.5,
+     "to": 93.8,
+     "role": "提前0.3秒切入下镜国际权威杂志背书",
+     "motion": {
+      "edgeMotion": 0.851,
+      "edgeChanged": 0.0114,
+      "solidShare": 0.154
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s058": {
+   "shotId": "s058",
+   "paragraph": "p06",
+   "start": 93.8,
+   "end": 95.6,
+   "asr": "国国家皮肤护理杂志堪称",
+   "effect": "借波点底居中陈列英文权威期刊封面，建立国际医学级别的背书分量。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "国际皮肤学杂志封面本身即构成强背书证据，无需叠加文字。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 93.8,
+     "to": 95.6,
+     "role": "以整洁留白底板突出居中权威期刊封面",
+     "motion": {
+      "edgeMotion": 0.001,
+      "edgeChanged": 0,
+      "solidShare": 0.285
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "权威文献与检测报告展示",
+     "content": "《JAAD》美国皮肤病学会杂志原版竖版封面",
+     "position": "正中偏上",
+     "box": {
+      "x": 340,
+      "y": 90,
+      "w": 320,
+      "h": 680
+     },
+     "at": "",
+     "from": 93.8,
+     "to": 95.6,
+     "role": "视觉佐证“美国国家皮肤护理杂志刊称”的国际权威来源",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s059": {
+   "shotId": "s059",
+   "paragraph": "p06",
+   "start": 95.6,
+   "end": 96.8,
+   "asr": "每天使用含有层孔",
+   "effect": "在两段英文权威资料之间插入温馨居家上脸实拍，兼顾真实感与使用代入感。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "真实轻松的日常涂抹动作直接对应“每天使用含有层孔菌的护肤成分”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "全屏居家暖光下女生手持白管往面颊轻点涂抹的近景实拍",
+     "position": "全屏",
+     "at": "",
+     "from": 95.6,
+     "to": 96.8,
+     "role": "把期刊推荐落回每天轻松涂抹的真实生活画面",
+     "motion": {
+      "edgeMotion": 6.333,
+      "edgeChanged": 0.1101,
+      "solidShare": 0.178
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s060": {
+   "shotId": "s060",
+   "paragraph": "p06",
+   "start": 96.8,
+   "end": 98,
+   "asr": "菌的护肤成分，坚持",
+   "effect": "收完日常涂抹动作并准点硬切英文28天功效评估表，无缝进入最终数据佐证。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "连续涂抹实拍与切入的英文实验表本身完成用法到数据的自然交接。",
+   "cuts": [
+    {
+     "second": 97.67,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "延续s059居家女生轻柔推匀脸颊护肤膏实拍视频",
+     "position": "全屏",
+     "at": "",
+     "from": 96.8,
+     "to": 97.7,
+     "role": "完成每日涂抹动作的流畅展示",
+     "motion": {
+      "edgeMotion": 7.005,
+      "edgeChanged": 0.1132,
+      "solidShare": 0.174
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "权威文献与检测报告展示",
+     "content": "白底英文人体实验评估表《Table 2: Changes in Skin Gloss-related Indicators over 28 Days》（97.7秒切入）",
+     "position": "全屏",
+     "at": "",
+     "from": 97.7,
+     "to": 98,
+     "role": "提前0.3秒切入下镜28天透亮量化实证表",
+     "motion": {
+      "edgeMotion": 3.355,
+      "edgeChanged": 0.0566,
+      "solidShare": 0.298
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s061": {
+   "shotId": "s061",
+   "paragraph": "p06",
+   "start": 98,
+   "end": 99,
+   "asr": "二十八天就能慢",
+   "effect": "平稳推近放大全英文28天功效评估表，让学术三线表与详细指标清晰铺陈眼前。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "清晰的英文实验评估表与28天各项增幅数据本身就是强说服凭证。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "权威文献与检测报告展示",
+     "content": "白底英文28天肤色与光泽评估三线表《Table 2》由居中推近放大",
+     "position": "全屏",
+     "at": "",
+     "from": 98,
+     "to": 99,
+     "role": "以仪器实测数据表为28天透亮周期提供客观凭证",
+     "motion": {
+      "edgeMotion": 0.032,
+      "edgeChanged": 0,
+      "solidShare": 0.243
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s062": {
+   "shotId": "s062",
+   "paragraph": "p06",
+   "start": 99,
+   "end": 100.6,
+   "asr": "慢养出透亮好气色。",
+   "effect": "在放大后的英文28天表格上用动态红框锁死Day 28整列，盖章收尾药用层孔菌方案。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "红框圈定Day 28与75.8%等核心数据本身构成完整量化收官凭证。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "权威文献与检测报告展示",
+     "content": "延续s061放大后的白底英文28天皮肤透亮评估表《Table 2》",
+     "position": "全屏",
+     "at": "",
+     "from": 99,
+     "to": 100.6,
+     "role": "以红框锁定的28天实证结果圆满收束方案二",
+     "motion": {
+      "edgeMotion": 0.002,
+      "edgeChanged": 0,
+      "solidShare": 0.534
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "英文28天数据表Day28列动态红框",
+     "position": "按框",
+     "box": {
+      "x": 580,
+      "y": 340,
+      "w": 140,
+      "h": 430
+     },
+     "at": "慢慢养出",
+     "from": 99,
+     "to": 100.5,
+     "sound": false,
+     "source": "code",
+     "role": "精准框出Day 28亮度、均匀度、光泽及75.8%改善数据列，一秒收割权威信任。"
+    }
+   ]
+  },
+  "s063": {
+   "shotId": "s063",
+   "paragraph": "p07",
+   "start": 100.6,
+   "end": 102.4,
+   "asr": "然后还有让胸弟容易变成小丑",
+   "effect": "借坏笑橘猫在严肃数据表后制造轻松笑点，自然切入第三个痛点黑头。",
+   "device": "夸张",
+   "weight": "visual",
+   "weightReason": "坏笑猫本身已精准传递戏谑调侃情绪，不需叠字分散表情笑点。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底，居中咧嘴坏笑的拟人橘猫",
+     "position": "全屏底，猫居中",
+     "at": "",
+     "from": 100.6,
+     "to": 102.4,
+     "role": "以戏谑表情承接“变小丑”梗开启第三模块",
+     "motion": {
+      "edgeMotion": 0.003,
+      "edgeChanged": 0,
+      "solidShare": 0.219
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s064": {
+   "shotId": "s064",
+   "paragraph": "p07",
+   "start": 102.4,
+   "end": 103.2,
+   "asr": "的黑头。",
+   "effect": "复用标准化撕纸局部卡+居中红光大字模板，0.8秒利落定题“黑头”。",
+   "device": "证据",
+   "weight": "shared",
+   "weightReason": "黑头鼻特写呈现真实困扰，正中大字一秒定题“黑头”。",
+   "cuts": [
+    {
+     "second": 103.03,
+     "kind": "硬切",
+     "what": "叠层出现"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 102.4,
+     "to": 103.2,
+     "role": "延续统一波点底承托痛点三系列撕纸卡",
+     "motion": {
+      "edgeMotion": 0.002,
+      "edgeChanged": 0,
+      "solidShare": 0.076
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框近距草莓鼻黑头特写照",
+     "position": "居中偏上",
+     "box": {
+      "x": 210,
+      "y": 60,
+      "w": 580,
+      "h": 720
+     },
+     "at": "",
+     "from": 102.4,
+     "to": 103,
+     "role": "直给第三项皮肤问题“黑头”特写",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "黑头",
+     "position": "位置区中中",
+     "box": {
+      "x": 368,
+      "y": 270,
+      "w": 265,
+      "h": 241
+     },
+     "at": "丑的黑头",
+     "from": 102.4,
+     "to": 103,
+     "entrance": "跟画面一起切进来",
+     "sound": false,
+     "source": "code",
+     "role": "居中充当模块三核心标题，一眼点明“黑头”。"
+    },
+    {
+     "id": "o2",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框镊子撕拉黑色鼻贴特写（103.0秒切入）",
+     "position": "居中偏右",
+     "box": {
+      "x": 380,
+      "y": 60,
+      "w": 490,
+      "h": 700
+     },
+     "at": "",
+     "from": 103,
+     "to": 103.2,
+     "role": "提前0.2秒切入下镜撕拉鼻贴错误操作画面",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s065": {
+   "shotId": "s065",
+   "paragraph": "p07",
+   "start": 103.2,
+   "end": 105.4,
+   "asr": "很多人用撕拉鼻贴损伤皮肤屏障，",
+   "effect": "用撕拉特写视频、捂腮裂脸惨叫猫与重击红字形成三层叠加，彻底劝退撕拉鼻贴。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "撕拉视频与惨叫猫呈现物理拉扯痛感，红字把后果精准拔高到“损伤皮肤屏障”。",
+   "cuts": [
+    {
+     "second": 105.3,
+     "kind": "硬切",
+     "what": "叠层出现"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 103.2,
+     "to": 105.4,
+     "role": "统一底板承托撕拉特写、惨叫贴纸与警示红字",
+     "motion": {
+      "edgeMotion": 0.006,
+      "edgeChanged": 0,
+      "solidShare": 0.132
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框镊子强行撕拉黑色鼻贴特写视频",
+     "position": "居中偏右",
+     "box": {
+      "x": 380,
+      "y": 60,
+      "w": 490,
+      "h": 700
+     },
+     "at": "",
+     "from": 103.2,
+     "to": 105.3,
+     "role": "直观还原撕拉鼻贴暴力拉扯皮肤的错误做法",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "捂腮裂脸惨叫的橘猫表情包",
+     "position": "按框",
+     "box": {
+      "x": 10,
+      "y": 450,
+      "w": 300,
+      "h": 480
+     },
+     "at": "很多人用",
+     "from": 103.2,
+     "to": 105.3,
+     "sound": false,
+     "source": "code",
+     "role": "在左下角用脸颊开裂惨叫形象将撕拉痛感与屏障受损具象放大。"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "损伤皮肤屏障",
+     "position": "位置区中中",
+     "box": {
+      "x": 366,
+      "y": 506,
+      "w": 500,
+      "h": 169
+     },
+     "at": "损伤皮肤",
+     "from": 104.4,
+     "to": 105.3,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "压于撕拉画面下方，一针见血点明“损伤皮肤屏障”恶果。",
+     "sfx": "重击"
+    },
+    {
+     "id": "o2",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框满鼻密集粗大黑头实拍特写照（105.3秒切入）",
+     "position": "居中偏上",
+     "box": {
+      "x": 200,
+      "y": 60,
+      "w": 600,
+      "h": 720
+     },
+     "at": "",
+     "from": 105.3,
+     "to": 105.4,
+     "role": "提前0.1秒切入下镜“越变越多”密集黑头恶果",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s066": {
+   "shotId": "s066",
+   "paragraph": "p07",
+   "start": 105.4,
+   "end": 107,
+   "asr": "反而让黑头越变越多。但",
+   "effect": "以密集草莓鼻特写配左上重红大字“越变越多”封顶错误偏方焦虑，顺畅转入下镜医学反转。",
+   "device": "夸张",
+   "weight": "shared",
+   "weightReason": "密集草莓鼻呈现严重恶化态，左上红字直指“越变越多”的反作用规律。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 105.4,
+     "to": 107,
+     "role": "延续统一底板承接偏方恶果卡片",
+     "motion": {
+      "edgeMotion": 0.011,
+      "edgeChanged": 0,
+      "solidShare": 0.207
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "白色撕纸边框满鼻头密集粗大黑头实拍特写照",
+     "position": "居中偏上",
+     "box": {
+      "x": 200,
+      "y": 60,
+      "w": 600,
+      "h": 720
+     },
+     "at": "",
+     "from": 105.4,
+     "to": 107,
+     "role": "可视化撕拉鼻贴导致黑头越变越多的惨重后果",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "越变越多",
+     "position": "位置区上左",
+     "box": {
+      "x": 47,
+      "y": 43,
+      "w": 484,
+      "h": 235
+     },
+     "at": "越变越多",
+     "from": 106.1,
+     "to": 106.9,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "左上红字直指“越变越多”，彻底打消观众用撕拉鼻贴的念头。"
+    }
+   ]
+  },
+  "s067": {
+   "shotId": "s067",
+   "paragraph": "p07",
+   "start": 107,
+   "end": 108.8,
+   "asr": "其实医学界早就发现了一种",
+   "effect": "借白大褂推眼镜IP完成从“偏方痛点”到“医学界成分解药”的利落气场翻转。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "白大褂推眼镜动作已充分演绎“其实医学界早就发现”的权威反转感。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底，居中穿白大褂单爪推黑框眼镜的专家橘猫",
+     "position": "全屏底，猫居中",
+     "at": "",
+     "from": 107,
+     "to": 108.8,
+     "role": "以睿智医学专家形象引出荷荷巴油科学方案",
+     "motion": {
+      "edgeMotion": 0.001,
+      "edgeChanged": 0,
+      "solidShare": 0.309
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s068": {
+   "shotId": "s068",
+   "paragraph": "p07",
+   "start": 108.8,
+   "end": 109.2,
+   "asr": "分子结",
+   "effect": "以洁净高亮单颗金黄油滴定下荷荷巴油“纯净温和”的第一视觉印象。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "晶莹金黄单滴直接展示成分外观质感，不需叠字。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏纯白高亮棚拍单颗晶莹金黄荷荷巴油液滴微距动画",
+     "position": "全屏",
+     "at": "",
+     "from": 108.8,
+     "to": 109.2,
+     "role": "以纯净油滴开启“分子结构与皮脂相似”连贯流体画面",
+     "motion": {
+      "edgeMotion": 6.68,
+      "edgeChanged": 0.1166,
+      "solidShare": 0.283
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s069": {
+   "shotId": "s069",
+   "paragraph": "p07",
+   "start": 109.2,
+   "end": 110.2,
+   "asr": "构和人体脾气",
+   "effect": "借金黄油滴融入液面的丝滑渐变隐喻分子亲和性，延续高级成分大片质感。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "油液丝滑相融的微距视觉直接隐喻亲肤相似性，不需叠字。",
+   "cuts": [
+    {
+     "second": 109.77,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏金黄荷荷巴油滴落入清澈液面激起柔润涟漪微距动画",
+     "position": "全屏",
+     "at": "",
+     "from": 109.2,
+     "to": 109.8,
+     "role": "具象演绎油分子温和亲肤特性",
+     "motion": {
+      "edgeMotion": 5.166,
+      "edgeChanged": 0.0841,
+      "solidShare": 0.291
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏透明液波温润包裹金黄油珠交融微距动画（109.8秒渐变入）",
+     "position": "全屏",
+     "at": "",
+     "from": 109.8,
+     "to": 110.2,
+     "role": "渐变延续流体融合感，衔接下镜荷荷巴油成分亮相",
+     "motion": {
+      "edgeMotion": 20.586,
+      "edgeChanged": 0.511,
+      "solidShare": 0.345
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s070": {
+   "shotId": "s070",
+   "paragraph": "p07",
+   "start": 110.2,
+   "end": 110.8,
+   "asr": "相似的荷荷",
+   "effect": "延续晶莹金黄油滴舒展慢镜，让“荷荷巴油”在听觉落地时同步绑定高级质感。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "丝滑流转的金黄油滴持续强化温和天然油质地认知。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D微距金黄油珠于清透水波中流光舒展动画",
+     "position": "全屏",
+     "at": "",
+     "from": 110.2,
+     "to": 110.8,
+     "role": "持续渲染荷荷巴油温润纯净的成分质地",
+     "motion": {
+      "edgeMotion": 21.367,
+      "edgeChanged": 0.5199,
+      "solidShare": 0.279
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s071": {
+   "shotId": "s071",
+   "paragraph": "p07",
+   "start": 110.8,
+   "end": 111.6,
+   "asr": "巴油成分。",
+   "effect": "以融散流动的金黄油波收完荷荷巴油亮相四连镜，过渡到科研实验室举证。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "温润清透的油波动态圆满完成成分视觉呈现。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D微距金黄荷荷巴油融散流淌油波动画",
+     "position": "全屏",
+     "at": "",
+     "from": 110.8,
+     "to": 111.6,
+     "role": "圆满收尾荷荷巴油成分质感展示",
+     "motion": {
+      "edgeMotion": 19.108,
+      "edgeChanged": 0.4484,
+      "solidShare": 0.344
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s072": {
+   "shotId": "s072",
+   "paragraph": "p07",
+   "start": 111.6,
+   "end": 113.6,
+   "asr": "根据日本国立大学研究证实，它",
+   "effect": "以真实实验室白手套操作显微镜特写具象背书“日本国立大学研究证实”，自然切入微观溶油动画。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "白手套与精密光学显微镜本身即可瞬间建立科研实证氛围。",
+   "cuts": [
+    {
+     "second": 113.37,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏科研实验室白手套操作精密光学显微镜放置载玻片近景实拍",
+     "position": "全屏",
+     "at": "",
+     "from": 111.6,
+     "to": 113.4,
+     "role": "用直观实验室画面为高校科研结论背书",
+     "motion": {
+      "edgeMotion": 4.315,
+      "edgeChanged": 0.0915,
+      "solidShare": 0.15
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏暖白柔光聚焦皮肤表层微距动画（113.4秒切入）",
+     "position": "全屏",
+     "at": "",
+     "from": 113.4,
+     "to": 113.6,
+     "role": "提前0.2秒切入下镜“以油溶油”渗透动画",
+     "motion": {
+      "edgeMotion": 50.543,
+      "edgeChanged": 0.8993,
+      "solidShare": 0.503
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s073": {
+   "shotId": "s073",
+   "paragraph": "p07",
+   "start": 113.6,
+   "end": 114.8,
+   "asr": "能通过以油溶油的方",
+   "effect": "借柔焦暖光与金环包裹渐变的柔和动效，将“以油溶油”塑造成零刺激的温和体验。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "暖金光环温柔笼罩并淡化毛孔瑕疵直接传递温和溶油机理。",
+   "cuts": [
+    {
+     "second": 114.23,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏暖白柔光聚焦皮肤表层微距动画",
+     "position": "全屏",
+     "at": "",
+     "from": 113.6,
+     "to": 114.2,
+     "role": "引出表皮温和触达阶段",
+     "motion": {
+      "edgeMotion": 4.501,
+      "edgeChanged": 0.0703,
+      "solidShare": 0.826
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏侧脸柔和金色光环包裹面颊黑头瑕疵溶解动画（114.2秒渐变入）",
+     "position": "全屏",
+     "at": "",
+     "from": 114.2,
+     "to": 114.8,
+     "role": "具象演绎温和无创的以油溶油作用",
+     "motion": {
+      "edgeMotion": 4.501,
+      "edgeChanged": 0.0703,
+      "solidShare": 0.826
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s074": {
+   "shotId": "s074",
+   "paragraph": "p07",
+   "start": 114.8,
+   "end": 116,
+   "asr": "式温和渗透毛孔，",
+   "effect": "由表层柔金光斑渐变切入皮下毛孔断面，流畅完成“温和渗透毛孔”的空间转换。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "金黄油液顺毛囊口滑入深处的3D断面动画直接说明“温和渗透毛孔”。",
+   "cuts": [
+    {
+     "second": 115.27,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏暖金微光粒子覆盖表皮动画",
+     "position": "全屏",
+     "at": "",
+     "from": 114.8,
+     "to": 115.3,
+     "role": "承接表皮包裹并准备向下渗透",
+     "motion": {
+      "edgeMotion": 5.282,
+      "edgeChanged": 0.0869,
+      "solidShare": 0.271
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D粉色毛孔断面金黄荷荷巴油液顺壁渗入动画（115.3秒渐变入）",
+     "position": "全屏",
+     "at": "",
+     "from": 115.3,
+     "to": 116,
+     "role": "可视化展示荷荷巴油温和钻入毛孔内部",
+     "motion": {
+      "edgeMotion": 14.123,
+      "edgeChanged": 0.3655,
+      "solidShare": 0.375
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s075": {
+   "shotId": "s075",
+   "paragraph": "p07",
+   "start": 116,
+   "end": 117,
+   "asr": "中间里面的油脂",
+   "effect": "以超近距毛孔断面金油包裹融化动态，把抽象的“以油溶油”彻底具象化。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "金黄油流浸润溶解毛孔内部油脂的画面已完整表意。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏超近距3D粉色毛孔纵切金黄荷荷巴油流包裹溶解油脂动画",
+     "position": "全屏",
+     "at": "",
+     "from": 116,
+     "to": 117,
+     "role": "直观展示溶解毛孔深处油脂的过程",
+     "motion": {
+      "edgeMotion": 2.297,
+      "edgeChanged": 0.0304,
+      "solidShare": 0.475
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s076": {
+   "shotId": "s076",
+   "paragraph": "p07",
+   "start": 117,
+   "end": 118.6,
+   "asr": "和老废角质，最且里面",
+   "effect": "先以排净角质的干净毛孔收完溶油步，再准点硬切金黄油珠渗入肌底引出收敛功效。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "排净角质与金珠渗入细胞层的画面依次对应“溶排老废角质”和“不饱和脂肪酸”。",
+   "cuts": [
+    {
+     "second": 117.97,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D毛孔断面彻底排出溶解油脂与老废角质动画",
+     "position": "全屏",
+     "at": "",
+     "from": 117,
+     "to": 118,
+     "role": "收束以油溶油清洁老废角质步骤",
+     "motion": {
+      "edgeMotion": 6.992,
+      "edgeChanged": 0.1657,
+      "solidShare": 0.537
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D金黄不饱和脂肪酸圆珠渗入粉嫩真皮细胞层动画（118.0秒切入）",
+     "position": "全屏",
+     "at": "",
+     "from": 118,
+     "to": 118.6,
+     "role": "开启下镜不饱和脂肪酸修护收敛机理",
+     "motion": {
+      "edgeMotion": 11.425,
+      "edgeChanged": 0.3176,
+      "solidShare": 0.226
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s077": {
+   "shotId": "s077",
+   "paragraph": "p07",
+   "start": 118.6,
+   "end": 120.8,
+   "asr": "所含的不饱和脂肪酸还能有效收敛，",
+   "effect": "由金黄脂肪酸油珠滋养细胞平滑硬切到粗大黑头毛囊，为下镜排出黑头并收敛黑洞蓄势。",
+   "device": "比喻",
+   "weight": "visual",
+   "weightReason": "金珠滋养细胞并切向大黑头毛囊已把“不饱和脂肪酸有效收敛”演绎清楚。",
+   "cuts": [
+    {
+     "second": 119.97,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D金黄不饱和脂肪酸油珠在粉嫩饱满真皮细胞间渗透充盈动画",
+     "position": "全屏",
+     "at": "",
+     "from": 118.6,
+     "to": 120,
+     "role": "具象展示不饱和脂肪酸滋养修护、提供收敛支撑力",
+     "motion": {
+      "edgeMotion": 10.338,
+      "edgeChanged": 0.2789,
+      "solidShare": 0.317
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D粗大毛囊内深黑黑头角栓松动上浮断面动画（120.0秒切入）",
+     "position": "全屏",
+     "at": "",
+     "from": 120,
+     "to": 120.8,
+     "role": "引出下镜排出黑头并收敛撑大黑洞的高潮画面",
+     "motion": {
+      "edgeMotion": 16.276,
+      "edgeChanged": 0.3889,
+      "solidShare": 0.393
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s078": {
+   "shotId": "s078",
+   "paragraph": "p07",
+   "start": 120.8,
+   "end": 122.4,
+   "asr": "已经被黑头撑大了的黑洞，",
+   "effect": "借黑头角栓上浮瓦解与撑大黑洞向内收敛的解压动画收束全部机理，顺滑交棒真人上脸实拍。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "黑头浮出且扩张毛囊壁收窄的视觉结果直接兑现口播落点。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "皮肤微观与成分机理动画",
+     "content": "全屏3D毛囊内黑头角栓松动上浮分解、撑大黑洞随之收敛动画",
+     "position": "全屏",
+     "at": "",
+     "from": 120.8,
+     "to": 122.4,
+     "role": "以直观解压的收敛画面完成荷荷巴油机理闭环",
+     "motion": {
+      "edgeMotion": 10.709,
+      "edgeChanged": 0.291,
+      "solidShare": 0.365
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s079": {
+   "shotId": "s079",
+   "paragraph": "p07",
+   "start": 122.4,
+   "end": 123.8,
+   "asr": "每天用荷荷巴油轻轻",
+   "effect": "由3D机理硬切至素颜男生滴油实拍，打破女性护肤局限并直给极简上手动作。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "滴管滴油在鼻翼的近景实拍本身即是最直观的上手教程。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "全屏白墙前年轻男生持橙色滴管往鼻翼滴涂透明荷荷巴油特写实拍",
+     "position": "全屏",
+     "at": "",
+     "from": 122.4,
+     "to": 123.8,
+     "role": "直观示范每日使用荷荷巴油的第一步滴涂动作",
+     "motion": {
+      "edgeMotion": 2.434,
+      "edgeChanged": 0.0359,
+      "solidShare": 0.278
+     },
+     "sound": true,
+     "source": "model+code",
+     "sfx": "sfx.user-be523823de9ec925.v1"
+    }
+   ]
+  },
+  "s080": {
+   "shotId": "s080",
+   "paragraph": "p07",
+   "start": 123.8,
+   "end": 126,
+   "asr": "按摩，坚持下来，黑头会逐渐减",
+   "effect": "以“底层本人虚化按摩+正中圆角特写画中画”无缝交付揉出油脂粒的实拍铁证。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "真实指腹揉出白色角栓粒的画中画特写是无可辩驳的硬核实证，无需叠字。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "全屏年轻男生用指腹轻揉鼻翼按摩（124.7秒后画面虚化铺底）",
+     "position": "全屏",
+     "at": "",
+     "from": 123.8,
+     "to": 126,
+     "role": "演示轻柔按摩手法并作为居中成果画中画的真实语境底",
+     "motion": {
+      "edgeMotion": 7.509,
+      "edgeChanged": 0.1633,
+      "solidShare": 0.234
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "圆角矩形画中画超近特写：三根指腹沾满揉出的细密白色油脂黑头颗粒",
+     "position": "正中偏上",
+     "box": {
+      "x": 190,
+      "y": 120,
+      "w": 620,
+      "h": 640
+     },
+     "at": "",
+     "from": 124.7,
+     "to": 126,
+     "role": "近距离直观证明以油溶油能温和揉出黑头油脂粒",
+     "sound": true,
+     "source": "model",
+     "sfx": "叮"
+    }
+   ]
+  },
+  "s081": {
+   "shotId": "s081",
+   "paragraph": "p07",
+   "start": 126,
+   "end": 127.2,
+   "asr": "少，毛孔也会变",
+   "effect": "复用同一圆角画中画容器将“揉出油脂粒”直切“洁净光滑鼻翼”，把因果转化感拉满。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "画中画内由揉出黑头粒直接切到干净鼻翼特写已完整证明去黑头效果。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "延续s080虚化的白墙年轻男生轻揉鼻翼按摩背景视频",
+     "position": "全屏",
+     "at": "",
+     "from": 126,
+     "to": 127.2,
+     "role": "以连贯虚化操作底维持画中画成果的同一人物语境",
+     "motion": {
+      "edgeMotion": 6.73,
+      "edgeChanged": 0.1888,
+      "solidShare": 0.114
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "圆角画中画特写：指腹沾满揉出的白色油脂颗粒（尾段衔接）",
+     "position": "正中偏上",
+     "box": {
+      "x": 190,
+      "y": 120,
+      "w": 620,
+      "h": 640
+     },
+     "at": "",
+     "from": 126,
+     "to": 126.4,
+     "role": "承接上镜指腹揉出黑头粒画面",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o2",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "圆角画中画特写：去黑头后平滑干爽、毛孔洁净的鼻翼与鼻侧实拍",
+     "position": "正中偏上",
+     "box": {
+      "x": 190,
+      "y": 120,
+      "w": 620,
+      "h": 640
+     },
+     "at": "",
+     "from": 126.4,
+     "to": 127.2,
+     "role": "直观呈现黑头减少、毛孔趋于洁净的真实结果",
+     "sound": true,
+     "source": "model",
+     "sfx": "叮"
+    }
+   ]
+  },
+  "s082": {
+   "shotId": "s082",
+   "paragraph": "p07",
+   "start": 127.2,
+   "end": 128.2,
+   "asr": "得干净通透。",
+   "effect": "延展居中圆角洁净鼻翼特写稳停收官，以真实好皮肤结果圆满结束三大成分模块。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "干爽细腻的鼻翼近景直接坐实“毛孔变得干净通透”，无需叠字。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "延续s081虚化的白墙男生操作背景视频",
+     "position": "全屏",
+     "at": "",
+     "from": 127.2,
+     "to": 128.2,
+     "role": "延续统一虚化底层衬托居中洁净鼻翼成果框",
+     "motion": {
+      "edgeMotion": 6.265,
+      "edgeChanged": 0.1359,
+      "solidShare": 0.189
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "视频",
+     "layer": "叠层",
+     "genre": "全屏素人上脸与皮肤特写",
+     "content": "延续s081圆角画中画特写：干净通透、毛孔细腻无黑头的鼻翼与面颊局部",
+     "position": "正中偏上",
+     "box": {
+      "x": 190,
+      "y": 120,
+      "w": 620,
+      "h": 640
+     },
+     "at": "",
+     "from": 127.2,
+     "to": 128.2,
+     "role": "稳停展示最终洁净通透成果，圆满收束方案三",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s083": {
+   "shotId": "s083",
+   "paragraph": "p08",
+   "start": 128.2,
+   "end": 130.6,
+   "asr": "最后，希望大家不要本末倒置，",
+   "effect": "借白大褂猫与顶部红字“不要本末倒置”先立住客观中立人设，再平滑渐变入健康生活插画。",
+   "device": "反差",
+   "weight": "shared",
+   "weightReason": "白大褂教鞭猫传递严肃忠告氛围，顶部红字亮出反商业化的金句态度。",
+   "cuts": [
+    {
+     "second": 130.47,
+     "kind": "渐变",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底，居中穿白大褂举木教鞭告诫的橘猫",
+     "position": "全屏底，猫居中",
+     "at": "",
+     "from": 128.2,
+     "to": 130.5,
+     "role": "以严肃讲师形象抛出理性提醒，消除广告戒心",
+     "motion": {
+      "edgeMotion": 0.03,
+      "edgeChanged": 0,
+      "solidShare": 0.338
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "不要本末倒置",
+     "position": "位置区上中",
+     "box": {
+      "x": 208,
+      "y": 29,
+      "w": 585,
+      "h": 196
+     },
+     "at": "不要本末",
+     "from": 129.5,
+     "to": 130.3,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "顶部醒目红字标定“不要本末倒置”，迅速建立真诚客观好感。",
+     "sfx": "叮"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "圆角AI插画卡：橘猫夜晚盖被安睡与浴室泡沫洗脸双图（130.4秒渐入）",
+     "position": "左右对称居中",
+     "box": {
+      "x": 80,
+      "y": 50,
+      "w": 840,
+      "h": 720
+     },
+     "at": "",
+     "from": 130.4,
+     "to": 130.6,
+     "role": "提前渐入下镜睡眠管理与温和清洁视觉场景",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底承托AI橘猫安睡与洗脸双插画卡（130.5秒渐变入）",
+     "position": "全屏",
+     "at": "",
+     "from": 130.5,
+     "to": 130.6,
+     "role": "渐变展开下镜基础生活习惯双插画",
+     "motion": {
+      "edgeMotion": 13.917,
+      "edgeChanged": 0.2401,
+      "solidShare": 0.07
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s084": {
+   "shotId": "s084",
+   "paragraph": "p08",
+   "start": 130.6,
+   "end": 134,
+   "asr": "做好基础的睡眠管理和温和清洁，也是养出耐看五官的",
+   "effect": "借左右对称的安睡猫与洗脸猫温馨插画卡把基础习惯建议视觉化，镜尾重砸“关键”收拍。",
+   "device": "代入",
+   "weight": "visual",
+   "weightReason": "安睡猫与洗脸猫双插画本身已完整直译“睡眠管理和温和清洁”。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 130.6,
+     "to": 134,
+     "role": "干净纯底承托左右对称生活习惯AI插画双卡",
+     "motion": {
+      "edgeMotion": 0.002,
+      "edgeChanged": 0,
+      "solidShare": 0.072
+     },
+     "sound": true,
+     "source": "model+code",
+     "sfx": "叮"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "圆角AI插画卡：月夜卧室盖被安睡的橘猫",
+     "position": "中左偏上",
+     "box": {
+      "x": 80,
+      "y": 60,
+      "w": 400,
+      "h": 700
+     },
+     "at": "",
+     "from": 130.6,
+     "to": 134,
+     "role": "具象演绎“基础的睡眠管理”",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "o2",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "圆角AI插画卡：镜前双手揉满温和泡沫洗脸的橘猫",
+     "position": "中右偏上",
+     "box": {
+      "x": 520,
+      "y": 60,
+      "w": 400,
+      "h": 700
+     },
+     "at": "",
+     "from": 130.6,
+     "to": 134,
+     "role": "具象演绎“温和清洁”",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s085": {
+   "shotId": "s085",
+   "paragraph": "p08",
+   "start": 134,
+   "end": 134.4,
+   "asr": "关键，",
+   "effect": "用0.4秒巨型“关键”纯字卡制造紧凑顿挫，利落衔接具体睡眠标准。",
+   "device": "夸张",
+   "weight": "packaging",
+   "weightReason": "本镜0.4秒核心信息完全由居中巨型大字“关键”承担。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底（巨型大字短拍过渡）",
+     "position": "全屏",
+     "at": "",
+     "from": 134,
+     "to": 134.4,
+     "role": "以留白纯底凸显“关键”重拍落点",
+     "motion": {
+      "edgeMotion": 0.026,
+      "edgeChanged": 0,
+      "solidShare": 0.052
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "关键",
+     "position": "位置区中中",
+     "box": {
+      "x": 300,
+      "y": 168,
+      "w": 440,
+      "h": 476
+     },
+     "at": "的关键，",
+     "from": 134,
+     "to": 134.4,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "以超大字号短拍强钉“关键”二字，承接上句并拉起下句标准。",
+     "sfx": "叮"
+    }
+   ]
+  },
+  "s086": {
+   "shotId": "s086",
+   "paragraph": "p08",
+   "start": 134.4,
+   "end": 136.2,
+   "asr": "保证每晚七到八小时睡眠，",
+   "effect": "以极简橙字纯字卡清晰定标“7-8小时睡眠”，用高门槛健康标准暗推观众转向兜底产品。",
+   "device": "代入",
+   "weight": "packaging",
+   "weightReason": "底图为纯波点空白画布，整镜意思完全由居中大字承载。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底（纯字卡）",
+     "position": "全屏",
+     "at": "",
+     "from": 134.4,
+     "to": 136.2,
+     "role": "以纯净留白突出量化睡眠标准",
+     "motion": {
+      "edgeMotion": 0.014,
+      "edgeChanged": 0,
+      "solidShare": 0.299
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "78小时睡眠",
+     "position": "位置区中中",
+     "box": {
+      "x": 122,
+      "y": 247,
+      "w": 755,
+      "h": 254
+     },
+     "at": "保证每晚",
+     "from": 134.6,
+     "to": 136.2,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "正中醒目亮出“7-8小时睡眠”，确立理想生活习惯标准。"
+    }
+   ]
+  },
+  "s087": {
+   "shotId": "s087",
+   "paragraph": "p08",
+   "start": 136.2,
+   "end": 138.4,
+   "asr": "保免熬夜，加重皮肤暗沉松弛。",
+   "effect": "用高度写实的“熬夜刷手机猫+大红叉+顶部警示字”扎心收束卸防段，顺畅引出下段“做不到怎么办”。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "刷手机熬夜猫加红叉精准戳中不良习惯，顶部大字给出“加重暗沉松弛”严重后果。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 136.2,
+     "to": 138.4,
+     "role": "以浅灰留白反衬深蓝夜景熬夜插画卡与鲜红叉号",
+     "motion": {
+      "edgeMotion": 0.09,
+      "edgeChanged": 0.0015,
+      "solidShare": 0.126
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "圆角暗蓝夜景AI插画卡：戴眼镜橘猫半夜在被窝刷手机",
+     "position": "正中偏下",
+     "box": {
+      "x": 280,
+      "y": 210,
+      "w": 440,
+      "h": 620
+     },
+     "at": "",
+     "from": 136.2,
+     "to": 138.4,
+     "role": "精准还原年轻人熬夜刷手机的日常共鸣场景",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "正红色粗体大叉号",
+     "position": "按框",
+     "box": {
+      "x": 620,
+      "y": 500,
+      "w": 230,
+      "h": 330
+     },
+     "at": "保免熬夜",
+     "from": 136.2,
+     "to": 138.4,
+     "sound": false,
+     "source": "code",
+     "role": "直接叠压在熬夜猫卡片右下角，鲜明否定熬夜行为。"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "加重暗沉松弛",
+     "position": "位置区上中",
+     "box": {
+      "x": 172,
+      "y": 35,
+      "w": 657,
+      "h": 215
+     },
+     "at": "重皮肤暗",
+     "from": 137.1,
+     "to": 138.4,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "顶部警示“加重暗沉松弛”，放大熬夜的颜值代价。"
+    }
+   ]
+  },
+  "s088": {
+   "shotId": "s088",
+   "paragraph": "p09",
+   "start": 138.4,
+   "end": 139.4,
+   "asr": "倘若无法实现，",
+   "effect": "用左下托腮猫向居中竖指猫的淡入交接，把“健康劝导”零阻力转弯至“产品兜底推荐”。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "由苦恼托腮淡入竖指支招的视觉巧思已精准表意转折，不需文字解释。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点底，左下托腮思考橘猫入画，正中淡入竖食指橘猫",
+     "position": "全屏底，左猫转中猫",
+     "at": "",
+     "from": 138.4,
+     "to": 139.4,
+     "role": "以趣味双态过渡完成从卸防到种草的关键转折",
+     "motion": {
+      "edgeMotion": 0.002,
+      "edgeChanged": 0,
+      "solidShare": 0.295
+     },
+     "sound": true,
+     "source": "model+code",
+     "sfx": "sfx.user-1c57d2ca4c366c78.v1"
+    }
+   ]
+  },
+  "s089": {
+   "shotId": "s089",
+   "paragraph": "p09",
+   "start": 139.4,
+   "end": 143.2,
+   "asr": "就用以上这些。虽然小众，但又有权威认证的的温荷产品，",
+   "effect": "用前景竖指猫与背后对称弹出的三张发明专利证书完成“权威认证”视觉爆发，随即切入三组对比实证。",
+   "device": "证据",
+   "weight": "visual",
+   "weightReason": "三张并排弹出的《发明专利证书》原件配竖指IP已直给最高级别权威认证。",
+   "cuts": [
+    {
+     "second": 143.07,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底，前景正中单爪高举食指指天的拟人橘猫",
+     "position": "全屏底，猫居中",
+     "at": "",
+     "from": 139.4,
+     "to": 143.1,
+     "role": "以自信推荐姿态承托背后三张发明专利证书",
+     "motion": {
+      "edgeMotion": 0.054,
+      "edgeChanged": 0.0003,
+      "solidShare": 0.254
+     },
+     "sound": true,
+     "source": "model+code",
+     "sfx": "重击"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "权威文献与检测报告展示",
+     "content": "三张一字排开的官方《发明专利证书》原件扫描图（位于橘猫身后左中右）",
+     "position": "中上排左中右对称",
+     "box": {
+      "x": 140,
+      "y": 140,
+      "w": 720,
+      "h": 580
+     },
+     "at": "",
+     "from": 141.2,
+     "to": 143.1,
+     "role": "用三份国家发明专利证书打包背书“权威认证”",
+     "sound": true,
+     "source": "model",
+     "sfx": "叮"
+    },
+    {
+     "id": "b2",
+     "kind": "视频",
+     "layer": "底",
+     "genre": "波点底框选人像卡片",
+     "content": "浅灰白波点底居中左右撕纸祛痘前后对比双卡与红箭头（143.1秒切入）",
+     "position": "全屏",
+     "at": "",
+     "from": 143.1,
+     "to": 143.2,
+     "role": "提前0.1秒切入下镜第一组一个月变化对比",
+     "motion": {
+      "edgeMotion": 51.922,
+      "edgeChanged": 0.6888,
+      "solidShare": 0.112
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s090": {
+   "shotId": "s090",
+   "paragraph": "p09",
+   "start": 143.2,
+   "end": 144,
+   "asr": "任何一键坚持",
+   "effect": "以“左右撕纸卡+居中红箭头”高冲击版式交付第一组祛痘一个月变化，拉响三连对比攻势。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "左右撕纸对比照配居中向右红箭头本身即构成最强效果实证。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 143.2,
+     "to": 144,
+     "role": "以统一底板承托三连前后对比模板",
+     "motion": {
+      "edgeMotion": 0.013,
+      "edgeChanged": 0,
+      "solidShare": 0.125
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "左：白色撕纸框满脸红肿痘印素颜照；右：白色撕纸框平滑干净素颜照",
+     "position": "左右对称居中",
+     "box": {
+      "x": 85,
+      "y": 140,
+      "w": 830,
+      "h": 540
+     },
+     "at": "",
+     "from": 143.2,
+     "to": 144,
+     "role": "集中复现方案一“一个月明显祛痘”前后对比",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "居中红色向右转化粗箭头",
+     "position": "按框",
+     "box": {
+      "x": 440,
+      "y": 340,
+      "w": 120,
+      "h": 100
+     },
+     "at": "任何一键",
+     "from": 143.2,
+     "to": 144,
+     "sound": false,
+     "source": "code",
+     "role": "一目了然标示由左至右的明显变好方向。"
+    }
+   ]
+  },
+  "s091": {
+   "shotId": "s091",
+   "paragraph": "p09",
+   "start": 144,
+   "end": 146,
+   "asr": "一个月就能看到明显变化。",
+   "effect": "卡点原位快切缩毛孔提亮与去黑头两组前后对比，圆满兑现三品实证闭环并无缝转回结尾升华。",
+   "device": "反差",
+   "weight": "visual",
+   "weightReason": "同模板连闪两组硬核前后对比图直接坐实“一个月明显变化”，无需叠字。",
+   "cuts": [
+    {
+     "second": 145.83,
+     "kind": "硬切",
+     "what": "换底"
+    }
+   ],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "波点底框选人像卡片",
+     "content": "浅灰白波点纯色底承托两组撕纸前后对比双卡",
+     "position": "全屏",
+     "at": "",
+     "from": 144,
+     "to": 145.8,
+     "role": "以统一坐标连闪完成三品实证收割",
+     "motion": {
+      "edgeMotion": 0.002,
+      "edgeChanged": 0,
+      "solidShare": 0.272
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "左：撕纸框面颊毛孔粗大暗沉照；右：撕纸框细腻透亮紧致照",
+     "position": "左右对称居中",
+     "box": {
+      "x": 85,
+      "y": 140,
+      "w": 830,
+      "h": 540
+     },
+     "at": "",
+     "from": 144,
+     "to": 145,
+     "role": "集中复现方案二一个月细腻提亮变化",
+     "sound": false,
+     "source": "model"
+    },
+    {
+     "id": "k1",
+     "kind": "表情包",
+     "layer": "叠层",
+     "content": "居中红色向右转化粗箭头",
+     "position": "按框",
+     "box": {
+      "x": 440,
+      "y": 340,
+      "w": 120,
+      "h": 100
+     },
+     "at": "持一个月",
+     "from": 144,
+     "to": 145.8,
+     "carried": true,
+     "sound": true,
+     "source": "code",
+     "role": "固定居中串联第二、第三组前后对比变化方向。",
+     "sfx": "重击"
+    },
+    {
+     "id": "o2",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "波点底框选人像卡片",
+     "content": "左：撕纸框密集黑头鼻翼照；右：撕纸框光滑无黑头鼻翼照",
+     "position": "左右对称居中",
+     "box": {
+      "x": 85,
+      "y": 140,
+      "w": 830,
+      "h": 540
+     },
+     "at": "",
+     "from": 145,
+     "to": 145.8,
+     "role": "集中复现方案三一个月去黑头通透变化",
+     "sound": true,
+     "source": "model",
+     "sfx": "重击"
+    },
+    {
+     "id": "b2",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点底居中背书包橘猫坐阳光沙发开心微笑插画卡（145.8秒切入）",
+     "position": "全屏",
+     "at": "",
+     "from": 145.8,
+     "to": 146,
+     "role": "提前0.2秒切入尾段观点升华温馨画面",
+     "motion": {
+      "edgeMotion": 0.002,
+      "edgeChanged": 0,
+      "solidShare": 0.272
+     },
+     "sound": false,
+     "source": "model+code"
+    }
+   ]
+  },
+  "s092": {
+   "shotId": "s092",
+   "paragraph": "p10",
+   "start": 146,
+   "end": 148.6,
+   "asr": "所以真正的耐看来自日积月累的生活习惯。",
+   "effect": "用暖阳沙发微笑猫配对称红边白字“生活习惯”拉高全片格局，自然消解前段种草的商业感。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "暖阳客厅微笑猫营造美好松弛生活氛围，两侧大字点出“生活习惯”升华结论。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底",
+     "position": "全屏",
+     "at": "",
+     "from": 146,
+     "to": 148.6,
+     "role": "统一底板承托暖阳生活插画卡与两侧升华大字",
+     "motion": {
+      "edgeMotion": 0.002,
+      "edgeChanged": 0,
+      "solidShare": 0.158
+     },
+     "sound": true,
+     "source": "model+code",
+     "sfx": "重击"
+    },
+    {
+     "id": "o1",
+     "kind": "图片",
+     "layer": "叠层",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "圆角暖阳客厅AI插画卡：背书包橘猫坐沙发捂嘴开心微笑",
+     "position": "正中偏上",
+     "box": {
+      "x": 230,
+      "y": 110,
+      "w": 540,
+      "h": 650
+     },
+     "at": "",
+     "from": 146,
+     "to": 148.6,
+     "role": "以松弛温暖的日常幸福感视觉化“日积月累的生活习惯”",
+     "sound": false,
+     "source": "model"
+    }
+   ]
+  },
+  "s093": {
+   "shotId": "s093",
+   "paragraph": "p10",
+   "start": 148.6,
+   "end": 154.6,
+   "asr": "不是基因决定的。我想听听你觉得哪一件最有帮助，或者你自己有什么让自己变好看的经历？",
+   "effect": "用背书包提问猫与右下点赞猫两拍联动金橙问句大字，充分点燃观众评论表达欲。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "猫咪提问与点赞姿态营造亲切互动感，金橙大字把两个留言问题清晰钉在屏幕上。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点底，先为居中背书包提问橘猫，153.3秒切为右下竖大拇指点赞橘猫",
+     "position": "全屏底，中转右下",
+     "at": "",
+     "from": 148.6,
+     "to": 154.6,
+     "role": "以亲切互动姿态配合两句提问大字撬动评论区",
+     "motion": {
+      "edgeMotion": 0.008,
+      "edgeChanged": 0,
+      "solidShare": 0.156
+     },
+     "sound": true,
+     "source": "model+code",
+     "sfx": "叮"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "你觉得哪一件最有帮助",
+     "position": "位置区上中",
+     "box": {
+      "x": 12,
+      "y": 18,
+      "w": 948,
+      "h": 233
+     },
+     "at": "得哪一件",
+     "from": 150.9,
+     "to": 153.2,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "顶部亮出首问“你觉得哪一件最有帮助？”，引导观众回想产品并留言。",
+     "sfx": "叮"
+    },
+    {
+     "id": "t2",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "让自己变好看",
+     "position": "位置区上中",
+     "box": {
+      "x": 68,
+      "y": 155,
+      "w": 644,
+      "h": 211
+     },
+     "at": "让自己变",
+     "from": 153.3,
+     "to": 154.6,
+     "entrance": "弹出放大",
+     "sound": false,
+     "source": "code",
+     "role": "与T369成组居左，扩大互动话题至“让自己变好看”。"
+    },
+    {
+     "id": "t3",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "昀经历",
+     "position": "位置区中中",
+     "box": {
+      "x": 231,
+      "y": 399,
+      "w": 331,
+      "h": 208
+     },
+     "at": "自己变好",
+     "from": 153.4,
+     "to": 154.6,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "补全“的经历”，降低评论门槛提升互动热度。",
+     "sfx": "叮"
+    }
+   ]
+  },
+  "s094": {
+   "shotId": "s094",
+   "paragraph": "p10",
+   "start": 154.6,
+   "end": 159.66,
+   "asr": "欢迎在评论区分享。我是认知管理局，每天两分钟说点对你有用的认知。",
+   "effect": "以捧手机大笑IP引导评论区行动并完成账号报幕，末秒对称红字“有用”与片头首尾呼应定格收官。",
+   "device": "代入",
+   "weight": "shared",
+   "weightReason": "捧手机笑猫直给打开评论区互动的动作暗示，两侧巨型“有用”大字钉牢账号Slogan。",
+   "cuts": [],
+   "elements": [
+    {
+     "id": "b1",
+     "kind": "图片",
+     "layer": "底",
+     "genre": "灰白波点底橘猫IP演绎",
+     "content": "浅灰白波点纯色底，居中背书包双手捧手机露齿灿烂大笑的拟人橘猫",
+     "position": "全屏底，猫居中",
+     "at": "",
+     "from": 154.6,
+     "to": 159.66,
+     "role": "以热烈亲切的持手机互动形象收束全片、引流评论区与关注",
+     "motion": {
+      "edgeMotion": 0.106,
+      "edgeChanged": 0.0013,
+      "solidShare": 0.24
+     },
+     "sound": false,
+     "source": "model+code"
+    },
+    {
+     "id": "t1",
+     "kind": "大字",
+     "layer": "叠层",
+     "content": "有",
+     "position": "位置区中左",
+     "box": {
+      "x": 79,
+      "y": 207,
+      "w": 200,
+      "h": 363
+     },
+     "at": "你有用的",
+     "from": 158.9,
+     "to": 159.6,
+     "entrance": "弹出放大",
+     "sound": true,
+     "source": "code",
+     "role": "与右侧“用”字对称砸屏，强化“对你有用的认知”频道标签并首尾呼应开篇红字。",
+     "sfx": "重击"
+    }
+   ]
+  }
+ }
+}

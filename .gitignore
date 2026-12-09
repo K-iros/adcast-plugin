@@ -1,0 +1,20 @@
+# ---- 密钥与本地配置（绝不入库）----
+local-webui/.data/
+**/.data/
+.env
+.env.*
+temp.md
+
+# ---- 运行产物 / 生成数据（体积过大，且属于本机状态）----
+runs/
+adcast-library/
+
+# ---- 日志 ----
+*.log
+
+# ---- 系统杂项 ----
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+*.pyc

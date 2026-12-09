@@ -1,0 +1,10 @@
+{
+ "playbook": "adcast-win",
+ "name": "Windows_降级_adcast_启动",
+ "product": "xes-math-01",
+ "targetSeconds": 30,
+ "steps": [0, 0],
+ "review": false,
+ "paid": false,
+ "brief": "这是 Windows 降级烟测，同时验证探索版能读到 ad-cast 插件包里的真实 skill。先调 skills.list_skills 看外部插件 skill，再用 skills.read_skill 依次读这 5 份：adcast-material-library、adcast-character-library、adcast-character-production、adcast-casting、adcast-image-generation；按每份 skill 末尾给出的 MCP 工具映射执行，不要执行 skill 里的 CLI 命令。然后：list 素材库和角色库；如果空库，用内部测试参考图 runtime/adcast-demo/ref.jpg（相对 film-agent 根目录）入库（tags: gender=女, age_band=25-30, role=职场白领, body=匀称, hair=黑长直, face_vibe=清秀, makeup=淡妆），再 produce 角色，再 casting run（brief: AI工具产品推广，目标人群 25-30 岁女性职场人；product: {\"name\":\"测试AI工具\",\"category\":\"AI工具\",\"audience\":\"25-30 女性职场人\",\"platform\":\"B站\",\"content_form\":\"口播种草\",\"scene\":\"办公室\"}；tags: gender=女, age_band=25-30, role=职场白领），最后 image generate dry_run=true。不要真实生图。最后按 schema 输出 JSON。"
+}

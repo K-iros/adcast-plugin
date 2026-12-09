@@ -1,0 +1,29 @@
+{
+ "playbook": "case-0to1",
+ "name": "学而思数学_v281_Neon脚本第0到1步",
+ "product": "xes-math-01",
+ "caseId": "40247430291",
+ "targetSeconds": 120,
+ "steps": [
+  0,
+  1
+ ],
+ "review": false,
+ "paid": true,
+ "voice": {
+  "provider": "cosyvoice",
+  "model": "cosyvoice-v2",
+  "voice": "longshuo_v2",
+  "speed": 1.15
+ },
+ "limits": {
+  "generationsPerShot": 3,
+  "filmRedos": 10
+ },
+ "budget": {
+  "seedanceYuan": null
+ },
+ "note": "v2.8.1：第 1 步脚本交给 Gemini 4 Neon 的 script-writer 子 Agent，导演 Codex；任务和 v2.8 全流程一样，只跑第 0–1 步（2026-11-19）",
+ "createdBy": "film-agent 会话",
+ "scriptWriter": true
+}
